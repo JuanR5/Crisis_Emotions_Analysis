@@ -11,8 +11,12 @@ maualLabeling/
 ├── label_gui.py              # tkinter GUI to label a batch item by item
 └── data/
     ├── raw/                  # monthly Reddit dumps (see "Raw data")
-    ├── organized/            # labelling batches: batch_N.json (+ optional posts_N.csv / comments_N.csv)
+    ├── organized/            # batch_N.json (sample), batch_N_n.json (evaluator n's labels), optional CSVs
     └── coding schema_test_20261127(Sheet1).csv   # first coding-schema test (source of batch 1)
+evaluation/
+├── inter_annotator_agreement.py   # Krippendorff α, Fleiss κ, pairwise Cohen κ, confusion matrices, graphs
+└── results/batch_N/               # generated reports
+requirements.txt                   # matplotlib (only for the agreement graphs)
 ```
 
 ## Raw data
@@ -77,12 +81,18 @@ This picks random posts, using the seed, and includes **every comment under each
 }
 ```
 
-### 2. Label it
+### 2. Label it (4 evaluators)
+
+Each batch is labelled independently by **4 evaluators**, all working on the same sample. Each evaluator opens their own copy:
 
 ```bash
-python3 label_gui.py        # opens the latest batch
-python3 label_gui.py 2      # opens batch 2
+python3 label_gui.py 2_1    # evaluator 1 on batch 2  -> data/organized/batch_2_1.json
+python3 label_gui.py 2_2    # evaluator 2             -> batch_2_2.json   (and so on for _3 and _4)
 ```
+
+The first time an evaluator opens their copy, it is created from `batch_2.json` with all labels empty. After that, the same command resumes where they left off. `batch_2.json` itself is never changed, so it stays the shared, unlabelled sample.
+
+`python3 label_gui.py` (latest batch) and `python3 label_gui.py 2` still open `batch_N.json` directly.
 
 - **Order:** items come in thread order. Each post is followed by its comments, and every reply comes right after the comment it answers.
 - **What's shown:** a post shows its title and text. A comment shows its text and a line saying what it replies to. The **▶ Show original post** button opens the thread's post, and the parent comment for replies.
@@ -99,6 +109,29 @@ python3 organize_data.py --batch 2 --export-csv
 
 This writes `posts_2.csv` and `comments_2.csv` with the current labels. Comments get `post_id` and `depth` columns, so each one can be traced back to its thread.
 
+### 4. Inter-evaluator agreement
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt   # once, only needed for the graphs
+.venv/bin/python evaluation/inter_annotator_agreement.py --batch 2   # uses data/organized/batch_2_*.json
+```
+
+The script analyses `emotion` and `emotional_target` separately. All categories are treated as nominal.
+
+| output | what it is |
+|---|---|
+| Krippendorff's α | agreement among all evaluators; uses every item with at least 2 labels, so missing labels are fine |
+| Fleiss' κ | agreement among all evaluators, on the items labelled by **all** of them |
+| Cohen's κ (pairwise) | one value for each pair of evaluators (6 pairs for 4 evaluators), on the items both labelled |
+| confusion matrix | the full category × category matrix, pooled over all evaluator pairs (`confusion_<dim>.csv`), plus one per pair (`confusion_<dim>_E1_vs_E2.csv`, …) |
+| item agreement | for each item, the share of evaluator pairs that agree (`item_agreement.csv`) |
+| graph | `items_<dim>.png`: the 10 lowest- and 10 highest-agreement items, with each evaluator's label (`--top` changes the number) |
+
+- Everything goes to `evaluation/results/batch_N/`. `report.md` collects all the numbers and tables, with a Landis & Koch interpretation (slight / fair / moderate / substantial / almost perfect).
+- Empty labels count as missing.
+- Without matplotlib, the script still produces everything except the PNGs.
+- You can also pass evaluator files directly: `inter_annotator_agreement.py a.json b.json c.json --out evaluation/results/x`.
+
 ## Labelling scheme
 
 Each post or comment gets **one emotion** and **one emotional target**.
@@ -112,10 +145,14 @@ Each post or comment gets **one emotion** and **one emotional target**.
 |---|---|---|---|
 | 1 | `coding schema_test_20261127(Sheet1).csv` | `posts_1.csv` + `comments_1.csv` | 12 posts + 23 comments; the comments are not linked to these posts |
 | 2 | `raw/`, seed 42 | `batch_2.json` (+ CSV) | 10 threads: 10 posts + 90 comments = 100 items |
+| 3 | `raw/`, seed 45 | `batch_3.json` (+ CSV) | 24 threads: 24 posts + 76 comments = 100 items |
+
+Evaluator labels are stored next to each sample as `batch_N_1.json` … `batch_N_4.json`.
 
 `label_gui.py 1` still opens the CSV-based batch 1.
 
 ## Requirements
 
-- Python 3.10+, standard library only
+- Python 3.10+. The data scripts and the GUI use only the standard library.
 - tkinter for the GUI. On Debian/Ubuntu, install it with `sudo apt install python3-tk`.
+- matplotlib, only for the agreement graphs: `pip install -r requirements.txt`.

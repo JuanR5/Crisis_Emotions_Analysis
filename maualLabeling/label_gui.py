@@ -3,6 +3,7 @@
 Usage:
     python3 label_gui.py                 # latest batch in data/organized/
     python3 label_gui.py 2               # batch 2: batch_2.json (or posts_2.csv + comments_2.csv)
+    python3 label_gui.py 2_3             # evaluator 3's copy batch_2_3.json (created, unlabelled, if missing)
     python3 label_gui.py path/to/file    # a batch_N.json, or one or more CSV files
 
 Order: each post followed by its comments (replies right after the comment they answer),
@@ -345,7 +346,28 @@ def resolve_paths(args):
         if (ORGANIZED / f"batch_{n}.json").exists():
             return [ORGANIZED / f"batch_{n}.json"]
         return [ORGANIZED / f"posts_{n}.csv", ORGANIZED / f"comments_{n}.csv"]
+    if len(args) == 1 and (m := re.fullmatch(r"(\d+)_(\w+)", args[0])):
+        return [evaluator_copy(m.group(1), m.group(2))]
     return [Path(a) for a in args]
+
+
+def evaluator_copy(batch, evaluator):
+    """batch_N_n.json for one evaluator; created from batch_N.json with all labels cleared if missing."""
+    path = ORGANIZED / f"batch_{batch}_{evaluator}.json"
+    if not path.exists():
+        base = ORGANIZED / f"batch_{batch}.json"
+        if not base.exists():
+            raise SystemExit(f"Not found: {base}\nRun organize_data.py --batch {batch} first.")
+        doc = json.loads(base.read_text(encoding="utf-8"))
+        stack = list(doc.get("threads", []))
+        while stack:
+            row = stack.pop()
+            row["emotion"] = row["emotional_target"] = ""
+            stack.extend(row.get("comments", []) + row.get("replies", []))
+        doc["evaluator"] = evaluator
+        path.write_text(json.dumps(doc, ensure_ascii=False, indent=2), encoding="utf-8")
+        print(f"created {path.name} from {base.name} (labels cleared)")
+    return path
 
 
 def load_queue(paths):
