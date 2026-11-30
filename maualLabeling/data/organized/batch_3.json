@@ -1,0 +1,1171 @@
+{
+  "batch": 3,
+  "seed": 45,
+  "items": 100,
+  "subreddits": [
+    "COVID19_support",
+    "COVID19positive"
+  ],
+  "created": "2026-11-30T12:05:28+00:00",
+  "filters": {
+    "max_comments": 6,
+    "min_comments": 1,
+    "min_title_words": 5,
+    "dropped_comment_authors": [
+      "AutoModerator"
+    ],
+    "dropped_texts": [
+      "[deleted]",
+      "[removed]",
+      "empty"
+    ],
+    "excluded_posts_from_other_batches": 22
+  },
+  "threads": [
+    {
+      "post_id": "gk0twv",
+      "subreddit": "COVID19_support",
+      "created_utc": 1589510287,
+      "author": "alecubudulecu",
+      "title": "Higher taxes next year- sign of improvement?",
+      "text": "Curious your views. Naturally many are expecting taxes to go up next year and following due to bailouts from corona... I see some positive light in that. To me : if they taxing Americans - that means they working. Economy opening up. You can’t tax people staying at home. \nI’m a bit surprised people see this as a horrible move from what we have now. To me I see it as they optimistic things will start opening up.  \nNo? Am I off here? (I get it might still close down and all. Just saying the core concept of “higher taxes” doesn’t spell doom and gloom to me)",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "fqob8a4",
+          "parent_id": "gk0twv",
+          "parent_type": "post",
+          "author": "calliy",
+          "created_utc": 1589511411,
+          "text": "Depends on which taxes they are raising. I'd anticipate middle class Americans getting the brunt of it.  Also, could see them take away/reduce some of the credits.  But just because they're increasing the taxes doesn't mean that more people will be working.  What it does mean is that those of us lucky enough to still have a job will be seeing less in our paychecks.  Also, in some cases unemployment benefits are taxed.  So, no, I really don't see an upside to increased taxes in that regard.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "fqog40j",
+              "parent_id": "fqob8a4",
+              "parent_type": "comment",
+              "author": "alecubudulecu",
+              "created_utc": 1589514463,
+              "text": "Understood. Thanks for offering another perspective.",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": []
+            },
+            {
+              "comment_id": "fqog68a",
+              "parent_id": "fqob8a4",
+              "parent_type": "comment",
+              "author": "alecubudulecu",
+              "created_utc": 1589514504,
+              "text": "Do you feel the middle class is better off now currently? (Just guessing I mean)",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": [
+                {
+                  "comment_id": "fqouxm9",
+                  "parent_id": "fqog68a",
+                  "parent_type": "comment",
+                  "author": "KatieAllTheTime",
+                  "created_utc": 1589525621,
+                  "text": "I wouldn't say so. If your lucky enough to be getting unemployment, food stamps, and the stimulus check, and live in a low COL area. Your probably doing better because you aren't spending as much, otherwise people are now worse off",
+                  "emotion": "",
+                  "emotional_target": "",
+                  "replies": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "comment_id": "fqouudv",
+          "parent_id": "gk0twv",
+          "parent_type": "post",
+          "author": "KatieAllTheTime",
+          "created_utc": 1589525543,
+          "text": "If the rich will be the ones paying higher taxes, I'm all for it. If it's the poor and the middle class, not so much. I suspect European countries are going to tax the rich, America, I'm not so sure about that one.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "fqow1uo",
+              "parent_id": "fqouudv",
+              "parent_type": "comment",
+              "author": "alecubudulecu",
+              "created_utc": 1589526600,
+              "text": "I see. Thanks for the perspective",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": "kvnoiu",
+      "subreddit": "COVID19positive",
+      "created_utc": 1610439809,
+      "author": "warioland69",
+      "title": "Bf and I both positive, should we still be keeping distance and wearing masks while we quarentine?",
+      "text": "so my bf tested positive and i assumed i am too (for obvious reasons), we started our isolation from the moment we knew, i think the fifth of this month. \nI just started having symptoms (like 2 days ago, horrible sore throat , headaches) , till now he just had cold sweats nothing else, NOW, MY QUESTION...\nhis mom and sister say that even if we are both positive that we should sleep in different beds, wear masks inside the apt. and be really careful with the stuff we touch, cause THEY SAY we could be getting the virus again and making ourselves sick over and over (cause there is no immunity and stuff like that). \nIs this true? are we putting ourselves in more risk? doing this actually makes a difference? should we STOP kisses and love affections or even just sleeping in the same bed?\ni’ve tried looking for how to properly quarantine with a partner but i haven’t found anything, HELP! if it’s necessary then we’ll def do it but if its not or at least a big difference ill be more calmed, less stressed and happy of being able to be near my main reason of being mentally stable in these times, which of course is loving and sharing with my partner.\nTHANK YOUUU FOR YOUR TIME AND ADVICE! 💕💕",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "gizfih5",
+          "parent_id": "kvnoiu",
+          "parent_type": "post",
+          "author": "xBOCEPHUSx",
+          "created_utc": 1610442367,
+          "text": "I tested positive, and my wife did get tested. But she got sick also. Our kids didn’t get sick. We stayed away from people outside our home, but live normal inside our home. Inside wearing a mask all day won’t help much I don’t think. You’ll both come in so much constant with common surfaces.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "gizijr9",
+          "parent_id": "kvnoiu",
+          "parent_type": "post",
+          "author": "am996chelsea",
+          "created_utc": 1610445467,
+          "text": "You guys should just quarantine together. You obviously both have it and contrary to what your parents say, it won't make much difference.\n\nAnd no, you won't keep getting Coronavirus over and over again. You will build antibodies to it for a short while at least.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "gizri5u",
+          "parent_id": "kvnoiu",
+          "parent_type": "post",
+          "author": "Any-Swimming",
+          "created_utc": 1610454084,
+          "text": "No. They are wrong. You get sick and then you get antibodies. You don't get sick over and over ( at least as long as the antibodies last which is at least 3 months.)",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "gj13k2t",
+          "parent_id": "kvnoiu",
+          "parent_type": "post",
+          "author": "stephnicx3",
+          "created_utc": 1610479034,
+          "text": "We are both presumed positive. I recently lost my smell/taste, SO got sick right after me though still has taste/smell. We are not quarantining away from each other at all. Same for our kids. They’re all young, so we can’t just stay in our room our put them in theirs. We are all going to quarantine for two weeks and live “normal” within the household.\n\nEdit: I am washing hands more frequently and making a point to not share drinks or foods with the kids.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "gj6kfmv",
+          "parent_id": "kvnoiu",
+          "parent_type": "post",
+          "author": "Asburypark23",
+          "created_utc": 1610588822,
+          "text": "My partner and I both tested positive, and are currently quarantining together.  No need to wear masks or  distance if you’re living in the same space- just do not expose yourselves to anyone else.  Also, you may each recover differently, but it won’t increase/decrease infection in any way. Would highly recommend a telehealth appointment to assess symptoms! Feel better soon!",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "post_id": "fxxba4",
+      "subreddit": "COVID19positive",
+      "created_utc": 1586455534,
+      "author": "hellosunshine217",
+      "title": "For those who have recovered- How long did your symptoms last?",
+      "text": "What the title says- I'm now 72 hours symptom-free (after 16 days of symptoms- including one major relapse- although I'm presumed positive and have not been tested). I know this thing flares up a ton- so not completely sure I'm in the clear- but I'm curious how long people's symptoms have been lasting? How many flare-ups did you have?",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "fmz0931",
+          "parent_id": "fxxba4",
+          "parent_type": "post",
+          "author": "lukewarmmizer",
+          "created_utc": 1586501604,
+          "text": "I've been showing symptoms for about 30 days, the county did clear me today, however I'm not sure if I'm fully recovered yet. I've probably had 10 to 15 relapses of up and downs throughout the illness.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "post_id": "k74rw7",
+      "subreddit": "COVID19positive",
+      "created_utc": 1607161489,
+      "author": "thesoraspace",
+      "title": "Asthma became weaker Post-Covid",
+      "text": "I live with animals that I'm allergic to and I have been accustomed to light asthma attacks every so often that usually just require an inhaler puff. \nBack in February I got covid for 3 weeks and since then my airways do not tighten anymore. It's as if my asthma is gone. I was just wondering if anyone else has experienced covid with asthma and could infer what possibly could have happened.",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "geovgr7",
+          "parent_id": "k74rw7",
+          "parent_type": "post",
+          "author": "coldSun11",
+          "created_utc": 1607167057,
+          "text": "This is indeed strange, I am fascinated how this virus manifests in such a myriad of ways",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "geoxy2s",
+          "parent_id": "k74rw7",
+          "parent_type": "post",
+          "author": "MinnyLakes",
+          "created_utc": 1607169762,
+          "text": "Immune system is retrained probably",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "gep1k44",
+          "parent_id": "k74rw7",
+          "parent_type": "post",
+          "author": "Heny1114",
+          "created_utc": 1607173279,
+          "text": "Glad you made a quick and easy recovery. I’m on week 1 and 2 days of covid. Day 5 felt chest issues. I have asthma, Rn I’m experiencing chest tightness and having to take deep breaths. Not sure yet",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "geqh9hk",
+              "parent_id": "gep1k44",
+              "parent_type": "comment",
+              "author": "thesoraspace",
+              "created_utc": 1607201942,
+              "text": "Thank you and I hope for the best in your recovery as well 🙏🏻",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "comment_id": "gepsys0",
+          "parent_id": "k74rw7",
+          "parent_type": "post",
+          "author": "bellizabeth",
+          "created_utc": 1607190205,
+          "text": "That's a covid-19 positive if I've ever seen one!",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "post_id": "g9ayej",
+      "subreddit": "COVID19_support",
+      "created_utc": 1588026445,
+      "author": "throwaway7123rd",
+      "title": "Healthcare worker and non essential relationship",
+      "text": "",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "fov4xik",
+          "parent_id": "g9ayej",
+          "parent_type": "post",
+          "author": "animalpartyops",
+          "created_utc": 1588095444,
+          "text": "One thing at a time. Would it help you to have an agreement with him where you revisit your terms periodically? Maybe every month?\n\nEdit: to clarify, you’re both now working solely from home? Neither of you are going into a hospital?",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "fovbn7w",
+          "parent_id": "g9ayej",
+          "parent_type": "post",
+          "author": "lucretiamott1",
+          "created_utc": 1588098617,
+          "text": "I think you should respect his desire for safety and taking precautions. There is still much we don't know about this virus with regard to how contagious and dangerous it is, the research is slow to emerge. Can you work on your mental and emotional connection while the physical is on pause?",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "fow3p0n",
+              "parent_id": "fovbn7w",
+              "parent_type": "comment",
+              "author": "throwaway7123rd",
+              "created_utc": 1588112430,
+              "text": "We are trying to. If anything I think having to talk on the phone more has made us emotionally closer. And I agree that I should respect his desire for safety. I would never want to make him do something he isn’t comfortable with. But what if he’s never comfortable being near me if this continues? Like I said don’t want him to do something he doesn’t want to do. But that means the end for us. And it’s hard not to think about that in this moment",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "comment_id": "fox06ph",
+          "parent_id": "g9ayej",
+          "parent_type": "post",
+          "author": "gloomswarm",
+          "created_utc": 1588130972,
+          "text": "Have you really been to any known risk vectors he hasn't? Perhaps he is concerned if, say, you went to the grocery store without him. Objectively, he's right here: you present more risk to him than if you weren't to be close to him. Maybe try to compromise with him: align EXACTLY your risk vectors. Only do delivery for groceries. Only go with him if you ever go anywhere. If you do this over a necessary period of time--they're saying two weeks--then the science is that more than likely you aren't posing any additional threat to him. You can appeal with science here.  If that isn't enough, I think you have to accept that during such uncertain times, relationships will suffer to some degree.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "post_id": "jv0feg",
+      "subreddit": "COVID19_support",
+      "created_utc": 1605500556,
+      "author": "JosephusLloydShaw",
+      "title": "How will a vaccine be successful when there's been confirmed instances of people getting reinfected?",
+      "text": "",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "gcgwchx",
+          "parent_id": "jv0feg",
+          "parent_type": "post",
+          "author": "crazypterodactyl",
+          "created_utc": 1605504985,
+          "text": "This virus is, fortunately, working in much the same that the vast majority of viruses work.\n\nThat means that the vast majority of people are immune for a length of time post-recovery, and even those who are reinfected shortly almost all experience a much less severe infection.\n\nIt is *very normal* for a very low number of people to not develop immunity to viruses, and this is also true of vaccines. Every vaccine has some percentage of the population (usually fairly low) for whom immunity post-vaccine doesn't occur. What that means is that a vaccine won't eliminate the virus but will push it to low background levels. \n\nEven with those low background levels, most people who either can't get the vaccine or for whom the vaccine isn't effective will still be protected by herd immunity. Herd immunity basically means that enough of the population is immune that the virus can't spread very quickly or easily, so it doesn't get to most vulnerable people. Again, this is how all our vaccines work, so no real problem. It's important that we not expect that a vaccine will eliminate a virus (it's literally only happened once), but also recognize that the early data is pointing to vaccines that are both highly effective and safe - more than enough to bring the pandemic to a close.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "gch1j6m",
+              "parent_id": "gcgwchx",
+              "parent_type": "comment",
+              "author": "JosephusLloydShaw",
+              "created_utc": 1605509124,
+              "text": "so basically you're saying that while the vaccine won't completely eliminate the virus (like smallpox,) it'll basically lower the severity of the symptoms if someone was to get infected? so instead of potentially becoming a severe illness, the symptoms would just resemble those you suffer during a common cold?\n\nof course, assuming enough people get vaccinated",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": [
+                {
+                  "comment_id": "gch1yn0",
+                  "parent_id": "gch1j6m",
+                  "parent_type": "comment",
+                  "author": "crazypterodactyl",
+                  "created_utc": 1605509482,
+                  "text": "That will likely happen to some people, yes - that may even happen frequently (the flu vaccine works this way for a lot of people).\n\nThere will also likely still be instances of serious disease (we have this for other diseases that we have vaccines for, too, like the measles) and a few people who die. Those instances will be few enough, however, that this we won't be in a pandemic, and mitigations won't be necessary. It's important that we realize that the goal isn't to stop all infections, but that that doesn't mean that things are going to stay this way, either.",
+                  "emotion": "",
+                  "emotional_target": "",
+                  "replies": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "comment_id": "gcgz59r",
+          "parent_id": "jv0feg",
+          "parent_type": "post",
+          "author": "twc_pwc",
+          "created_utc": 1605507171,
+          "text": "From my reading on the subject (computer guy here not a virologist, just extremely curious), there are some documented re-infections. However, it sounds to me like many experts suspect that an overwhelming majority of *suspected* re-infections are actually cases where people haven’t actually shrugged off the initial infection. In addition, it sounds like some tests are actually very sensitive and will detect the smallest amount of viral remnants. This means that some tests can register a positive result, even if you aren’t contagious or even sick anymore.\n\nI think it’s also important to keep in mind that many vaccines work by inducing a more powerful immune response than you get from fighting off a real infection. It could be that people who experience a documented re-infection might actually mount a durable immune response when administered a vaccine.\n\nIt doesn’t sound like these re-infections (which are real, but VERY uncommon) are cause for concern. They represent *extreme* outliers. We also don’t know how many of these people might actually respond well to a vaccine. Experts have more to learn on this subject, but my read on it feels very positive. I personally would not lose sleep over this. Vaccines seem to be showing a lot of promise, I think the challenge is to keep sane and safe for a few more months when vaccines start rolling out en mass.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "gch8aws",
+          "parent_id": "jv0feg",
+          "parent_type": "post",
+          "author": "JenniferColeRhuk",
+          "created_utc": 1605515245,
+          "text": "r/COVID19_support is a place for people to discuss their concerns and fears about the outbreak and to seek peer support. \n\nYour question comes close to being anti-vaccination sentiment and this is not appropriate for this subreddit. \n\nPlease keep discussion on topic and supportive.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "post_id": "kiqyju",
+      "subreddit": "COVID19positive",
+      "created_utc": 1608720500,
+      "author": "Your_M0M7",
+      "title": "Loss of taste/smell",
+      "text": "I don’t know if this has happened to anyone before, but I noticed a loss of taste and smell before any other symptoms set in. I noticed on 12/18 (Friday night) that there was something weird since I could not smell my cologne but I assumed that I just had not applied enough. However, starting Sunday 12/20 I could tell there was definitely a problem since all food tasted like actual cardboard and I was experiencing a bit of sniffling/sneezing. I just now got diagnosed today with COVID but my symptoms have not worsened. Is this normal, or are other symptoms that should be much more obvious at this stage?",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "ggsrqur",
+          "parent_id": "kiqyju",
+          "parent_type": "post",
+          "author": "AgePurple73",
+          "created_utc": 1608733558,
+          "text": "Sounds like a mild case. I’ve read in some people loss of taste and smell could be the only symptom. Often it is the very first symptom.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "ggt55xh",
+          "parent_id": "kiqyju",
+          "parent_type": "post",
+          "author": "LadyKakes",
+          "created_utc": 1608741179,
+          "text": "I have had the first round of vaccine (12/19) and have been having 2 rapid tests a week due to where I work. Negative rapid this morning but last night noticed my taste had somewhat disappeared. This morning absolutely no taste and hardly any smell. No other symptoms, having a PCA test done in an hour. Curious as to the results and wondering if the first round of vaccine lessened my symptoms. Hope your case continues to be a mild one!",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "post_id": "h7b5lb",
+      "subreddit": "COVID19positive",
+      "created_utc": 1591924911,
+      "author": "luckyfindout",
+      "title": "Covid more than once?",
+      "text": "Has anyone had covid more than once?  I know there is no way to know if there is immunity at this point so I was just wondering anecdotally.",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "ftrmliv",
+          "parent_id": "h7b5lb",
+          "parent_type": "post",
+          "author": "cccalliope",
+          "created_utc": 1591931436,
+          "text": "South Korea followed closely people who tested positive after testing negative.  They found no infectious components of the virus, only fragments.  They did contact tracing of this sample of individuals and there were no further infections plus these people had antibodies along with their positive tests, so everyone is believing that there is immunity at least for the short term.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "post_id": "lk4qrk",
+      "subreddit": "COVID19positive",
+      "created_utc": 1613360120,
+      "author": "sssssun23",
+      "title": "Question about hospitalization.",
+      "text": "My aunt is in the hospital with covid. She’s been since Friday. She is on oxygen and running fever still. My cousin told me she will be in the hospital for atleast ten more days. I didn’t want to get into details with her since it’s such a scary time, but does anyone know why they’d give that estimate of time for the stay?",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "gnhyr1o",
+          "parent_id": "lk4qrk",
+          "parent_type": "post",
+          "author": "Idkwhattoputlol23",
+          "created_utc": 1613360503,
+          "text": "Sorry to hear about ur aunt , how old is ur aunt and did she have any underlying health issues??",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "gnictg5",
+          "parent_id": "lk4qrk",
+          "parent_type": "post",
+          "author": "Blanchette29",
+          "created_utc": 1613369721,
+          "text": "I'm so sorry about your aunt. I'm no doctor, however I think I can give this my best shot. Since pneumonia is the inflammation of the lungs, and if the lungs fill with fluid they can't properly supplement blood with the oxygen it needs to keep the rest of the body working. Pneumonia doesn't disappear overnight, so they've probably given your aunt oxygen for 10 days so that the rest of her organs aren't affected while her lungs recover, and while fighting the illness.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "gniwlth",
+              "parent_id": "gnictg5",
+              "parent_type": "comment",
+              "author": "sssssun23",
+              "created_utc": 1613387623,
+              "text": "Thank you! I hope she will be okay. It’s crazy what this virus can do to even healthy people",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "comment_id": "gniun2n",
+          "parent_id": "lk4qrk",
+          "parent_type": "post",
+          "author": "debbiedowner2000",
+          "created_utc": 1613385759,
+          "text": "It depends on how is she is doing day to day basis. If her condition is getting worse, if she needs more oxygen, more invasive treatment (including ventilation) then she might stay there long time. If she is feeling better and doctors are optimistic, maybe she can leave in 3-5 days.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "gniwk8z",
+              "parent_id": "gniun2n",
+              "parent_type": "comment",
+              "author": "sssssun23",
+              "created_utc": 1613387583,
+              "text": "😥 I hope she will be okay. This virus is the worst",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": "iu4vt1",
+      "subreddit": "COVID19positive",
+      "created_utc": 1600290780,
+      "author": "daisychain454",
+      "title": "Day 10 tomorrow, feel like I am slowly recovering, will it get worse?",
+      "text": "Day 10 tomorrow and I finally feel rid of the fever, sore throat, eyeball pressure pain and headaches. My energy levels are up, I no longer feel exhausted but now my lower body is aching a fair bit and I still dont have my smell or taste back. Has anyone felt like they were recovering only to get worse again? I dont know what to expect over the coming days.\n\nThanks in advance",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "g5inrno",
+          "parent_id": "iu4vt1",
+          "parent_type": "post",
+          "author": "bin-c",
+          "created_utc": 1600293252,
+          "text": "Most likely yes. For the vast majority of people you are sick for a little while and get better and that's it. What seems to be the second most common is feeling better for a couple days around day 4-5 and then feeling way worse around 6-7. Unless you're a long hauler (which is overall not that common) you'll probably be feeling 95%+ in a few days",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "post_id": "k1osup",
+      "subreddit": "COVID19positive",
+      "created_utc": 1606429574,
+      "author": "greenoaf",
+      "title": "Those that have been through not having taste, what’s the funnest texture to eat?",
+      "text": "",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "gdplmbc",
+          "parent_id": "k1osup",
+          "parent_type": "post",
+          "author": "TheGreatBunuelos",
+          "created_utc": 1606430746,
+          "text": "I just had some pumpkin pie with whipped cream and it was not the best experience.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "gdpnxzy",
+          "parent_id": "k1osup",
+          "parent_type": "post",
+          "author": "kiddosan",
+          "created_utc": 1606432158,
+          "text": "Smoothies, I could actually taste them",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "post_id": "gdhju2",
+      "subreddit": "COVID19positive",
+      "created_utc": 1588618246,
+      "author": "Darkumbra",
+      "title": "For those of us having problems with being in limbo...",
+      "text": "https://vimeo.com/413123686",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "fphnff4",
+          "parent_id": "gdhju2",
+          "parent_type": "post",
+          "author": "Meemsouprice",
+          "created_utc": 1588624361,
+          "text": "Hey there u/Darkumbra, thanks for posting to r/COVID19positive!\n\nUnfortunately, your post has been removed for the following reason(s):\n\n**Doesn't fit the sub.**\n\n\n\nThis action was done manually by a moderator. If you disagree with this action for whatever reason, make sure to let us know using [modmail](https://www.reddit.com/message/compose?to=/r/COVID19positive&amp;subject=Question%20regarding%20the%20removal%20of%20this%20submission&amp;message=I%20have%20a%20question%20regarding%20the%20removal%20of%20this%20submission%3A%20%0A%0Ahttps://www.reddit.com/r/COVID19positive/comments/gdhju2/-/).",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "post_id": "gyv6uz",
+      "subreddit": "COVID19_support",
+      "created_utc": 1591603860,
+      "author": "geeziguessimonreddit",
+      "title": "Anxiety or corona",
+      "text": "Hi, I've been having crazy palpitations. The kind that wake me up when I'm sleeping and I have a very slight sore throat and a minor wet cough that is there some days and gone others. I also have back and chest pain that feels like it's in my muscles. I'm healthy otherwise. I'm a 24F. Eating fine. I'm scared that I may have it and will pass it on to my parents who are in their 50s and 60s and my dad has diabetes. I also have a diagnosed anxiety issue and palpitations aren't all that unsual for me, but I'm afraid of misdiagnosing something more serious like corona. I want to self isolate but my parents won't let that happen unless they're sure I'm sick.\n\nPlease I need some reassurance that even if my parents get it they'll be fine. Anyone here over 60 with diabetes that turned out okay after covid? My anxiety is through the roof rn and I feel like that may be making everything worse. I live in a country that is overflowing with covid and no one is taking it seriously.",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "ftcul0d",
+          "parent_id": "gyv6uz",
+          "parent_type": "post",
+          "author": "modernjaneausten",
+          "created_utc": 1591611779,
+          "text": "It sounds like nocturnal panic attacks mixed with possibly allergies or a cold maybe? The hallmark of COVID from what I understand is a very dry cough. I always recommend calling your doctor but based on what I’ve been seeing listed as symptoms and my experience with anxiety/panic attacks, that’s my guess.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "ftf7gxi",
+          "parent_id": "gyv6uz",
+          "parent_type": "post",
+          "author": "RedditsPhillyStan",
+          "created_utc": 1591659322,
+          "text": "obviously there are exceptions but if you have COVID its likely you also have a fever. I have bad anxiety too and was freaking out and had to call my sister who's a doctor and she basically said, \"if it feels like you're going thru menopause then you should go to the hospital\"",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "post_id": "fx4jzp",
+      "subreddit": "COVID19positive",
+      "created_utc": 1586343914,
+      "author": "fivethousandmoths",
+      "title": "Random chill and aches?",
+      "text": "Has any one had symptoms of chills and aches just for it to go away in a few hours and then have one nasal blocked? Maybe one of their first symptoms?",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "fms2io8",
+          "parent_id": "fx4jzp",
+          "parent_type": "post",
+          "author": "Charton-Breezy",
+          "created_utc": 1586344386,
+          "text": "Maybe google corona symptoms....",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "fms2kiv",
+              "parent_id": "fms2io8",
+              "parent_type": "comment",
+              "author": "fivethousandmoths",
+              "created_utc": 1586344437,
+              "text": "Already have but it seems corona patients get different symptoms then what they post.",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "comment_id": "fmtet1z",
+          "parent_id": "fx4jzp",
+          "parent_type": "post",
+          "author": "-Jack-Tripper-",
+          "created_utc": 1586371509,
+          "text": "I started with goosebumps or chills the first day. Also diarrhea and then loss of appetite followed. Then the roller coaster of on again off again symptoms.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "post_id": "j28jop",
+      "subreddit": "COVID19_support",
+      "created_utc": 1601414603,
+      "author": "82bazillionguns",
+      "title": "Donating Blood",
+      "text": "As I understand it, blood has been in short supply even before COVID-19. It also seems that people that have had COVID-19, but now recovered should donate blood because they have antibodies. Has anyone donated blood?",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "g7441pb",
+          "parent_id": "j28jop",
+          "parent_type": "post",
+          "author": "LockSport74235",
+          "created_utc": 1601418854,
+          "text": "I did but I was rejected.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "g74c61l",
+          "parent_id": "j28jop",
+          "parent_type": "post",
+          "author": "wardimus",
+          "created_utc": 1601423486,
+          "text": "I had COVID-19 in late April and was able to begin donating convalescent blood starting June 1.  Since then I have donated convalescent plasma six times.  I'm continuing to donate as long as my blood tests positive for antibodies.  Definitely think this is a good thing to do, if you are eligible.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "g74tlho",
+          "parent_id": "j28jop",
+          "parent_type": "post",
+          "author": "nifflerqueen",
+          "created_utc": 1601433141,
+          "text": "I donated blood last week. My blood was tested for antibodies. None were detected.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "g74tohc",
+              "parent_id": "g74tlho",
+              "parent_type": "comment",
+              "author": "82bazillionguns",
+              "created_utc": 1601433184,
+              "text": "How long ago did you test positive for COVID-19?",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": [
+                {
+                  "comment_id": "g74tv04",
+                  "parent_id": "g74tohc",
+                  "parent_type": "comment",
+                  "author": "nifflerqueen",
+                  "created_utc": 1601433280,
+                  "text": "I should state that I did not have covid, but I have had two test since April. But I thought I could be one of those who had it before April since I got very ill around February. This was my work around of getting tested for antibodies.",
+                  "emotion": "",
+                  "emotional_target": "",
+                  "replies": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": "fo8mym",
+      "subreddit": "COVID19positive",
+      "created_utc": 1585069393,
+      "author": "S1nisterDuck",
+      "title": "Are you COVID-19 Positive? Answer the poll below.",
+      "text": "[View Poll](https://www.reddit.com/poll/fo8mym)",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "fldwvkc",
+          "parent_id": "fo8mym",
+          "parent_type": "post",
+          "author": "Beachhouse15",
+          "created_utc": 1585073293,
+          "text": "Only confirmed positive?   Here is the USA, we are barely testing anybody.  I each confirmed positive may equal 50 unconfirmed but infected.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "fldzomh",
+          "parent_id": "fo8mym",
+          "parent_type": "post",
+          "author": "Bigbadbackroom",
+          "created_utc": 1585074836,
+          "text": "I’m still waiting to be tested",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "fle5z32",
+          "parent_id": "fo8mym",
+          "parent_type": "post",
+          "author": "hey__its__jo",
+          "created_utc": 1585078223,
+          "text": "I’m a test negative presumed positive. It’s incredibly frustrating because I have every single symptom of covid and my progression of symptoms match to a T. The dr. And nurses all told me that they are 90% sure it’s a false negative but I can’t go get retested because we have a test kit shortage in Oregon.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "post_id": "g1fp04",
+      "subreddit": "COVID19positive",
+      "created_utc": 1586904384,
+      "author": "Desaturating_Mario",
+      "title": "I know Asthma is already a risk, but how bad is exercise-induced asthma if I don’t need to use an inhaler or anything?",
+      "text": "Been seeing more and more news about this virus and I’m just wondering from any of y’all. Or even if some of you who have asthma and have been diagnosed positive can tell me your story.",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "fnfkrox",
+          "parent_id": "g1fp04",
+          "parent_type": "post",
+          "author": "Xerocord_",
+          "created_utc": 1586909994,
+          "text": "[here ](https://www.reddit.com/r/COVID19positive/comments/fxr7j5/anyone_with_asthma_out_on_the_other_side/?utm_source=share&amp;utm_medium=ios_app&amp;utm_name=iossmf), hope this helps",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "fnfrpde",
+              "parent_id": "fnfkrox",
+              "parent_type": "comment",
+              "author": "Desaturating_Mario",
+              "created_utc": 1586914069,
+              "text": "Thank you!",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "comment_id": "fnmp7gm",
+          "parent_id": "g1fp04",
+          "parent_type": "post",
+          "author": "snotlingfondler",
+          "created_utc": 1587075541,
+          "text": "Good news! Recent data hasn’t shown a big correlation between asthma sufferers and more severe outcomes (it was mentioned either today or yesterday on Dr John Campbell’s daily updates). Link [here](https://www.youtube.com/user/Campbellteaching) .",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "fnr2rb2",
+              "parent_id": "fnmp7gm",
+              "parent_type": "comment",
+              "author": "Desaturating_Mario",
+              "created_utc": 1587177899,
+              "text": "This is good to know. Thank you for your response",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": "ib3uxy",
+      "subreddit": "COVID19positive",
+      "created_utc": 1597624090,
+      "author": "Gravelord-Neat-O",
+      "title": "Help understanding the test",
+      "text": "My grandfather had something we ASSUME was covid like 3 months ago. He was very sick for a couple of weeks and has been slowly getting better. My grandmother never had anything wrong and she lives with him with minimal safety precautions for herself.\n\n&amp;#x200B;\n\nToday my sister thought it would be cute (since hes doing so much better) to perform a Fortress Igg Igm test to see if he had it for sure, but when we ran the test with the drop of blood, all 3 of the lines came back positive.\n\nThis apparently means the virus is active and the body is fighting against it, but neither he or my grandmothr have been exposed outside of their homes, no visits, everything coming in is being desinfected by alcohol, etc. and he looks so well and healthy.\n\n&amp;#x200B;\n\nCan the virus come in, make you sick and then go dormant again?\n\nWhat is the efficiency of these tests in figuring out if he really did had covid or something else?",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "g1sotc0",
+          "parent_id": "ib3uxy",
+          "parent_type": "post",
+          "author": "rx63787",
+          "created_utc": 1597630253,
+          "text": "I believe this test does not necessarily mean the virus is active, although it may be.\n\nFrom the FDA website&gt;\n\nWhen IgM antibodies are present, they can indicate that a patient has an active or recent infection with SARSCoV-2. IgG antibodies develop later following infection, and generally do not begin to appear until 7 – 10 days after infection. When IgG antibodies are present it, often indicates a past infection but does not exclude recently infected patients who are still contagious, especially if detected with IgM antibodies. It is unknown how long IgM or IgG antibodies to SARS-CoV-2 will remain present in the body after infection and if they confer immunity to infection.    \n\n\nSource:  [https://www.fda.gov/media/136623/download](https://www.fda.gov/media/136623/download)",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "g1sqpk3",
+              "parent_id": "g1sotc0",
+              "parent_type": "comment",
+              "author": "Gravelord-Neat-O",
+              "created_utc": 1597631457,
+              "text": "Thanks for replying.\n\nDo you know if these antibodies develop from any virus infection or are they specifically for covid or other sars related virus?",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": [
+                {
+                  "comment_id": "g1urb62",
+                  "parent_id": "g1sqpk3",
+                  "parent_type": "comment",
+                  "author": "rx63787",
+                  "created_utc": 1597670888,
+                  "text": "My impression is that these antibodies are SARS-CoV-2 specific.  Clearly there is still so much more to learn about this virus and its after-effects.",
+                  "emotion": "",
+                  "emotional_target": "",
+                  "replies": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": "hw89r0",
+      "subreddit": "COVID19positive",
+      "created_utc": 1595474304,
+      "author": "ecv82",
+      "title": "Symptoms come and go?",
+      "text": "I (38F) am assumed positive.  My 1 year old tested positive on Sunday and had very mild symptoms. \nI wanted to ask:\n\ndo you notice you feel like your symptoms come and go throughout the day? \n\nI feel most lightheaded / dizzy after eating.\n\nHere is a list of my symptoms (got the idea from other on the subreddit)\nSunday- headache\n\nMonday 7/20- sneezing, winded at times.\n\nTues 7/21- body aches, sneezing, sore throat (like nasal drainage), cold but no fever, winded at times.\n\nWed 7/22 light headed, chills, temperature of 99.5, winded, sore thoat, stuffy nose. Juggling between feeling fine and feeling sick. Headache, body aches. \n\nI was tested Sunday but still pending results.  Overweight but no underlining conditions.",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "fyy6474",
+          "parent_id": "hw89r0",
+          "parent_type": "post",
+          "author": "sickertly",
+          "created_utc": 1595478191,
+          "text": "Mine definitely are on a “schedule”\n\nWake up in the morning, feel great! \n\nAfter I eat, not so great\n\nEvenings to about 9pm: restless and achy can’t get “comfortable” \n\nSleep\n\nRepeat",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "fyz2k4a",
+          "parent_id": "hw89r0",
+          "parent_type": "post",
+          "author": "Chiaro22",
+          "created_utc": 1595507524,
+          "text": "Yes, from day to day too.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "post_id": "kqdidk",
+      "subreddit": "COVID19positive",
+      "created_utc": 1609781899,
+      "author": "Gc2524",
+      "title": "7th day after exposure, 4th day of symptoms, tested negative",
+      "text": "I tested negative yesterday but I’m still experiencing what feels like a mild cold/allergies, just a lot of sneezing, stuffy nose and sore throat. Did I luck out and just get a cold or should I get retested to make sure?",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "gi36jjk",
+          "parent_id": "kqdidk",
+          "parent_type": "post",
+          "author": "tessanicole5",
+          "created_utc": 1609782469,
+          "text": "probably a cold but I would retest again in a couple days to be extra sure",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "gi38rkv",
+          "parent_id": "kqdidk",
+          "parent_type": "post",
+          "author": "Ashamed_Equal",
+          "created_utc": 1609783490,
+          "text": "Retest to be sure! My mom and brother are in the same boat because we all had the same exposure to the people who were positive and both their tests are negative (the odds were not in my favor tho :/). They’re also getting retested.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "gi3ck2z",
+          "parent_id": "kqdidk",
+          "parent_type": "post",
+          "author": "WheezingGopher",
+          "created_utc": 1609785245,
+          "text": "could be the cold or flu. could be a false negative",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "gi4ge94",
+          "parent_id": "kqdidk",
+          "parent_type": "post",
+          "author": "Inducekarma",
+          "created_utc": 1609804285,
+          "text": "The timing of the test is very important.. if you test too early you will test negative.  There are a bunch of articles on this.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "gi53x91",
+              "parent_id": "gi4ge94",
+              "parent_type": "comment",
+              "author": "Gc2524",
+              "created_utc": 1609816385,
+              "text": "Yeah I tested in the optimal range after symptoms, started having a sneeze and all other symptoms cleared up so I think I’m probably good",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": "gjjgm7",
+      "subreddit": "COVID19positive",
+      "created_utc": 1589450623,
+      "author": "Hikaro345",
+      "title": "Is my sense of smell and taste recovering a good sign?",
+      "text": "",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "fqlv9kn",
+          "parent_id": "gjjgm7",
+          "parent_type": "post",
+          "author": "TheGalaxyEater",
+          "created_utc": 1589466713,
+          "text": "Sorry, didn't lost my sense of smell and taste but it sure sounds like a positive sign for you!",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "fqmf7hm",
+          "parent_id": "gjjgm7",
+          "parent_type": "post",
+          "author": "Krappatoa",
+          "created_utc": 1589476448,
+          "text": "Doesn’t sound like a bad thing.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "fqw8del",
+          "parent_id": "gjjgm7",
+          "parent_type": "post",
+          "author": "dirtydom79",
+          "created_utc": 1589695811,
+          "text": "I lost my taste and smell around April 7th. Returned around April 30th. Still testing positive. It’s definitely a good sign but doesn’t mean your clear.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "post_id": "kuwr55",
+      "subreddit": "COVID19positive",
+      "created_utc": 1610345325,
+      "author": "Sethdarkus",
+      "title": "I hope I’m not relapsing",
+      "text": "Ok so i drank some fairlife chocolate milk and it tastes different than usual. The orange juice brand I I use to like taste weird to.\n\nSo I really am worried I might have it again \n\nI feel fine no other symptoms. \n\nOther than the fact I been tired all day",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "giv8y1u",
+          "parent_id": "kuwr55",
+          "parent_type": "post",
+          "author": "hhbug1996",
+          "created_utc": 1610364423,
+          "text": "Check your fridge to make sure it’s not temperature related.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "gixhkk1",
+              "parent_id": "giv8y1u",
+              "parent_type": "comment",
+              "author": "Sethdarkus",
+              "created_utc": 1610401070,
+              "text": "You may be onto something, the miniature ones I buy for work lunch taste fine the ones I bought at a Walmart I don’t usually go to taste off like they have no flavor.\n\nMy sense of taste and smell haven’t been the same since I had covid in Aug.\n\nA French yogurt i use to love now taste disgusting and makes me want to puke because I can’t taste Vanilla still",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": [
+                {
+                  "comment_id": "gixmu83",
+                  "parent_id": "gixhkk1",
+                  "parent_type": "comment",
+                  "author": "hhbug1996",
+                  "created_utc": 1610403563,
+                  "text": "My brother still can’t smell and he had it in November. I do random smell tests (never had COVID so I’m just being cautious) and the my minced garlic smelled off and my heart dropped - looked down and it had dried out 😂 we jump to the worst these days!",
+                  "emotion": "",
+                  "emotional_target": "",
+                  "replies": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": "jhvsl5",
+      "subreddit": "COVID19positive",
+      "created_utc": 1603641814,
+      "author": "DontQuoteMeOnThat7",
+      "title": "Ice cold toes? Can’t get them warm..",
+      "text": "As title says, was wondering if anyone else has had ice cold toes? \n\nNo rash on them right now but even with socks or a heated blanket, can’t get them warm.",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "ga2hb1h",
+          "parent_id": "jhvsl5",
+          "parent_type": "post",
+          "author": "Mucuzplug",
+          "created_utc": 1603641858,
+          "text": "Yes! Feet have been so cold. Live in socks and slippers.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "ga2hdx3",
+              "parent_id": "ga2hb1h",
+              "parent_type": "comment",
+              "author": "DontQuoteMeOnThat7",
+              "created_utc": 1603641901,
+              "text": "Glad I’m not the only one. Thought I was going crazy.. Did you test positive?",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": [
+                {
+                  "comment_id": "ga2iiwn",
+                  "parent_id": "ga2hdx3",
+                  "parent_type": "comment",
+                  "author": "Mucuzplug",
+                  "created_utc": 1603642512,
+                  "text": "Yes! In day 13. I take a lot of hot showers or soak my feet. Feet and hands “fall asleep” really easily too.",
+                  "emotion": "",
+                  "emotional_target": "",
+                  "replies": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "comment_id": "ga2o4dv",
+          "parent_id": "jhvsl5",
+          "parent_type": "post",
+          "author": "Frank-N-Beanz",
+          "created_utc": 1603645478,
+          "text": "Had the same.  \n\nWearing knee length wool socks helped a little.\n\nBut what helped most was massaging my calves and doing some breathing exercises.\n\n\nBellows breath:\n\nhttps://www.yogapedia.com/definition/8694/bellows-breath\n\nhttps://www.normalbreathing.com/warm-hands-feet/",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "post_id": "ix0rxd",
+      "subreddit": "COVID19positive",
+      "created_utc": 1600696183,
+      "author": "iridescent_skiess",
+      "title": "any remedies to help with getting over covid? i prefer anything natural. thanks!",
+      "text": "",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "g694qd6",
+          "parent_id": "ix0rxd",
+          "parent_type": "post",
+          "author": "wendybendey",
+          "created_utc": 1600808515,
+          "text": "Zinc, vitamin D and Pepcid plus NAC are some of the top recommendations from the covid research/science forum on here. Vitamin D takes time to work though...so many people think they can start taking it and feel better right away. If your levels are low it takes a bit of time. Definitely had some success with zinc personally but not for the GI issues. If you have a severe case most studies recommend steroids and blood thinners, and don’t bother with natural remedies.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}

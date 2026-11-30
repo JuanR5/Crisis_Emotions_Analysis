@@ -1,0 +1,1181 @@
+{
+  "batch": 2,
+  "seed": 42,
+  "items": 100,
+  "subreddits": [
+    "COVID19_support",
+    "COVID19positive"
+  ],
+  "created": "2026-11-30T11:20:51+00:00",
+  "filters": {
+    "max_comments": 50,
+    "min_comments": 1,
+    "min_title_words": 5,
+    "dropped_comment_authors": [
+      "AutoModerator"
+    ],
+    "dropped_texts": [
+      "[deleted]",
+      "[removed]",
+      "empty"
+    ],
+    "excluded_posts_from_other_batches": 12
+  },
+  "threads": [
+    {
+      "post_id": "glys17",
+      "subreddit": "COVID19positive",
+      "created_utc": 1589796628,
+      "author": "AutoModerator",
+      "title": "Daily Discussion - May 18, 2020",
+      "text": "As per the rules, posts are only allowed to be first-hand experiences of COVID-19.\n\nPlease use this thread as a place to ask questions or chat about the current situation.",
+      "emotion": "neutral",
+      "emotional_target": "The platform",
+      "comments": [
+        {
+          "comment_id": "fr0kk16",
+          "parent_id": "glys17",
+          "parent_type": "post",
+          "author": "ecook126",
+          "created_utc": 1589798910,
+          "text": "I noticed a loss of taste and smell on Friday 5/15, I immediately went to get tested and isolated pending results. I got a negative test back yesterday afternoon. I still have no taste or smell. The doc says I’m free to return to work today, but I’m still slightly nervous. What are the odds the test was a false negative? I do not have any other symptoms and I don’t want to be irresponsible if there is still a chance I could spread it around.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "fr0ou47",
+              "parent_id": "fr0kk16",
+              "parent_type": "comment",
+              "author": "JayJ_9",
+              "created_utc": 1589802750,
+              "text": "The tests are only 70% accurate, if I were you I would say self isolate for a couple weeks and see how it goes. If you havent really got a choice and have to go back to work soon then try and wear a mask at all times and try to keep a safe distance from everybody. Make sure you wash your hands regularly and wipe down shared surfaces",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": []
+            },
+            {
+              "comment_id": "fr3srq4",
+              "parent_id": "fr0kk16",
+              "parent_type": "comment",
+              "author": "MinnyLakes",
+              "created_utc": 1589865263,
+              "text": "Loss of smell is a better indicator than whatever the test tells you. I would assume you have it... If you're forced to work wear a mask and distance as much as you can...",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "comment_id": "fr0zrs1",
+          "parent_id": "glys17",
+          "parent_type": "post",
+          "author": "lp608",
+          "created_utc": 1589810392,
+          "text": "I got a sudden batch of what a would describe as mosquito bites on my feet and ankles yesterday, 7 on each and 14 total. I go outside on the back porch daily but never have had this. They itch like hell. Could this be covid related hives?",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "fr8avtr",
+              "parent_id": "fr0zrs1",
+              "parent_type": "comment",
+              "author": "Cleanthe12",
+              "created_utc": 1589973730,
+              "text": "Yes I have the same thing ... Can happen in the beginning/ on the onset or long after even if you have been what they call « asymptomatic »... It is related definitely !",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": [
+                {
+                  "comment_id": "fra5skd",
+                  "parent_id": "fr8avtr",
+                  "parent_type": "comment",
+                  "author": "lp608",
+                  "created_utc": 1590010799,
+                  "text": "Do you have a pic? Did you test positive and what symptoms have you had?",
+                  "emotion": "",
+                  "emotional_target": "",
+                  "replies": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "comment_id": "fr1cg8h",
+          "parent_id": "glys17",
+          "parent_type": "post",
+          "author": "kd691",
+          "created_utc": 1589817281,
+          "text": "Anybody here who suffered terrible pain above the eyes and headaches as symptoms of covid19? I am having such pain and fever from the last night and just want to know whether anybody faces such symptoms.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "fr25s7x",
+              "parent_id": "fr1cg8h",
+              "parent_type": "comment",
+              "author": "Trolocakes",
+              "created_utc": 1589831635,
+              "text": "Terrible pain above your eyes sounds like your sinuses. Headaches aren't uncommon with COVID-19, and it can cause some upper respiratory symptoms, so it's possible. The fever would be a reason to get tested. It would be wise to get tested if you can and self-isolate if you aren't already doing so, at the very least until your fever has subsided for 72 hours (I think that's the general guideline).",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": [
+                {
+                  "comment_id": "fr2k2rt",
+                  "parent_id": "fr25s7x",
+                  "parent_type": "comment",
+                  "author": "kd691",
+                  "created_utc": 1589838673,
+                  "text": "I am self isolating and will get tested since my fever still hasn't subsided. Thanks for your advice.",
+                  "emotion": "",
+                  "emotional_target": "",
+                  "replies": [
+                    {
+                      "comment_id": "fr3lnmb",
+                      "parent_id": "fr2k2rt",
+                      "parent_type": "comment",
+                      "author": "Diane_homebound",
+                      "created_utc": 1589860148,
+                      "text": "Headache was my husband first symptom!  It lasted for the first 2 weeks....  His hurt in the back of the head mostly.",
+                      "emotion": "",
+                      "emotional_target": "",
+                      "replies": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "comment_id": "fr3st88",
+              "parent_id": "fr1cg8h",
+              "parent_type": "comment",
+              "author": "MinnyLakes",
+              "created_utc": 1589865296,
+              "text": "Yeah this was one of my earlier symptoms. Severe pain above the eyes and headaches above the eyes",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": []
+            },
+            {
+              "comment_id": "fr42mzq",
+              "parent_id": "fr1cg8h",
+              "parent_type": "comment",
+              "author": "70kph",
+              "created_utc": 1589873723,
+              "text": "i would see if i could tele doctor if possible? i didn’t necessarily experience headaches but my entire body was fatigued, including my eyes, which made looking at screens and harsh lighting pretty hard. this caused strain and a headache a few times.\n\nalso, seasonal allergies kicked in so that hurt my chest and my sinuses way more than i feel was fair, which might apply to you as well! just a guess, i might consider calling a teledoc!\n\nhope you feel better! dm if you need to talk",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": [
+                {
+                  "comment_id": "fr46jq8",
+                  "parent_id": "fr42mzq",
+                  "parent_type": "comment",
+                  "author": "kd691",
+                  "created_utc": 1589877571,
+                  "text": "Thanks for your advice, but my fever is gone now and headaches have also reduced considerably. I was a bit scared that I had covid because my father is 51 and diabetic and also suffers from asthma. I had actually called my doc yesterday and he prescribed some meds and they worked wonders. Again, thanks for your care though.",
+                  "emotion": "",
+                  "emotional_target": "",
+                  "replies": [
+                    {
+                      "comment_id": "fr493u0",
+                      "parent_id": "fr46jq8",
+                      "parent_type": "comment",
+                      "author": "70kph",
+                      "created_utc": 1589880233,
+                      "text": "okay i’m glad! and totally understandable! stay safe, and anytime:)",
+                      "emotion": "",
+                      "emotional_target": "",
+                      "replies": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "comment_id": "fr2mwbb",
+          "parent_id": "glys17",
+          "parent_type": "post",
+          "author": "BlazingNailsMcGee",
+          "created_utc": 1589840111,
+          "text": "Are throat swabs accurate?",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "fr2uhuq",
+              "parent_id": "fr2mwbb",
+              "parent_type": "comment",
+              "author": "sn0wgh0ul13",
+              "created_utc": 1589844139,
+              "text": "Curious about this too, got mine done today after a negative strep test.",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": [
+                {
+                  "comment_id": "fr2vccu",
+                  "parent_id": "fr2uhuq",
+                  "parent_type": "comment",
+                  "author": "BlazingNailsMcGee",
+                  "created_utc": 1589844607,
+                  "text": "Yeah because I have the symptoms and I got the throat one since it was available without a prescription got my results as negative and my doc gave me a script for a “real” test and his reference to it as the nasal one being real makes me doubt the accuracy of the throat swab. I’ve read it’s 50% accurate. That’s just flipping a coin. \n\nIt’s unfair for those without insurance/means to get a prescription to get a less accurate test and in turn spread it within their communities unchecked.",
+                  "emotion": "",
+                  "emotional_target": "",
+                  "replies": [
+                    {
+                      "comment_id": "fr2vosr",
+                      "parent_id": "fr2vccu",
+                      "parent_type": "comment",
+                      "author": "sn0wgh0ul13",
+                      "created_utc": 1589844800,
+                      "text": "My doc did warn me that they’re still a chance it could false react, which is understandable. But my hospital ran out of nasal swabs. I’m lucky to where my insurance covers it all, but you’re right. It is unfair.",
+                      "emotion": "",
+                      "emotional_target": "",
+                      "replies": [
+                        {
+                          "comment_id": "fr2w32m",
+                          "parent_id": "fr2vosr",
+                          "parent_type": "comment",
+                          "author": "BlazingNailsMcGee",
+                          "created_utc": 1589845025,
+                          "text": "Yes agreed but I hope the numbers of throat tests and their negatives aren’t being counted in the total (although they probably are), it seems skewed. Makes me doubt how much it’s all just collecting money from insurance vs actually wanting people who need it to get tested promptly and accurately. The throat swab test takes even longer to get results and we waiting about 2 hrs longer to get that over the nasal swab(results in 24 hrs).",
+                          "emotion": "",
+                          "emotional_target": "",
+                          "replies": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "comment_id": "fr2zzrq",
+          "parent_id": "glys17",
+          "parent_type": "post",
+          "author": "gardengirl2112",
+          "created_utc": 1589847201,
+          "text": "I am freaking out a little. Yesterday, I felt so tired. When I took my temp before bed, it was 99.3. I usually am around 97.6, so that’s high for me. I slept all day today, and my temp has hovered around 98.8 all day. I have anxiety and it’s right before my period (sorry fellas), so could this be hormonal? I haven’t left the house except to grocery shop a couple of times. I am now so scared that I picked this up somewhere. I’m 37, a little overweight, and really scared right now. How did your symptoms start? When is it best to go to the doctors? My SO keeps telling me that I’m not sick and that I’m making a big deal of this, but he honestly doesn’t know how I’m feeling.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "fr3ma8i",
+              "parent_id": "fr2zzrq",
+              "parent_type": "comment",
+              "author": "Diane_homebound",
+              "created_utc": 1589860568,
+              "text": "There’s so many other things that can cause a fever...but, technically, most doctors will say you don’t have a true fever til your temp reaches 100.4.  That said, I’d isolate to make sure it returns to your normal.  We are living in a time where if you feel like you are not yourself physically at all, you should protect your family, friends, and community and stay back to be sure not to pass it around.  You could have a mild case, who knows?!  But, the next person who picks it up from you might not...",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": []
+            },
+            {
+              "comment_id": "fr4356h",
+              "parent_id": "fr2zzrq",
+              "parent_type": "comment",
+              "author": "70kph",
+              "created_utc": 1589874208,
+              "text": "it’s understandable that you’re worried. i definitely would keep an eye on it, since it’s out of the norm for you, but the best course of action right now is to rest and, if in a day or two you feel like more symptoms are occurring or your temp gets higher, then i would see about telemedicine. and if not that, then call your hospital and see if they can advise you on testing.\n\nif you do have it, i can give you the way i treated myself. i’m 22, f, and i got symptoms on march 28. ten people i know got it (or suspect got it... but i know for a fact they got it since they’re still healing lol) and i’m glad to report that we’re all doing good (different rates of healing, mine being the longest.)\n\nmy number one rule is probably to stay off social media or the news so you don’t scare yourself - fear can be debilitating and i know personally that it made my experience worse than it needed to be. i kept reading all the bad news... but forgot to even look at the hundreds of thousands of people who are healing and recovering through this. even in china, where the outbreak was bad, and so many people were okay.\n\nand aside from that i suggest you rest, keep a lot of water on hand (i mean A LOT, hydration is a key way to give your body the ability to flush out), and sleep at an incline. that helped me feel more comfortable.\n\ndm if you need to talk!",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": [
+                {
+                  "comment_id": "fr4ejp8",
+                  "parent_id": "fr4356h",
+                  "parent_type": "comment",
+                  "author": "gardengirl2112",
+                  "created_utc": 1589885689,
+                  "text": "Thank you! ❤️",
+                  "emotion": "",
+                  "emotional_target": "",
+                  "replies": []
+                },
+                {
+                  "comment_id": "fr4iktv",
+                  "parent_id": "fr4356h",
+                  "parent_type": "comment",
+                  "author": "gardengirl2112",
+                  "created_utc": 1589889243,
+                  "text": "Your stories about friends and yourself being on the upswing is very helpful - thank you for sharing that. And I’m so happy you are feeling better! Staying off social media is what I need to do - there’s so many scary stories out there! Reddit has been helpful because I feel I can get straight-forward info. \n\nThank you again for your response! It was very helpful. And I’m going to drink tons of water! :). Take care!",
+                  "emotion": "",
+                  "emotional_target": "",
+                  "replies": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "comment_id": "fr30it0",
+          "parent_id": "glys17",
+          "parent_type": "post",
+          "author": "ME0ct0",
+          "created_utc": 1589847499,
+          "text": "I went out grocery shopping for the first time since I got sick (luckily I live with my family and they have been able to do that) and it was a horrible experience. Outside of the complete disregard people had for distancing within the store (WTF), I made it through the produce section and down one isle before I felt like I was ready to go back to bed. I am set to go back to work on Wednesday and I am feeling doubtful about getting through the shift. For real, please make sure you take it easy when getting back into activities. It can knock you down real quick.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "fr43bfj",
+              "parent_id": "fr30it0",
+              "parent_type": "comment",
+              "author": "70kph",
+              "created_utc": 1589874373,
+              "text": "i’m glad you’re feeling better! and i agree, physical activities afterwards need to be played by ear... around day 40 after having symptoms, i finally was able to walk around and talk without being breathless, so i helped my sister shop at target. i literally wanted to be back home and resting within 15 minutes! but i’m glad i went, i needed something normal to do after days of sleeping on a beanbag.\n\nstay hydrated and rest a lot! i’m glad you’re doing better!",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "comment_id": "fr3ig4v",
+          "parent_id": "glys17",
+          "parent_type": "post",
+          "author": "CCP_Junkie",
+          "created_utc": 1589858103,
+          "text": "🍆 ️",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "fr3n4uj",
+          "parent_id": "glys17",
+          "parent_type": "post",
+          "author": "peachdoxie",
+          "created_utc": 1589861149,
+          "text": "For those of you who were patients in a hospital (or know someone who was), what did you bring with you when you went? What did you wish you had brought? What was allowed? What wasn't? As of yet I don't have any symptoms, but I want to be prepared in case I do get it and have to go to the ER.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "fr3v4a6",
+          "parent_id": "glys17",
+          "parent_type": "post",
+          "author": "peeps-mcgee",
+          "created_utc": 1589867125,
+          "text": "Did anyone get sick despite taking every precaution?\n\nFor months, I have barely left my home, wear a mask every time I do, wipe every grocery down, diligently wash hands, etc. As far as I’m aware, my parents have followed the same protocol. And as far as I’m aware, none of us have contracted the virus. \n\nHowever, my parents are in Florida where things are starting to open and I am worried about them. I am up north in NJ and trying to figure out whether we can safely see each other. \n\nFor anyone who has tested positive (or knows someone who has) - did you get sick DESPITE diligently taking precautions, or is it something that happened as you went about daily life fairly normally? If you feel you were being cautious, please share what precautions you were taking! Thank you in advance.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "fr42ddy",
+              "parent_id": "fr3v4a6",
+              "parent_type": "comment",
+              "author": "70kph",
+              "created_utc": 1589873467,
+              "text": "my friends brother in law got tested and had it! we’re pretty certain that he’s the root of why her entire family suddenly got sick (they didn’t test bc they just thought it was a bad cold, one of my friends normally uses an inhaler and just thought her cold was particularly rough). but they were cautious.\n\ni was especially cautious, and the three weeks of staying at home, i left the house once to get it. but, someone we knew who we came in close contact with got really sick (turned away for testing but a nurse told him he likely had it), and in turn i got sick in march despite living in my room for almost a month, i got it. \n\nwe really did try! but at least i didn’t spread it to anyone, and i’m recovering:)\n\nedit: the precautions we were taking were working from home, ordering food from the stores as opposed to going to the store, and washing our hands and using masks when we were able to get our hands on some. should be noted that some people in our house had to work for a while during the start of pandemic, and we did need to go get food/water when we couldn’t order it.",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": [
+                {
+                  "comment_id": "fr4udd8",
+                  "parent_id": "fr42ddy",
+                  "parent_type": "comment",
+                  "author": "peeps-mcgee",
+                  "created_utc": 1589897050,
+                  "text": "Were you wiping down groceries/deliveries that were coming into your house too?",
+                  "emotion": "",
+                  "emotional_target": "",
+                  "replies": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "comment_id": "frbjyrf",
+          "parent_id": "glys17",
+          "parent_type": "post",
+          "author": "Cleanthe12",
+          "created_utc": 1590045127,
+          "text": "I’m presumed positive from doctors, ( close contact with positive in March) couldn’t test for PCR cause doctors thought it was too late, waiting for the sero/ antibodies but not quite sure since tests don’t seem reliable in my country ( France) even doctors say so ...\nI had hives on the onset but didn’t care/didn’t know at the time, then I had a bit of fever for some days but not much,and sore throat and a bit of a dry cough and a light SOB, then GI symptoms lasting for weeks, body aches ( leg aches especially) chest pain, headaches ( neck and behind the eyes) tachycardia, covid fingers and knees ( turning purple/ red) and then now everything is kind of better but still have hives/ beginning itchy and pink then turning sometimes into bubbles filled with liquid then a red dot, not much and mostly on my legs but on my arms as well ... Don’t have pics cause it’s ever changing very itchy in the beginning then less itchy towards the end,and not very impressive ( four on the ankles/knees two on the arms at the moment) and don’t even know how to add it on here/ or imgur ...But here is a link ... \nhttps://www.livescience.com/skin-rashes-covid-19-symptoms.html",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "post_id": "lp4hw0",
+      "subreddit": "COVID19positive",
+      "created_utc": 1613935622,
+      "author": "Payton_livia",
+      "title": "Lupus diagnosis , I have Covid again but read how I found out.. It’s puzzling to me.",
+      "text": "Today the  health department called me and told me I tested positive for Covid  February 19th. I said  what do you mean,  I haven’t even been tested for Covid. I didn’t even have a nose swab test done. \n\nI said I did have routine blood work done the 12th but my doctors told me that my blood work was normal last Wednesday. The only thing that seemed off too me was the traces of blood in my in my urine, but the doctors didn’t discuss it. \nAround this time I wasn’t feeling very well though. Felt like I was in a lupus flare up. I also thought I was having kidney issues. \nWhat’s  ironic to me is even  the health department didn’t really understand my case in their system. They  are going to escalate my case and get more information about it.  They said they don’t usually do blood work. It’s usually the nasal swab . She said the blood tests looks for anti antibodies  and is not used routinely for diagnostic for Covid.  \n\nObviously my blood work wasn’t normal and the doctors office left out important information.\nI didn’t go to the doctors to be tested for Covid. I just had a 6 months wellness visit with routine blood work. \nI’ve been around all kinds of people. \nI’m a health care worker/ home health aide. \nI have exposed myself to many people. \nI can’t help but feel guilty if something happens to one of my clients. \nIt’s hard for me to differentiate lupus symptoms from something else because  I’ve been off a  treatment plan for months now  so I’m constantly ill but, I’m going to a new Rhuematologist soon.  \n\nCovid and lupus have some of the same symptoms. \nLast time I had Covid  in November. I  just thought I was having  lupus and kidney problems w some cold chills, muscle aches, and fatigue. My Urnalysis was normal. They wanted to Covid test me just in case. I got the rapid test done and it was positive. \n\nThis is just so puzzling I guess.",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "go9ldlw",
+          "parent_id": "lp4hw0",
+          "parent_type": "post",
+          "author": "lkswartz0687",
+          "created_utc": 1613941046,
+          "text": "Yep - There are a lot of symptom overlaps. I was neglected a rheumatology referral for my Long COVID symptoms until I was tested for Lupus. It, of course, came back negative.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "go9m2wd",
+              "parent_id": "go9ldlw",
+              "parent_type": "comment",
+              "author": "Payton_livia",
+              "created_utc": 1613941381,
+              "text": "Dang I’m sorry. Yeah it’s confusing. Lupus symptoms are like Covid. Ever since I had Covid my lupus has seemed worse or I’ve been doing worse. Now I have it again so I can’t imagine what the long term affects will be. I did everything right. I wore my mask, stayed at home, even took vitamin D. My mom said high amounts of vitamin D will help me from getting  it again not sure if that’s true but it’s just wild.",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "comment_id": "goa6w9b",
+          "parent_id": "lp4hw0",
+          "parent_type": "post",
+          "author": "PaigeMarieSara",
+          "created_utc": 1613951590,
+          "text": "They're saying some people can continue to test positive for up to 3 months, without continuing to be contageous. Could that possibly be what happend, and the symptoms are all Lupus related?",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "goa8ddg",
+              "parent_id": "goa6w9b",
+              "parent_type": "comment",
+              "author": "Payton_livia",
+              "created_utc": 1613952378,
+              "text": "I heard that! Maybe I never shedded the virus. There making me quarantine. But the first time I had it I had the same symptoms I’m having now just aching, tired, pain in face. I don’t even know \nIt’s very odd.",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": [
+                {
+                  "comment_id": "goaa2qp",
+                  "parent_id": "goa8ddg",
+                  "parent_type": "comment",
+                  "author": "PaigeMarieSara",
+                  "created_utc": 1613953297,
+                  "text": "I'm so sorry you're going through this, whether it's Covid or Lupus, it's got to be so hard to deal with twice in such a short time frame.",
+                  "emotion": "",
+                  "emotional_target": "",
+                  "replies": [
+                    {
+                      "comment_id": "goaazor",
+                      "parent_id": "goaa2qp",
+                      "parent_type": "comment",
+                      "author": "Payton_livia",
+                      "created_utc": 1613953787,
+                      "text": "It’s okay! Thank you! My only symptoms rn are pain in my ears, lymphnodes, and my body hurts a lot. I also had horrible jaw  and neck pain last night that tempted me to go to the ER cause then my face and  neck  started to go numb. I decided not to go. I was gonna go today but then I got this call that I have Covid and I was like ah this must be why I’m feeling this way. \nI’m  also very fatigue and irritable. Not fun,  but I feel grateful that if this is Covid again that I haven’t had respiratory symptoms. I hope it stays mild like the last time. I am thinking it’s time I get the shot.",
+                      "emotion": "",
+                      "emotional_target": "",
+                      "replies": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "comment_id": "goa8v4e",
+          "parent_id": "lp4hw0",
+          "parent_type": "post",
+          "author": "HrtacheOTDncefloor",
+          "created_utc": 1613952644,
+          "text": "I can’t help but wonder if the flare up was what caused the testing to show the covid+ since you’re immune system was at work and there are likely still antibodies in your system.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "goa95n9",
+              "parent_id": "goa8v4e",
+              "parent_type": "comment",
+              "author": "Payton_livia",
+              "created_utc": 1613952801,
+              "text": "Right for sure. I can’t understand why all my blood work looks normal and the doctors called me to tell me that but the health department called me saying I tested positive for Covid a week and two days later. \nhave looked for the results. I can’t find these results on my patient portal or the covid result portal.",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": [
+                {
+                  "comment_id": "goa9cwx",
+                  "parent_id": "goa95n9",
+                  "parent_type": "comment",
+                  "author": "HrtacheOTDncefloor",
+                  "created_utc": 1613952911,
+                  "text": "That super weird. Maybe they got your name mixed up with someone else. Because that’s definitely super odd",
+                  "emotion": "",
+                  "emotional_target": "",
+                  "replies": [
+                    {
+                      "comment_id": "goa9zfj",
+                      "parent_id": "goa9cwx",
+                      "parent_type": "comment",
+                      "author": "Payton_livia",
+                      "created_utc": 1613953247,
+                      "text": "That’s what I thought. They asked  for me specifically though when they left a voicemail. It says the results can take 2-4 days to show up on my patient portal. \nLike  I said in my post, this medical researcher I talked too, was confused too . She’s going to investigate it. \nI’m thinking some of my blood work is missing from my patient portal, like it was Removed.. since the nurse said everything was normal. That’s just my theory.",
+                      "emotion": "",
+                      "emotional_target": "",
+                      "replies": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": "juy3an",
+      "subreddit": "COVID19positive",
+      "created_utc": 1605491016,
+      "author": "scrubgamer01",
+      "title": "I'm beginning to think that Covid 19 is FAKE",
+      "text": "Tested positive via a swab test since 4 days ago and I feel perfectly fine. There's literally nothing wrong with me but according to the tests I have the virus 100%. Idk man this whole thing seems fake.",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "gcg930m",
+          "parent_id": "juy3an",
+          "parent_type": "post",
+          "author": "jnewland1207",
+          "created_utc": 1605491356,
+          "text": "Definitely not fake. I had mild congestion, but my mom was puking, diarrhea, fever, weakness and aches for more than 8 days straight. It affects people differently.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "gcu1lqq",
+              "parent_id": "gcg930m",
+              "parent_type": "comment",
+              "author": "Lowkeyy__NAV",
+              "created_utc": 1605798277,
+              "text": "You been brainwashed not covid 19 Fake virus",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": [
+                {
+                  "comment_id": "gcu2u3o",
+                  "parent_id": "gcu1lqq",
+                  "parent_type": "comment",
+                  "author": "jnewland1207",
+                  "created_utc": 1605798931,
+                  "text": "Lol yeah brainwashed by seeing some of my close family members die from it. Move along troll",
+                  "emotion": "",
+                  "emotional_target": "",
+                  "replies": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "comment_id": "gcg9f0l",
+          "parent_id": "juy3an",
+          "parent_type": "post",
+          "author": "this-is-carrie",
+          "created_utc": 1605491528,
+          "text": "May I ask why you were tested if you have no symptoms? Exposure? Work?",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "gcgaer3",
+              "parent_id": "gcg9f0l",
+              "parent_type": "comment",
+              "author": "scrubgamer01",
+              "created_utc": 1605492039,
+              "text": "I was a stay in worker at this establishment. Some dude in our sleeping quarters suddenly fell ill one day and they had to escort him out of the building because he was showing symptoms associated with having the virus. Three days later his test results came back and he tested positive so naturally the higher ups at my work sent everyone staying in the same room as that guy back home to be swab tested. Me and three others' results came back positive. It's been four days and I actually don't feel anything. I'm beginning to think that people just blew the affects of this virus out of proportion. It's harmless.",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": [
+                {
+                  "comment_id": "gdqc3hs",
+                  "parent_id": "gcgaer3",
+                  "parent_type": "comment",
+                  "author": "this-is-carrie",
+                  "created_utc": 1606447773,
+                  "text": "Def not blowing them out of proportion. But I’m happy to hear you’re asymptomatic/ only have mild symptoms.",
+                  "emotion": "",
+                  "emotional_target": "",
+                  "replies": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "comment_id": "gch0v16",
+          "parent_id": "juy3an",
+          "parent_type": "post",
+          "author": "Legitimate-Safety175",
+          "created_utc": 1605508568,
+          "text": "No, you arent thinking at all.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "post_id": "l88s0m",
+      "subreddit": "COVID19positive",
+      "created_utc": 1611965628,
+      "author": "wyck-thayer",
+      "title": "Tested positive in March - recurring symptoms 11 months later",
+      "text": "I tested positive in early-March. These were early (very scary) days in NYC. I was extremely sick for 21 days. 4 relapses. My wife was pregnant at the time and she also got sick. Thankfully, it wasn’t as bad. The baby is healthy and completely normal. \n\nThe issue is this: My lung function is absolutely terrible. I still get chest pains. I feel like my heart and lungs have aged 50 years. Randomly I’ll get a fever again and feel like I did all those months ago for a day or two and then it clears up. This is almost 11 months out. I’m in my early thirties, a little overweight but not obese. No preexisting conditions. \n\nDoes anyone have information about the longevity of the disease. I assume there must be something from China, but since I was a pretty early case in the US it’s hard to find sources. Obviously, in my more pessimistic moments I worry that this damage is permanent and that it may even shorten my lifespan. I have a young child and I want to see him grow up. Thanks.",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "glbjuka",
+          "parent_id": "l88s0m",
+          "parent_type": "post",
+          "author": "Weird_Surname",
+          "created_utc": 1611971715,
+          "text": "I’m two months out from my diagnoses and I run fevers for days every week. I have good days and then back to having covid symptoms.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "glc3q8l",
+          "parent_id": "l88s0m",
+          "parent_type": "post",
+          "author": "bberlinn",
+          "created_utc": 1611981809,
+          "text": "See /r/covidlonghaulers or bodypolitic.slack.com",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "glc44qw",
+          "parent_id": "l88s0m",
+          "parent_type": "post",
+          "author": "Californiamamaprd",
+          "created_utc": 1611982038,
+          "text": "I got sick in March and I still have cycling symptoms - every month and crushing fatigue. I don’t know when I will return to baseline. It is frustrating.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "glc64w9",
+          "parent_id": "l88s0m",
+          "parent_type": "post",
+          "author": "aolso004",
+          "created_utc": 1611983222,
+          "text": "I’m literally in the same boat. Got it in March, pregnant wife did too. Baby is healthy as well. My symptoms are way better than they used to be but I still have some sob and faster heart rates. Seems to come in 3 week long relapses.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "glc9efw",
+          "parent_id": "l88s0m",
+          "parent_type": "post",
+          "author": "billyboy69696",
+          "created_utc": 1611985291,
+          "text": "I’m kinda surprised a doctor doesn’t do check ups with you especially since you were one of the early ones . People like you I wouldn’t mind help paying to be looked at because like many people just now getting it want to know what happens to the body",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "glccauz",
+          "parent_id": "l88s0m",
+          "parent_type": "post",
+          "author": "theninjaforhire",
+          "created_utc": 1611987277,
+          "text": "Mt Sinai has a post covid clinic that you could look into. Look up “covid long haulers” and “long covid”. You’re not alone, but the good news is that there’s probably not anything measurably wrong with you. The bad news is that there’s probably not anything measurably wrong with you.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "glcfwko",
+              "parent_id": "glccauz",
+              "parent_type": "comment",
+              "author": "justmesayingmything",
+              "created_utc": 1611989946,
+              "text": "I hope you are right about OP but my friend just left the Mt Sanai long haul study after a week of testing of every system in her body and sadly she does have life long neurological and cardiac issues as a result of her covid from June.",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": [
+                {
+                  "comment_id": "glcg5oi",
+                  "parent_id": "glcfwko",
+                  "parent_type": "comment",
+                  "author": "theninjaforhire",
+                  "created_utc": 1611990141,
+                  "text": "Well that’s horrifying.",
+                  "emotion": "",
+                  "emotional_target": "",
+                  "replies": [
+                    {
+                      "comment_id": "glcgxl5",
+                      "parent_id": "glcg5oi",
+                      "parent_type": "comment",
+                      "author": "justmesayingmything",
+                      "created_utc": 1611990753,
+                      "text": "It is, it was a really good experience for her though, she also participated in a study at the University of Miami and got next to no information that was helpful but she said she felt like at Mt Sanai everyone actually understood what was happening and even though she didn't get good answers, she finally got answers so she can move forward knowing what she is up against instead of wondering.",
+                      "emotion": "",
+                      "emotional_target": "",
+                      "replies": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "comment_id": "glcyosj",
+              "parent_id": "glccauz",
+              "parent_type": "comment",
+              "author": "wyck-thayer",
+              "created_utc": 1612007390,
+              "text": "Thank you.",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "comment_id": "glcvozc",
+          "parent_id": "l88s0m",
+          "parent_type": "post",
+          "author": "_iwasnotmagnificent_",
+          "created_utc": 1612004608,
+          "text": "Also part of the March 2020 NYC Covid club. I was finally healthy enough to start jogging again about a month or so ago. This is after months of “relapses”, blood pressure &amp; heart rate issues, minor kidney damage, fatigue, and eventually a few months of taking a steroid which helped tremendously. However, my lung function is shit now. I had very mild asthma prior to Covid, but it’s worse now. I’ve had a few episodes of blood pressure drops during exercising too. My metabolism is non existent due to a combo of Covid &amp; the steroid. It’s frustrating. I was an active runner prior to Covid.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "glcxndo",
+              "parent_id": "glcvozc",
+              "parent_type": "comment",
+              "author": "wyck-thayer",
+              "created_utc": 1612006428,
+              "text": "I’m sorry to hear that and I sympathize. May I ask what the steroid was? I’ve been paranoid about visiting my doctor, but I probably need to be checked out.",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": [
+                {
+                  "comment_id": "gldafah",
+                  "parent_id": "glcxndo",
+                  "parent_type": "comment",
+                  "author": "_iwasnotmagnificent_",
+                  "created_utc": 1612016287,
+                  "text": "I highly recommend getting checked out. I’ve gone to the doctor many times at this point and while I was initially freaked out, I’ve found it less stressful to be under the care of a doctor vs just dealing with it myself. The steroid I was put on was fludrocortisone. I was put on it to help stabilize my blood pressure &amp; heart rate by increasing my blood volume. I’m sure it had benefits for helping with the inflammation as well since it’s a steroid. Getting on the right medication really helped me turn a corner.",
+                  "emotion": "",
+                  "emotional_target": "",
+                  "replies": [
+                    {
+                      "comment_id": "glenj4p",
+                      "parent_id": "gldafah",
+                      "parent_type": "comment",
+                      "author": "wyck-thayer",
+                      "created_utc": 1612040116,
+                      "text": "Appreciate this.",
+                      "emotion": "",
+                      "emotional_target": "",
+                      "replies": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": "hw5zpc",
+      "subreddit": "COVID19positive",
+      "created_utc": 1595465195,
+      "author": "777spam",
+      "title": "headache",
+      "text": "For everyone thats tested positive and their two weeks have ended: have you been experiencing head pain or a chronic headache? im three weeks out from when i tested positive but for the last week and a half i have had the worst headache ive ever experienced and its almost difficult to describe. to call it a headache is an understatement. it feels almost similar to when you are upside down and the blood rushes to your head and you feel as though your head is going to burst from it. I wake up with it, I go to sleep with it, its all throughout the day. It has affected my schoolwork by making me unable to focus on anything or sometimes even get my thoughts together. I was just wondering if anyone else has experienced this and if theyve found anything to be helpful for them because tylenol and ibuprofen does not do much help.",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "fyxkuqj",
+          "parent_id": "hw5zpc",
+          "parent_type": "post",
+          "author": "777spam",
+          "created_utc": 1595465268,
+          "text": "side note i no longer cough or have chest pain or anything. all i experience now is headaches and chronic fatigue and brain fog as well as sometimes elevated heart rates",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "fyxqshz",
+              "parent_id": "fyxkuqj",
+              "parent_type": "comment",
+              "author": "rx63787",
+              "created_utc": 1595468670,
+              "text": "Yes.  Tested positive mid June.  Tested negative July 5.  I was pretty sick for about 2.5 weeks around the time of my first test.  The only lingering symptoms I have now now are exactly what you say:  headaches many days, intermittent brain fog and fatigue.",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "comment_id": "fyy2kzi",
+          "parent_id": "hw5zpc",
+          "parent_type": "post",
+          "author": "chugginggatorade",
+          "created_utc": 1595475793,
+          "text": "i’ve been dealing with a horrible headache, almost migraine level. it literally feels like i got hit in the head with a bat or something. tylenol doesn’t work for me either and it’s lasted a few days so far. hope it goes away for you soon :(\nupdate: i managed to convince myself i was having brain swelling!!! i spoke with a doctor over teledoc and he prescribed me some medicine for the headache. suggested to stay hydrated so i’m getting some pedialyte tomorrow and hopefully that helps",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "fyyekts",
+          "parent_id": "hw5zpc",
+          "parent_type": "post",
+          "author": "PrincessEC",
+          "created_utc": 1595484931,
+          "text": "Many of us have this headache...it’s horrible.  I’ve had it since March.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "fyygfhf",
+          "parent_id": "hw5zpc",
+          "parent_type": "post",
+          "author": "MaoMijao",
+          "created_utc": 1595486596,
+          "text": "I dont know if I have covid because my test was negative but I have a headache for more than 4 months since I got sick with something. Some days are better some worse.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "fz5yqra",
+          "parent_id": "hw5zpc",
+          "parent_type": "post",
+          "author": "apickledcucumber",
+          "created_utc": 1595649763,
+          "text": "I’m on day 15 and I’ve had headaches every day. Feels like pressure in my head, mostly the crown area. Tylenol and Advil doesn’t help much",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "post_id": "l9k08j",
+      "subreddit": "COVID19positive",
+      "created_utc": 1612121818,
+      "author": "stacyyines",
+      "title": "Immunity for 3 Months?",
+      "text": "Question - since the CDC has vague details on their website about this. \n\n\nMy family and I had COVID end of November 2020. We all tested negative (PCR and Rapid) two weeks after. \n\nUnfortunately, a family member retested positive this week after transporting a gravely ill Covid positive person to the hospital. \n\nRapid was negative, but PCR was positive. So is there no immunity for 3 months as some doctors have suggested? \n\nHas anyone here tested positive again in less than 3 months?",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "gliiiuu",
+          "parent_id": "l9k08j",
+          "parent_type": "post",
+          "author": "Nonya_gd_business",
+          "created_utc": 1612123491,
+          "text": "I’m sorry to hear. Prayers for you and your family.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "glixodt",
+          "parent_id": "l9k08j",
+          "parent_type": "post",
+          "author": "AveragelyBrilliant",
+          "created_utc": 1612130516,
+          "text": "You can test positive up to three months after you’ve had it according to advice given to my wife who went into hospital with pancreatitis, one month after symptoms and a positive test. She re-tested positive on the day they admitted her. Her discharge notes say it was a false positive and she is not infectious, however we are still isolating for the required time period.\n\nThere are several studies regarding immunity after infection. Some say five months, others say eight or more. They are still tracking a sample set of patients who have had it. My guess is that these immunity periods will go up.\n\nhttps://www.healthline.com/health-news/how-long-does-immunity-last-after-covid-19-what-we-know",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "gljypiq",
+          "parent_id": "l9k08j",
+          "parent_type": "post",
+          "author": "Elrontree",
+          "created_utc": 1612148196,
+          "text": "You can continue to test positive for 3 months. Did the health department not contact you? They called me and thoroughly went through all of this in detail to make sure I knew and wouldn’t get confused. Usually your county will reach out once you test positive.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "gljzfqy",
+              "parent_id": "gljypiq",
+              "parent_type": "comment",
+              "author": "Nonya_gd_business",
+              "created_utc": 1612148544,
+              "text": "This is good to know. I’d still like to question it as well. I started sneezing again today &amp; my sinuses burned briefly. I’m at 35 days since exposure.\n\nI never tested as positive but had all the symptoms including loss of the sense of smell. I went to the hospital and fear that I contracted the virus again. \n\nI’ll definitely test, but the immunity info is good to know.",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": [
+                {
+                  "comment_id": "gljzqla",
+                  "parent_id": "gljzfqy",
+                  "parent_type": "comment",
+                  "author": "Elrontree",
+                  "created_utc": 1612148696,
+                  "text": "Interesting. Personally I call the immunity BS. I questioned to them if it counts against the new strains as well and the health department said they aren’t sure yet. So, that’s scary. My mom works in long term care and she said some of her patients still have symptoms months after and that you can be sick for months so not to get discouraged. I’m on day 19 of symptoms and I’m getting burnt out, it’s frustrating most days. I didn’t test till day 14 and I was positive, I delayed it only because I didn’t feel healthy enough to drive to a testing site, I was worried I’d wreck driving.",
+                  "emotion": "",
+                  "emotional_target": "",
+                  "replies": [
+                    {
+                      "comment_id": "glk0om5",
+                      "parent_id": "gljzqla",
+                      "parent_type": "comment",
+                      "author": "Nonya_gd_business",
+                      "created_utc": 1612149174,
+                      "text": "I tested at days 8, 14, 21, 25, &amp; 33: all negative.",
+                      "emotion": "",
+                      "emotional_target": "",
+                      "replies": [
+                        {
+                          "comment_id": "glk0ynl",
+                          "parent_id": "glk0om5",
+                          "parent_type": "comment",
+                          "author": "Elrontree",
+                          "created_utc": 1612149311,
+                          "text": "I imagine that’s not normal. I was convinced I’d test negative but I definitely was proven wrong by the doctor. Wonder if you had defective tests or if perhaps you had something else? I don’t know of too many things that cause you to lose smell.",
+                          "emotion": "",
+                          "emotional_target": "",
+                          "replies": [
+                            {
+                              "comment_id": "glk22x0",
+                              "parent_id": "glk0ynl",
+                              "parent_type": "comment",
+                              "author": "Nonya_gd_business",
+                              "created_utc": 1612149863,
+                              "text": "Right! The tests were done at different locations. My toddler experienced the same thing!",
+                              "emotion": "",
+                              "emotional_target": "",
+                              "replies": [
+                                {
+                                  "comment_id": "glk2aw1",
+                                  "parent_id": "glk22x0",
+                                  "parent_type": "comment",
+                                  "author": "Elrontree",
+                                  "created_utc": 1612149976,
+                                  "text": "That’s so odd. I don’t think you’d get that many false negatives!  I have no idea on that one, I’d look into getting an antibody test",
+                                  "emotion": "",
+                                  "emotional_target": "",
+                                  "replies": [
+                                    {
+                                      "comment_id": "glk36x3",
+                                      "parent_id": "glk2aw1",
+                                      "parent_type": "comment",
+                                      "author": "Nonya_gd_business",
+                                      "created_utc": 1612150416,
+                                      "text": "This is my next step.",
+                                      "emotion": "",
+                                      "emotional_target": "",
+                                      "replies": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": "hvvb1s",
+      "subreddit": "COVID19positive",
+      "created_utc": 1595430083,
+      "author": "d3rp7d3rp",
+      "title": "Increase in migraines?",
+      "text": "Hey all, I'm about 3 weeks in since testing positive. I have a history of migraines and they were at least 0-1 per month. Now I've had 1-2 per week. Is anyone else experiencing this? It's eating up my time off from work very quickly. I'm feeling hopeless with them being so frequent",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "fyw1p3b",
+          "parent_id": "hvvb1s",
+          "parent_type": "post",
+          "author": "MigPOW",
+          "created_utc": 1595437693,
+          "text": "Migraines are a frequent symptom of Covid, and they can go on for months, so it's not completely out of the ordinary to have them for 3 weeks, particularly if you were already susceptible to them.  Although post viral syndrome can last many years or even forever in rare cases, most people will find they symptoms fully resolved within 6 months.  \n\nThe virus is known for depleting magnesium, and that can be a migraine trigger, so you may want to ask your doctor about supplementing.  There are different types of magnesium,  so you might need to experiment with them, and don't give up if one type doesnt resolve your symptoms.\n\nThe feeling of hopelessness is normal, as the virus can make you totally helpless for periods of time and it doesn't always fully resolve.  And some people have increasing symptoms even months after the virus is gone.  Although worsening symptoms is not a good sign, it doesnt always mean they will stay as bad.  Most people will be better within 6 months.  \n\nImmmunity is not lasting, so try not to get the virus again, as the damaging effects don't always fully heal and getting it multiple times can accumulate the damage, which could leave you with frequent migraines. Good luck.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "fzengkf",
+              "parent_id": "fyw1p3b",
+              "parent_type": "comment",
+              "author": "d3rp7d3rp",
+              "created_utc": 1595860102,
+              "text": "Thank you for all your info!",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "comment_id": "fywlqdk",
+          "parent_id": "hvvb1s",
+          "parent_type": "post",
+          "author": "PsySam89",
+          "created_utc": 1595447029,
+          "text": "I spent 2 weeks solid with migraines every day with a couple of hours relief between just a couple of weeks ago 😑 just getting the covid headaches again just now",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "fyxv6ga",
+          "parent_id": "hvvb1s",
+          "parent_type": "post",
+          "author": "dried_mangos",
+          "created_utc": 1595471229,
+          "text": "I’ve been reading this book called Fighting the Migraine Epidemic and I’ve since went from chronic migraine to 1 a week. I’m hoping I can get it down to even less. I highly recommend this book if you want to understand how migraines work!",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "post_id": "lbqjrp",
+      "subreddit": "COVID19positive",
+      "created_utc": 1612367551,
+      "author": "VintageHeethen",
+      "title": "Anyone else experiencing these symptoms after covid",
+      "text": "I’m a 38 yr old male, I tested positive on 1/6 had lost taste and smell, had high fever, fatigue, headaches, body aches, stomach issues but no breathing issues or coughing. I had it bad for 3-4 days the. Just felt out of it for another week. After that I felt great. Actually better then I have in a while with the exception of this weird pain In my left side that hasn’t gone away. This week I started having bad leg cramps only in my left leg. It seems to come and go. Yesterday I suddenly got light headed and felt nauseous that lasted most of the day. I’m now also having pains in my neck and left thigh and continue to feel lightheaded/dizzy. \n I went to the Dr last week about the pain in my side and he sent me for a ultrasound that came back unremarkable except for my spleen is mildly enlarged. I have an appointment for next week to get a CT scan on my abdomen. I’m now starting to wonder if this is all happening from covid. Has anyone else experienced anything like this. If so has it gotten better or worse and what was found.",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "glvjxvn",
+          "parent_id": "lbqjrp",
+          "parent_type": "post",
+          "author": "AlliWal0506",
+          "created_utc": 1612369324,
+          "text": "It’s quite common unfortunately. r/covidlonghaulers",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "glvytby",
+          "parent_id": "lbqjrp",
+          "parent_type": "post",
+          "author": "simbibirollinin",
+          "created_utc": 1612375268,
+          "text": "I have very bad pains on my right side  all the way down from hips to side of right calf . I had excruciating back pain as one of my first symptoms. I am day 35 and a few days ago I was prescribed prednisone as it’s believed to be a sciatic nerve inflammation.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        },
+        {
+          "comment_id": "glvz30j",
+          "parent_id": "lbqjrp",
+          "parent_type": "post",
+          "author": "Long-Economics6903",
+          "created_utc": 1612375367,
+          "text": "Long haul ...",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "post_id": "lj8bjy",
+      "subreddit": "COVID19positive",
+      "created_utc": 1613247562,
+      "author": "TheKrimlin",
+      "title": "3 months after recovery, more issues...",
+      "text": "Hello reddit so I have since recovered from a positive result I had a mild case at involve loss of taste and smell a hard flu like symptoms including fever muscle ache and strong fatigue. This was in October 2020, So I have since recovered but starting February 2021 I begin smelling odors that we’re not present, in particular I have been smelling the smell of the burnt end of the cigarette feels like it shoved up my nose. Does anybody else have these phantom smells, months later? A few articles I’ve read suggest this is normal as my nervous system is fixing itself.",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "gnb6eqh",
+          "parent_id": "lj8bjy",
+          "parent_type": "post",
+          "author": "MigPOW",
+          "created_utc": 1613256724,
+          "text": "It's a common symptom of partial recovery.  Although some people get stuck at that phase, for most people it's just a phase you pass through to full recovery.",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "gnbfjxq",
+              "parent_id": "gnb6eqh",
+              "parent_type": "comment",
+              "author": "TheKrimlin",
+              "created_utc": 1613259230,
+              "text": "Man this cigarette smell is killing me... Hopefully it passes soon... Too bad I wasn’t stuck with a good smell...",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": "hrbwdi",
+      "subreddit": "COVID19positive",
+      "created_utc": 1594767036,
+      "author": "DoubleDeMedici",
+      "title": "Looking for a post I saw here and can’t seem to find anymore :(",
+      "text": "I read it In half delirium and can’t for the life of me find it again but it had to do with a potential broth or like boil that someone and their father are drinking? I think it had red onion and was meant to prevent worsening symptoms. I was interested but sort of just fell back in to a Hazy state. If anyone could help me track it down I’d be so grateful!",
+      "emotion": "",
+      "emotional_target": "",
+      "comments": [
+        {
+          "comment_id": "fy37udo",
+          "parent_id": "hrbwdi",
+          "parent_type": "post",
+          "author": "Schrodingersphallus",
+          "created_utc": 1594768656,
+          "text": "Hope its it, just searched red onion on this sub and got [this](https://www.reddit.com/r/COVID19positive/comments/hqmmld/ginger_garlic/?utm_medium=android_app&amp;utm_source=share)",
+          "emotion": "",
+          "emotional_target": "",
+          "replies": [
+            {
+              "comment_id": "fy3o940",
+              "parent_id": "fy37udo",
+              "parent_type": "comment",
+              "author": "DoubleDeMedici",
+              "created_utc": 1594778241,
+              "text": "Yep that's it. Thanks. Don't know why I didn't think to search \"red onion\" on the sub lol I appreciate it!",
+              "emotion": "",
+              "emotional_target": "",
+              "replies": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

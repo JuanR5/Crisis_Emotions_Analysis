@@ -1,2 +1,121 @@
 # Crisis_Emotions_Analysis
 Human Agreement and LLM Reliability in Crisis Emotion Analysis
+
+The project hand-labels Reddit posts and comments from COVID-19 subreddits with an **emotion** and an **emotional target**. The human labels are then used to measure how reliable LLM annotations are.
+
+## Repository layout
+
+```
+maualLabeling/
+├── organize_data.py          # builds labelling batches (whole threads) from the raw JSON
+├── label_gui.py              # tkinter GUI to label a batch item by item
+└── data/
+    ├── raw/                  # monthly Reddit dumps (see "Raw data")
+    ├── organized/            # labelling batches: batch_N.json (+ optional posts_N.csv / comments_N.csv)
+    └── coding schema_test_20261127(Sheet1).csv   # first coding-schema test (source of batch 1)
+```
+
+## Raw data
+
+`maualLabeling/data/raw/` holds one folder per subreddit and type, with one JSON array per month:
+
+| folder | months | records |
+|---|---|---|
+| `COVID19positive.submissions/` | 2020-03 – 2021-03 | 37,332 posts |
+| `COVID19positive.comments/` | 2020-03 – 2021-03 | 380,196 comments |
+| `COVID19_support.submissions/` | 2020-02 – 2021-03 | 9,321 posts |
+| `COVID19_support.comments/` | 2020-02 – 2021-03 | 110,477 comments |
+
+- **Posts** have the fields `id`, `created_utc` (unix seconds), `author`, `title` and `selftext`. `selftext` can be missing, empty, `[removed]` or `[deleted]`.
+- **Comments** have the fields `id`, `created_utc`, `author`, `body` and `parent_id`.
+  - `parent_id` starting with `t3_<id>` means the comment replies to a post.
+  - `parent_id` starting with `t1_<id>` means it replies to another comment.
+  - About 97–98% of comments can be traced back to a post in the data, so whole threads can be rebuilt.
+
+## Workflow
+
+### 1. Build a batch
+
+```bash
+cd maualLabeling
+python3 organize_data.py --batch 2 --items 100 --seed 42 --csv
+```
+
+This picks random posts, using the seed, and includes **every comment under each post**, so you always label whole threads. It keeps adding threads until the batch has exactly `--items` elements (posts + comments).
+
+| option | default | meaning |
+|---|---|---|
+| `--batch N` | required | writes `data/organized/batch_N.json` |
+| `--items` | 100 | total posts + comments in the batch |
+| `--seed` | 42 | random seed; the same seed and settings give the same batch |
+| `--subreddit` | all in `raw/` | e.g. `--subreddit COVID19_support` |
+| `--max-comments` | 50 | skip threads with more comments than this (the largest has 1,110) |
+| `--min-comments` | 1 | skip threads with fewer comments than this |
+| `--min-title-words` | 5 | keep a post without body text only if its title has at least this many words |
+| `--csv` | off | also write readable `posts_N.csv` / `comments_N.csv` (`;`-separated, UTF-8) |
+| `--export-csv` | | only re-export the CSVs from an existing `batch_N.json`, including current labels |
+| `--force` | off | overwrite an existing `batch_N.json`; **this discards its labels** |
+
+**Filters**
+- Posts with no body text (missing, empty, `[removed]` or `[deleted]`) are dropped, unless the title has 5 or more words. Some users write the whole message in the title.
+- AutoModerator comments and `[removed]`/`[deleted]` comments are dropped. Replies to a dropped comment stay in the thread, attached to the nearest remaining comment above them, or to the post.
+- Posts used in an earlier batch (any `batch_*.json` or `posts_*.csv` in `organized/`) are never sampled again.
+- An existing batch is never overwritten without `--force`.
+
+**`batch_N.json` structure**
+```json
+{
+  "batch": 2, "seed": 42, "items": 100, "subreddits": ["..."], "filters": {"...": "..."}, "created": "...",
+  "threads": [
+    {"post_id": "...", "subreddit": "...", "created_utc": 0, "author": "...", "title": "...", "text": "...",
+     "emotion": "", "emotional_target": "",
+     "comments": [
+       {"comment_id": "...", "parent_id": "...", "parent_type": "post|comment", "author": "...",
+        "created_utc": 0, "text": "...", "emotion": "", "emotional_target": "", "replies": ["..."]}
+     ]}
+  ]
+}
+```
+
+### 2. Label it
+
+```bash
+python3 label_gui.py        # opens the latest batch
+python3 label_gui.py 2      # opens batch 2
+```
+
+- **Order:** items come in thread order. Each post is followed by its comments, and every reply comes right after the comment it answers.
+- **What's shown:** a post shows its title and text. A comment shows its text and a line saying what it replies to. The **▶ Show original post** button opens the thread's post, and the parent comment for replies.
+- **Labelling:** pick an emotion and an emotional target from the two dropdowns.
+- **Saving:** labels are saved into the batch file every time you move to another item and when you close the window.
+- **Resuming:** reopening the GUI resumes at the first unlabelled item.
+- **Shortcuts:** `Ctrl+Enter` saves and moves to the next item; `Ctrl+←` / `Ctrl+→` go to the previous / next item.
+
+### 3. (Optional) export to CSV
+
+```bash
+python3 organize_data.py --batch 2 --export-csv
+```
+
+This writes `posts_2.csv` and `comments_2.csv` with the current labels. Comments get `post_id` and `depth` columns, so each one can be traced back to its thread.
+
+## Labelling scheme
+
+Each post or comment gets **one emotion** and **one emotional target**.
+
+- **Emotions:** anxiety, fear, sadness, annoyed, anger, embarrassment, guilt, confusion, sympathy, gratitude, pride, hopeful, satisfied, neutral
+- **Emotional targets:** Crisis severity, Stakeholders, Public Entities, Private entities, Government crisis management, Official information, Front line workers, Victims, Individual coping strategies, The self, The original poster (OP), Other commenters, The platform, No target
+
+## Batches
+
+| batch | source | format | size |
+|---|---|---|---|
+| 1 | `coding schema_test_20261127(Sheet1).csv` | `posts_1.csv` + `comments_1.csv` | 12 posts + 23 comments; the comments are not linked to these posts |
+| 2 | `raw/`, seed 42 | `batch_2.json` (+ CSV) | 10 threads: 10 posts + 90 comments = 100 items |
+
+`label_gui.py 1` still opens the CSV-based batch 1.
+
+## Requirements
+
+- Python 3.10+, standard library only
+- tkinter for the GUI. On Debian/Ubuntu, install it with `sudo apt install python3-tk`.
