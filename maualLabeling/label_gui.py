@@ -25,8 +25,8 @@ ORGANIZED = HERE / "data" / "organized"
 
 EMOTIONS = ["anxiety", "fear", "sadness", "annoyed", "anger", "embarrassment", "guilt", "confusion",
             "sympathy", "gratitude", "pride", "hopeful", "satisfied", "neutral"]
-TARGETS = ["Crisis severity", "Stakeholders", "Public Entities", "Private entities", "Government crisis management",
-           "Official information", "Front line workers", "Victims", "Individual coping strategies", "The self",
+TARGETS = ["Crisis severity", "Public Entities", "Private entities",
+           "Front line workers", "Victims", "Individual coping strategies", "The self",
            "The original poster (OP)", "Other commenters", "The platform", "No target"]
 
 
