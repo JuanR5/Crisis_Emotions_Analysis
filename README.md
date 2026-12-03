@@ -94,11 +94,17 @@ The first time an evaluator opens their copy, it is created from `batch_2.json` 
 
 `python3 label_gui.py` (latest batch) and `python3 label_gui.py 2` still open `batch_N.json` directly.
 
-- **Order:** items come in thread order. Each post is followed by its comments, and every reply comes right after the comment it answers.
-- **What's shown:** a post shows its title and text. A comment shows its text and a line saying what it replies to. The **▶ Show original post** button opens the thread's post, and the parent comment for replies.
-- **Labelling:** pick an emotion and an emotional target from the two dropdowns.
+- **Order:** items come in thread order. Each post is followed by its comments, and every reply comes right after the comment it answers. Every item has a fixed position `N/total` in the sample, shown in the header.
+- **Left side:** a post shows its title and text. A comment shows its text and a line saying what it replies to, with that item's position, e.g. `↳ reply to comment fr0kk16 (#14/100)`. The **▶ Show original post** button opens the thread's post and, for replies, the parent comment, each with its `#N/total`.
+- **Right side:** the **Emotion** and **Emotional target** lists sit side by side, and **one click** picks a label.
+  - **clear** empties a label.
+  - With **Auto-advance when both are set** ticked, the GUI saves and moves on as soon as both labels are chosen.
+  - A stored value that is no longer in the list is shown as "current: … (not in list)" and kept until you pick a new one.
+  - **◀ Previous**, **Save & Next ▶** and **Next unlabelled** sit under the lists.
+- **☰ Go to item** (top right) opens a scrollable list of every item: `N/total`, ✓ for labelled, posts highlighted, replies indented. Click a row, or press Enter, to jump to it.
+- **Progress bar** (bottom centre): it reads *Good work* (under 34%), *Keep going* (under 67%), *Almost there* (under 100%) and *Well Done!* (100%). An item counts as labelled only when **both** labels are set.
 - **Saving:** labels are saved into the batch file every time you move to another item and when you close the window.
-- **Resuming:** reopening the GUI resumes at the first unlabelled item.
+- **Resuming:** reopening the GUI resumes at the first item that isn't fully labelled.
 - **Shortcuts:** `Ctrl+Enter` saves and moves to the next item; `Ctrl+←` / `Ctrl+→` go to the previous / next item.
 
 ### 3. (Optional) export to CSV
@@ -127,6 +133,7 @@ The script analyses `emotion` and `emotional_target` separately. All categories 
 | item agreement | for each item, the share of evaluator pairs that agree (`item_agreement.csv`) |
 | graph | `items_<dim>.png`: the 10 lowest- and 10 highest-agreement items, with each evaluator's label (`--top` changes the number) |
 
+- Items are referred to by their **`N/total` position**, the same number the GUI shows, in the report tables, the graphs and the `position` column of `item_agreement.csv`. To look an item up, use **☰ Go to item** in the GUI.
 - Everything goes to `evaluation/results/batch_N/`. `report.md` collects all the numbers and tables, with a Landis & Koch interpretation (slight / fair / moderate / substantial / almost perfect).
 - Empty labels count as missing.
 - Without matplotlib, the script still produces everything except the PNGs.
@@ -137,7 +144,7 @@ The script analyses `emotion` and `emotional_target` separately. All categories 
 Each post or comment gets **one emotion** and **one emotional target**.
 
 - **Emotions:** anxiety, fear, sadness, annoyed, anger, embarrassment, guilt, confusion, sympathy, gratitude, pride, hopeful, satisfied, neutral
-- **Emotional targets:** Crisis severity, Stakeholders, Public Entities, Private entities, Government crisis management, Official information, Front line workers, Victims, Individual coping strategies, The self, The original poster (OP), Other commenters, The platform, No target
+- **Emotional targets:** Crisis severity, Public Entities, Private entities, Front line workers, Victims, Individual coping strategies, Crisis Individual Impact, The original poster (OP), Other commenters, The platform, No target
 
 ## Batches
 

@@ -244,8 +244,8 @@ def plot_outliers(res, evaluators, items, worst, best, path, title):
     ax.set_xticks([j + 0.5 for j in range(len(evaluators))], evaluators)
     ax.xaxis.tick_top()
     no_emoji = lambda s: "".join(ch for ch in s if ord(ch) <= 0xFFFF)  # default font has no emoji glyphs
-    labels = [f"{'P' if items[i][1] == 'post' else 'C'} {items[i][0]} · {no_emoji(snippet(items[i][2], 45))}"
-              for i, _ in rows]
+    labels = [f"{i + 1}/{len(items)}  {'P' if items[i][1] == 'post' else 'C'} {items[i][0]} · "
+              f"{no_emoji(snippet(items[i][2], 40))}" for i, _ in rows]
     ax.set_yticks([y + 0.5 for y in ys], labels, fontsize=7)
     ax.tick_params(length=0)
     for s in ax.spines.values():
@@ -323,20 +323,20 @@ def main():
         if graph:
             report += [f"### Lowest / highest agreement items", "", f"![{title} outliers](items_{dim}.png)", ""]
         for heading, idxs in ((f"{len(worst)} lowest agreement", worst), (f"{len(best)} highest agreement", best)):
-            report += [f"#### {heading}", "", "| item | agreement | " + " | ".join(evaluators) + " | text |",
-                       "|---|---|" + "---|" * len(evaluators) + "---|"]
+            report += [f"#### {heading}", "", "| # | item | agreement | " + " | ".join(evaluators) + " | text |",
+                       "|---|---|---|" + "---|" * len(evaluators) + "---|"]
             for i in idxs:
                 iid, kind, text = items[i]
-                report.append(f"| {kind} `{iid}` | {res['agreement'][i]:.2f} | "
+                report.append(f"| {i + 1}/{len(items)} | {kind} `{iid}` | {res['agreement'][i]:.2f} | "
                               + " | ".join(v or "—" for v in res["per_item"][i]) + f" | {snippet(text)} |")
             report.append("")
 
     with open(out / "item_agreement.csv", "w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f, delimiter=";")
-        w.writerow(["item_id", "type"] + [f"{d}_{e}" for d in DIMS for e in evaluators]
+        w.writerow(["position", "item_id", "type"] + [f"{d}_{e}" for d in DIMS for e in evaluators]
                    + [f"{d}_agreement" for d in DIMS] + ["text"])
         for i, (iid, kind, text) in enumerate(items):
-            w.writerow([iid, kind] + [results[d]["per_item"][i][j] or "" for d in DIMS for j in range(len(evaluators))]
+            w.writerow([f"{i + 1}/{len(items)}", iid, kind] +[results[d]["per_item"][i][j] or "" for d in DIMS for j in range(len(evaluators))]
                        + [fmt(results[d]["agreement"][i]) if results[d]["agreement"][i] is not None else ""
                           for d in DIMS] + [text])
     (out / "report.md").write_text("\n".join(report), encoding="utf-8")

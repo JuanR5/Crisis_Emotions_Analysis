@@ -8,7 +8,9 @@ Usage:
 
 Order: each post followed by its comments (replies right after the comment they answer),
 then orphan comments (parent not in the data), grouped by parent.
-Labels are written back into the same file(s) every time you move to another item.
+Labels are picked with one click in the lists on the right and written back into the same
+file(s) every time you move to another item. "☰ Go to item" (top right) jumps to any item.
+An item counts as labelled when both the emotion and the target are set.
 Shortcuts: Ctrl+Enter = save & next, Ctrl+Left / Ctrl+Right = previous / next.
 """
 import csv
@@ -26,8 +28,10 @@ ORGANIZED = HERE / "data" / "organized"
 EMOTIONS = ["anxiety", "fear", "sadness", "annoyed", "anger", "embarrassment", "guilt", "confusion",
             "sympathy", "gratitude", "pride", "hopeful", "satisfied", "neutral"]
 TARGETS = ["Crisis severity", "Public Entities", "Private entities",
-           "Front line workers", "Victims", "Individual coping strategies", "The self",
+           "Front line workers", "Victims", "Individual coping strategies", "Crisis Individual Impact",
            "The original poster (OP)", "Other commenters", "The platform", "No target"]
+
+PROGRESS_MESSAGES = [(0.34, "Good work"), (0.67, "Keep going"), (1.0, "Almost there")]  # 100% -> "Well Done!"
 
 
 class CsvFile:
@@ -68,22 +72,22 @@ def build_json_queue(batch):
     """Post, then its comment tree depth-first (replies right after their parent), per thread."""
     queue, threads = [], batch.doc.get("threads", [])
 
-    def walk(comments, post, parent, section):
+    def walk(comments, post, parent, section, depth):
         for c in comments:
-            queue.append({"file": batch, "row": c, "is_post": False, "section": section,
+            queue.append({"file": batch, "row": c, "is_post": False, "section": section, "depth": depth,
                           "root_post": post, "parent_comment": parent})
-            walk(c.get("replies", []), post, c, section)
+            walk(c.get("replies", []), post, c, section, depth + 1)
 
     for k, t in enumerate(threads, start=1):
         section = f"Thread {k}/{len(threads)}"
-        queue.append({"file": batch, "row": t, "is_post": True, "section": section,
+        queue.append({"file": batch, "row": t, "is_post": True, "section": section, "depth": 0,
                       "root_post": None, "parent_comment": None})
-        walk(t.get("comments", []), t, None, section)
+        walk(t.get("comments", []), t, None, section, 1)
     return queue
 
 
 def is_labelled(row):
-    return bool(row.get("emotion") or row.get("emotional_target"))
+    return bool(row.get("emotion") and row.get("emotional_target"))
 
 
 def _ts(row):
@@ -123,33 +127,38 @@ def build_queue(files):
 
     queue, placed = [], set()
 
-    def add_comment(f, r, section):
+    def add_comment(f, r, section, depth):
         placed.add(r.get("comment_id"))
         root, parent_comment = context(r)
-        queue.append({"file": f, "row": r, "is_post": False, "section": section,
+        queue.append({"file": f, "row": r, "is_post": False, "section": section, "depth": depth,
                       "root_post": root, "parent_comment": parent_comment})
 
-    def walk(key, section):
+    def walk(key, section, depth):
         for f, r in children.get(key, []):
             if r.get("comment_id") in placed:
                 continue
-            add_comment(f, r, section)
-            walk(("comment", r.get("comment_id")), section)
+            add_comment(f, r, section, depth)
+            walk(("comment", r.get("comment_id")), section, depth + 1)
 
     for k, (f, p) in enumerate(posts, start=1):
         section = f"Thread {k}/{len(posts)}"
-        queue.append({"file": f, "row": p, "is_post": True, "section": section,
+        queue.append({"file": f, "row": p, "is_post": True, "section": section, "depth": 0,
                       "root_post": None, "parent_comment": None})
-        walk(("post", p.get("post_id")), section)
+        walk(("post", p.get("post_id")), section, 1)
 
     for f, r in comments:  # orphans, grouped by their (missing) parent
         if r.get("comment_id") not in placed and not parent_exists(parent_key(r)):
-            walk(parent_key(r), "Orphans")
+            walk(parent_key(r), "Orphans", 1)
 
     for f, r in comments:  # anything left (e.g. reply cycles), so nothing is lost
         if r.get("comment_id") not in placed:
-            add_comment(f, r, "Other")
+            add_comment(f, r, "Other", 1)
     return queue
+
+
+def one_line(text, n):
+    text = " ".join((text or "").split())
+    return text if len(text) <= n else text[: n - 1] + "…"
 
 
 class LabelApp:
@@ -158,48 +167,65 @@ class LabelApp:
         self.items = items
         if not self.items:
             raise SystemExit("No rows to label.")
+        self.pos = {id(it["row"]): i for i, it in enumerate(items)}
         self.idx = next((i for i, it in enumerate(self.items) if not is_labelled(it["row"])), 0)
         self.show_ctx = False
+        self.popup = None
+        self.emotion, self.target = tk.StringVar(), tk.StringVar()
+        self.auto = tk.BooleanVar(value=False)
 
         root.title("Emotion labelling")
-        root.geometry("900x750")
+        root.geometry("1150x800")
+        root.minsize(900, 600)
         root.columnconfigure(0, weight=1)
-        root.rowconfigure(2, weight=1)
+        root.rowconfigure(1, weight=1)
 
-        self.header = ttk.Label(root, font=("TkDefaultFont", 10))
-        self.header.grid(row=0, column=0, sticky="w", padx=10, pady=(10, 0))
+        # --- top bar: header (left), go-to-item button (right)
+        top = ttk.Frame(root)
+        top.grid(row=0, column=0, columnspan=2, sticky="ew", padx=10, pady=(10, 4))
+        top.columnconfigure(0, weight=1)
+        self.header = ttk.Label(top, font=("TkDefaultFont", 10))
+        self.header.grid(row=0, column=0, sticky="w")
+        self.jump_btn = ttk.Button(top, command=self.toggle_jump)
+        self.jump_btn.grid(row=0, column=1, sticky="e")
 
-        self.title = ttk.Label(root, font=("TkDefaultFont", 13, "bold"), wraplength=860, justify="left")
-        self.title.grid(row=1, column=0, sticky="w", padx=10, pady=5)
-
-        self.text = self._text_box(row=2, height=None)
-
-        self.parent = ttk.Label(root, foreground="gray", wraplength=860, justify="left")
-        self.parent.grid(row=3, column=0, sticky="w", padx=10, pady=(4, 0))
-
-        self.ctx_button = ttk.Button(root, command=self.toggle_context)
-        self.ctx_button.grid(row=4, column=0, sticky="w", padx=10, pady=(4, 0))
-
-        self.ctx_text = self._text_box(row=5, height=8, background="#f4f4f4")
+        # --- left: the item and its context
+        left = ttk.Frame(root)
+        left.grid(row=1, column=0, sticky="nsew", padx=(10, 6))
+        left.columnconfigure(0, weight=1)
+        left.rowconfigure(1, weight=1)
+        self.title = ttk.Label(left, font=("TkDefaultFont", 13, "bold"), wraplength=760, justify="left")
+        self.title.grid(row=0, column=0, sticky="w", pady=(0, 5))
+        self.text = self._text_box(left, row=1)
+        self.parent = ttk.Label(left, foreground="gray", wraplength=760, justify="left")
+        self.parent.grid(row=2, column=0, sticky="w", pady=(4, 0))
+        self.ctx_button = ttk.Button(left, command=self.toggle_context)
+        self.ctx_button.grid(row=3, column=0, sticky="w", pady=(4, 0))
+        self.ctx_text = self._text_box(left, row=4, height=8, background="#f4f4f4")
         self.ctx_frame = self.ctx_text.master
         self.ctx_text.tag_configure("bold", font=("TkDefaultFont", 11, "bold"))
 
-        form = ttk.Frame(root)
-        form.grid(row=6, column=0, sticky="w", padx=10, pady=10)
-        self.emotion = tk.StringVar()
-        self.target = tk.StringVar()
-        ttk.Label(form, text="Emotion:").grid(row=0, column=0, sticky="w", padx=(0, 6))
-        ttk.Combobox(form, textvariable=self.emotion, values=[""] + EMOTIONS, state="readonly",
-                     width=25).grid(row=0, column=1, padx=(0, 20))
-        ttk.Label(form, text="Emotional target:").grid(row=0, column=2, sticky="w", padx=(0, 6))
-        ttk.Combobox(form, textvariable=self.target, values=[""] + TARGETS, state="readonly",
-                     width=32).grid(row=0, column=3)
+        # --- right: one-click label lists + navigation
+        right = ttk.Frame(root)
+        right.grid(row=1, column=1, sticky="ns", padx=(6, 10))
+        self.emo_list, self.emo_note = self._label_list(right, 0, "Emotion", EMOTIONS, self.emotion, 16)
+        self.tgt_list, self.tgt_note = self._label_list(right, 1, "Emotional target", TARGETS, self.target, 27)
+        ttk.Checkbutton(right, text="Auto-advance when both are set", variable=self.auto).grid(
+            row=3, column=0, columnspan=2, sticky="w", pady=(10, 6))
+        nav = ttk.Frame(right)
+        nav.grid(row=4, column=0, columnspan=2, sticky="ew")
+        nav.columnconfigure((0, 1), weight=1)
+        ttk.Button(nav, text="◀ Previous", command=lambda: self.go(self.idx - 1)).grid(
+            row=0, column=0, sticky="ew", padx=(0, 3))
+        ttk.Button(nav, text="Save & Next ▶", command=lambda: self.go(self.idx + 1)).grid(
+            row=0, column=1, sticky="ew", padx=(3, 0))
+        ttk.Button(nav, text="Next unlabelled", command=self.next_unlabelled).grid(
+            row=1, column=0, columnspan=2, sticky="ew", pady=(6, 0))
 
-        buttons = ttk.Frame(root)
-        buttons.grid(row=7, column=0, sticky="w", padx=10, pady=(0, 10))
-        ttk.Button(buttons, text="◀ Previous", command=lambda: self.go(self.idx - 1)).pack(side="left")
-        ttk.Button(buttons, text="Save & Next ▶", command=lambda: self.go(self.idx + 1)).pack(side="left", padx=6)
-        ttk.Button(buttons, text="Next unlabelled", command=self.next_unlabelled).pack(side="left")
+        # --- bottom: centred progress bar with message inside
+        self.progress = tk.Canvas(root, height=26, width=600, highlightthickness=0)
+        self.progress.grid(row=2, column=0, columnspan=2, pady=(8, 12))
+        root.bind("<Configure>", self._on_resize)
 
         root.bind("<Control-Return>", lambda e: self.go(self.idx + 1))
         root.bind("<Control-Right>", lambda e: self.go(self.idx + 1))
@@ -208,9 +234,11 @@ class LabelApp:
 
         self.show()
 
-    def _text_box(self, row, height, background=None):
-        frame = ttk.Frame(self.root)
-        frame.grid(row=row, column=0, sticky="nsew", padx=10)
+    # ------------------------------------------------------------ widgets
+
+    def _text_box(self, parent, row, height=None, background=None):
+        frame = ttk.Frame(parent)
+        frame.grid(row=row, column=0, sticky="nsew")
         frame.columnconfigure(0, weight=1)
         frame.rowconfigure(0, weight=1)
         text = tk.Text(frame, wrap="word", font=("TkDefaultFont", 11), padx=8, pady=8, height=height or 10)
@@ -222,6 +250,46 @@ class LabelApp:
         scroll.grid(row=0, column=1, sticky="ns")
         return text
 
+    def _label_list(self, parent, col, title, values, var, width):
+        """One-click single-choice list; the two lists sit side by side in the right column."""
+        pad = (0, 6) if col == 0 else (6, 0)
+        head = ttk.Frame(parent)
+        head.grid(row=0, column=col, sticky="ew", padx=pad, pady=(0, 2))
+        ttk.Label(head, text=title, font=("TkDefaultFont", 11, "bold")).pack(side="left")
+        lb = tk.Listbox(parent, height=len(values), selectmode="browse", exportselection=False,
+                        activestyle="none", font=("TkDefaultFont", 11), width=width,
+                        selectbackground="#4c72b0", selectforeground="white")
+        for v in values:
+            lb.insert("end", v)
+        lb.grid(row=1, column=col, sticky="new", padx=pad)
+        note = ttk.Label(parent, foreground="gray", wraplength=width * 8)
+        note.grid(row=2, column=col, sticky="nw", padx=pad)
+        ttk.Button(head, text="clear", width=6,
+                   command=lambda: (var.set(""), self._sync_list(lb, note, values, ""))).pack(side="right")
+        lb.bind("<<ListboxSelect>>", lambda e: self._on_pick(lb, note, values, var))
+        return lb, note
+
+    @staticmethod
+    def _sync_list(lb, note, values, value):
+        lb.selection_clear(0, "end")
+        if value in values:
+            i = values.index(value)
+            lb.selection_set(i)
+            lb.see(i)
+            note.config(text="")
+        else:
+            note.config(text=f"current: {value} (not in list)" if value else "")
+
+    def _on_pick(self, lb, note, values, var):
+        sel = lb.curselection()
+        if not sel:
+            return
+        var.set(values[sel[0]])
+        note.config(text="")
+        if self.auto.get() and self.emotion.get() and self.target.get():
+            idx = self.idx
+            self.root.after(300, lambda: self.idx == idx and self.go(idx + 1))
+
     @staticmethod
     def _fill(widget, parts):
         """parts: list of (text, tag-or-None)."""
@@ -231,8 +299,98 @@ class LabelApp:
             widget.insert("end", s, tag or ())
         widget.config(state="disabled")
 
+    # ------------------------------------------------------------ progress bar
+
+    def _on_resize(self, event):
+        if event.widget is self.root:
+            width = max(300, int(event.width * 0.6))
+            if width != int(self.progress.cget("width")):
+                self.progress.config(width=width)
+                self._draw_progress()
+
+    def _draw_progress(self):
+        c, n = self.progress, len(self.items)
+        done = sum(is_labelled(it["row"]) for it in self.items)
+        frac = done / n
+        msg = "Well Done!" if done == n else next(m for limit, m in PROGRESS_MESSAGES if frac < limit)
+        w, h = int(c.cget("width")), int(c.cget("height"))
+        c.delete("all")
+        c.create_rectangle(0, 0, w - 1, h - 1, fill="#e9e9e9", outline="#bdbdbd")
+        if done:
+            c.create_rectangle(1, 1, max(2, (w - 1) * frac), h - 2, fill="#66bb6a", outline="")
+        c.create_text(w / 2, h / 2, text=f"{msg}  ·  {done}/{n} labelled ({frac:.0%})",
+                      font=("TkDefaultFont", 10, "bold"))
+
+    # ------------------------------------------------------------ go-to-item pop-up
+
+    def ref(self, row):
+        """'#N/total' position of a row in this sample, for cross-references."""
+        i = self.pos.get(id(row))
+        return f"#{i + 1}/{len(self.items)}" if i is not None else ""
+
+    def _jump_text(self, i, item):
+        n, row = len(self.items), item["row"]
+        mark = "✓" if is_labelled(row) else "·"
+        if item["is_post"]:
+            what = f"POST {row.get('post_id', '')} · {one_line(row.get('title'), 55)}"
+        else:
+            what = "   " * (item.get("depth", 1) - 1) + f"↳ {row.get('comment_id', '')} · {one_line(row.get('text'), 50)}"
+        return f"{i + 1:>{len(str(n))}}/{n}  {mark}  {what}"
+
+    def toggle_jump(self):
+        if self.popup is not None:
+            self.close_jump()
+            return
+        top = self.popup = tk.Toplevel(self.root)
+        top.title("Go to item")
+        top.transient(self.root)
+        lb = tk.Listbox(top, width=90, height=min(25, len(self.items)), activestyle="none",
+                        font=("TkFixedFont", 10), exportselection=False)
+        scroll = ttk.Scrollbar(top, command=lb.yview)
+        lb.configure(yscrollcommand=scroll.set)
+        lb.grid(row=0, column=0, sticky="nsew")
+        scroll.grid(row=0, column=1, sticky="ns")
+        top.columnconfigure(0, weight=1)
+        top.rowconfigure(0, weight=1)
+        for i, it in enumerate(self.items):
+            lb.insert("end", self._jump_text(i, it))
+            if it["is_post"]:
+                lb.itemconfig(i, background="#e8f0fe")
+        lb.selection_set(self.idx)
+        lb.see(self.idx)
+
+        def pick(_event=None):
+            sel = lb.curselection()
+            if sel:
+                self.close_jump()
+                self.go(sel[0])
+
+        lb.bind("<ButtonRelease-1>", pick)
+        lb.bind("<Return>", pick)
+        top.bind("<Escape>", lambda e: self.close_jump())
+        top.protocol("WM_DELETE_WINDOW", self.close_jump)
+        self.root.update_idletasks()
+        x = self.jump_btn.winfo_rootx() + self.jump_btn.winfo_width() - top.winfo_reqwidth()
+        y = self.jump_btn.winfo_rooty() + self.jump_btn.winfo_height() + 2
+        top.geometry(f"+{max(0, x)}+{y}")
+        self.jump_list = lb
+        lb.focus_set()
+        self._update_jump_button()
+
+    def close_jump(self):
+        if self.popup is not None:
+            self.popup.destroy()
+            self.popup = None
+        self._update_jump_button()
+
+    def _update_jump_button(self):
+        arrow = "▴" if self.popup is not None else "▾"
+        self.jump_btn.config(text=f"☰ Go to item   {self.idx + 1}/{len(self.items)} {arrow}")
+
+    # ------------------------------------------------------------ show / store
+
     def store(self):
-        """Copy dropdown values into the current row and save its file if anything changed."""
+        """Copy the selected labels into the current row and save its file if anything changed."""
         item = self.items[self.idx]
         row = item["row"]
         new = {"emotion": self.emotion.get(), "emotional_target": self.target.get()}
@@ -243,12 +401,11 @@ class LabelApp:
     def show(self):
         item = self.items[self.idx]
         row, is_post = item["row"], item["is_post"]
-        done = sum(is_labelled(it["row"]) for it in self.items)
         kind = "POST" if is_post else "COMMENT"
         rid = row.get("post_id") if is_post else row.get("comment_id")
         sub = f"r/{row['subreddit']}   ·   " if row.get("subreddit") else ""
         self.header.config(text=f"{item['section']}   ·   {sub}{kind}   ·   {self.idx + 1}/{len(self.items)}"
-                                f"   ·   id {rid}   ·   labelled {done}")
+                                f"   ·   id {rid}")
 
         if is_post:
             self.title.config(text=row.get("title", ""))
@@ -265,18 +422,20 @@ class LabelApp:
         self._fill(self.text, [(row.get("text") or empty, None)])
         self.emotion.set(row.get("emotion", ""))
         self.target.set(row.get("emotional_target", ""))
+        self._sync_list(self.emo_list, self.emo_note, EMOTIONS, self.emotion.get())
+        self._sync_list(self.tgt_list, self.tgt_note, TARGETS, self.target.get())
+        self._update_jump_button()
+        self._draw_progress()
 
-    @staticmethod
-    def _reply_line(item):
+    def _reply_line(self, item):
         ptype, pid = item["row"].get("parent_type", ""), item["row"].get("parent_id", "")
         post, parent = item["root_post"], item["parent_comment"]
         if parent is not None:
-            snippet = " ".join((parent.get("text") or "").split())[:80]
-            return f"↳ reply to comment {parent.get('comment_id')}: {snippet}…"
+            return f"↳ reply to comment {parent.get('comment_id')} ({self.ref(parent)}): {one_line(parent.get('text'), 80)}"
         if post is not None and ptype == "post" and post.get("post_id") == pid:
-            return f"↳ reply to post: {post.get('title', '')[:90]}"
+            return f"↳ reply to post ({self.ref(post)}): {one_line(post.get('title'), 90)}"
         if post is not None:  # its direct parent was a removed/deleted comment
-            return f"↳ reply to a removed comment in post: {post.get('title', '')[:70]}"
+            return f"↳ reply to a removed comment in post ({self.ref(post)}): {one_line(post.get('title'), 70)}"
         prefix = {"post": "t3_", "comment": "t1_"}.get(ptype, "")
         return f"↳ parent not in data: {prefix}{pid}"
 
@@ -295,11 +454,13 @@ class LabelApp:
             return
         parts = []
         if post is not None:
-            parts += [(post.get("title", "") + "\n\n", "bold"), (post.get("text") or "(no text)", None)]
+            parts += [(f"Original post {self.ref(post)}\n", "bold"), (post.get("title", "") + "\n\n", "bold"),
+                      (post.get("text") or "(no text)", None)]
         else:
             parts += [("(original post not in data)", None)]
         if parent_comment is not None:
-            parts += [(f"\n\n— Replying to comment {parent_comment.get('comment_id')} —\n", "bold"),
+            heading = f"\n\n— Replying to comment {parent_comment.get('comment_id')} ({self.ref(parent_comment)}) —\n"
+            parts += [(heading, "bold"),
                       (parent_comment.get("text") or "(no text)", None)]
         self._fill(self.ctx_text, parts)
         self.ctx_frame.grid()
@@ -307,6 +468,8 @@ class LabelApp:
     def toggle_context(self):
         self.show_ctx = not self.show_ctx
         self._show_context(self.items[self.idx])
+
+    # ------------------------------------------------------------ navigation
 
     def go(self, new_idx):
         self.store()
