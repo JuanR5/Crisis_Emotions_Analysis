@@ -1,0 +1,110 @@
+[
+  {
+    "id": "hwkgmx",
+    "source": "batch_4 #1/100",
+    "kind": "post",
+    "input": "ITEM TO LABEL (original post)\nTitle: Symptoms after 30 days?\nText: It’s been 30 days since my exposure. I tested positive on July 6th and I have been completely asymptotic not a cough or fever or headache! I’ve felt great till today I woke up with a dry sore throat and I’m drinking water but it’s getting worse! I’ve already been cleared to go back to work by my doctor and my local heath department I have yet to get a negative swab test I got another swab test this morning. So confused!!",
+    "emotion": "confusion",
+    "emotional_target": "Crisis Individual Impact",
+    "rationale": ""
+  },
+  {
+    "id": "fqc533e",
+    "source": "batch_4 #22/100",
+    "kind": "comment",
+    "input": "CONTEXT ONLY - do not label\nOriginal post title: anyone else have a burning sensation on their tongue or under their skin?\nOriginal post text: i seem to have a really mild case, but all of a sudden i feel like my tongue is burning, followed by under my skin. kinda prickly burning. anyone else experience this?\nParent comment (the item replies to it): how bad has your case been overall? did the sensation start on day 33 or youre at 33?\n\nITEM TO LABEL (comment)\nText: Sensation started yesterday. I’m at Day 33.",
+    "emotion": "neutral",
+    "emotional_target": "Crisis Individual Impact",
+    "rationale": ""
+  },
+  {
+    "id": "fqchwtv",
+    "source": "batch_4 #23/100",
+    "kind": "comment",
+    "input": "CONTEXT ONLY - do not label\nOriginal post title: anyone else have a burning sensation on their tongue or under their skin?\nOriginal post text: i seem to have a really mild case, but all of a sudden i feel like my tongue is burning, followed by under my skin. kinda prickly burning. anyone else experience this?\n(The item replies directly to the original post.)\n\nITEM TO LABEL (comment)\nText: My entire body — all of my skin — was incredibly sensitive while I was sick. Walking and having the hem of my shorts rub my leg caused a burning-like pain.",
+    "emotion": "annoyed",
+    "emotional_target": "Crisis Individual Impact",
+    "rationale": ""
+  },
+  {
+    "id": "geub2x7",
+    "source": "batch_4 #36/100",
+    "kind": "comment",
+    "input": "CONTEXT ONLY - do not label\nOriginal post title: Day 9 and Nervous\nOriginal post text: I’m a positive mild case(I thought it was a bad cold till no smell). Every day I’m scared that it’s going to take a turn for the worst. Is there any days that I can start to feel better that I am through the thick of it and calm my anxiety?\nParent comment (the item replies to it): I was tested Wednesday. Sick since last weekend. STILL no results, but yesterday and today I've lost almost total sense of smell. I hope this means that I'm out of the woods. (If I am truly positive to begin with). I don't know what else would totally nix my sense of smell like this. It's actually the symptom that's scared me the most. And I've had a lot of symptoms.\n\nITEM TO LABEL (comment)\nText: You can be 100% sure you had it regardless of what the test tells you. if you lose smell or taste you have definitely had it. The thing is not everyone does so for those people the test is important.",
+    "emotion": "neutral",
+    "emotional_target": "The original poster (OP)",
+    "rationale": ""
+  },
+  {
+    "id": "geuz4xw",
+    "source": "batch_4 #40/100",
+    "kind": "comment",
+    "input": "CONTEXT ONLY - do not label\nOriginal post title: Day 9 and Nervous\nOriginal post text: I’m a positive mild case(I thought it was a bad cold till no smell). Every day I’m scared that it’s going to take a turn for the worst. Is there any days that I can start to feel better that I am through the thick of it and calm my anxiety?\nParent comment (the item replies to it): Ya you're likely done. since you are at day 10 if all other symptoms are gone you can go back to living life\n\nITEM TO LABEL (comment)\nText: I'm at day 5 right now and that's what's scaring me :((",
+    "emotion": "fear",
+    "emotional_target": "Crisis Individual Impact",
+    "rationale": ""
+  },
+  {
+    "id": "geto0ug",
+    "source": "batch_4 #42/100",
+    "kind": "comment",
+    "input": "CONTEXT ONLY - do not label\nOriginal post title: Day 9 and Nervous\nOriginal post text: I’m a positive mild case(I thought it was a bad cold till no smell). Every day I’m scared that it’s going to take a turn for the worst. Is there any days that I can start to feel better that I am through the thick of it and calm my anxiety?\n(The item replies directly to the original post.)\n\nITEM TO LABEL (comment)\nText: Docs usually say after that first week, if you haven’t gotten worse thats good. I think at 10 days (if u wanna wait longer) you can almost pretty certain things wont get worse. I know its hard cause i have anxiety too but, I would try and keep the stress to a minimum if possible cause that does cause its own symptoms.",
+    "emotion": "sympathy",
+    "emotional_target": "The original poster (OP)",
+    "rationale": ""
+  },
+  {
+    "id": "geu01pk",
+    "source": "batch_4 #48/100",
+    "kind": "comment",
+    "input": "CONTEXT ONLY - do not label\nOriginal post title: Day 9 and Nervous\nOriginal post text: I’m a positive mild case(I thought it was a bad cold till no smell). Every day I’m scared that it’s going to take a turn for the worst. Is there any days that I can start to feel better that I am through the thick of it and calm my anxiety?\n(The item replies directly to the original post.)\n\nITEM TO LABEL (comment)\nText: I had a mild case (really only sick for days 3-4) and was the same way - always worried I was going to get worse.   Try not to let the anxiety get to you - I always waited on getting worse and never did.   Talking with my PCP, she said that if day 7-10 is the typical period they worry about and you are almost there! And I think MANY people don't relapse after feeling better, so you aren't guaranteed to at all!",
+    "emotion": "sympathy",
+    "emotional_target": "The original poster (OP)",
+    "rationale": ""
+  },
+  {
+    "id": "geriah0",
+    "source": "batch_4 #59/100",
+    "kind": "comment",
+    "input": "CONTEXT ONLY - do not label\nOriginal post title: Masks and social distancing indefinitely isn't worth it to me\nOriginal post text: I'm getting more and more scared seeing articles and discourse about how even with vaccines, we'll never go back to the old normal and how we should find new things to be happy about now instead of expecting that we'll ever have the lives we used to have or that socializing can be done completely online forever and we should just be fine with that. I know that there's too great a risk now to abandon all precautions, but once enough people are vaccinated, I'm worried that, in the name of \"just being safe,\" these measures won't be dropped. People are saying that we should get used to masks and social distancing indefinitely even after mass inoculation, and I don't know if that world is for me. I would much rather die than have to live like this for the rest of my life or even for a few more years. I understand that me never leaving my house ever again, wearing a mask every time I absolutely need to leave my house, and avoiding all in-person socialization, especially in large groups, forever is the safest for my community, but a community that would ask or demand of me to give up so much of what makes my life worth living isn't a community that gives a shit about me. So, if this is indefinite, I don't know what other choice I have than the final one. \n\nAre these fears justified? I want to believe that this is temporary and claims otherwise are just media hysteria, but they're everywhere and I'm so scared.\n(The item replies directly to the original post.)\n\nITEM TO LABEL (comment)\nText: \"a community that would ask or demand of me to give up so much of what makes my life worth living isn't a community that gives a shit about me\"\n\nYou refusing to continue in basic measures to help save lives and keep people safe means that you're not a person that cares about your community, so why should they give a shit about you?",
+    "emotion": "anger",
+    "emotional_target": "The original poster (OP)",
+    "rationale": ""
+  },
+  {
+    "id": "gmoc5sj",
+    "source": "batch_4 #81/100",
+    "kind": "comment",
+    "input": "CONTEXT ONLY - do not label\nOriginal post title: Kidney pain-burning\nOriginal post text: So I tested positive for Covid and the main symptom that I have been experiencing is pain in both sides of my lower-mid back, the burning seems to be getting worse but it has only been happening for a couple days. So my question is: Is this a serious symptom I should go to ER for or am I being dramatic and need to ride this out?\n\n[View Poll](https://www.reddit.com/poll/lfw897)\n(The item replies directly to the original post.)\n\nITEM TO LABEL (comment)\nText: I also had lower back pain. You should call your doctor  or go to a hospital to get it looked at. Waiting is risky.",
+    "emotion": "sympathy",
+    "emotional_target": "The original poster (OP)",
+    "rationale": ""
+  },
+  {
+    "id": "ghn8gnr",
+    "source": "batch_4 #85/100",
+    "kind": "comment",
+    "input": "CONTEXT ONLY - do not label\nOriginal post title: Reinfection?\nOriginal post text: Hello, everyone, I had a question. I got COVID-19 from a family member mid-November. Very mild case. I found out that someone in my inner bubble got COVID, and I was around them 24-48 hours before they started showing symptoms, as was the family member who got me sick. I never hugged them or anything, but was in their household. Another family member staying with me (who did not ever have COVID, unless it was asymptomatic and completely undetected) was also there. It’s been six days and we all feel fine. Based on my antibodies, how likely do you guys think it is that I am already reinfected?\nAlso based on curiosity, what if someone who lived with me had COVID but I already had it, whether they were symptomatic or not- would I definitely become reinfected?\nThanks for taking the time to read this.\nParent comment (the item replies to it): It is currently thought that if you have been previously sick, you should be safe from reinfection for up to 90 days. But everyone is different. Continue to be safe and cautious and I think you'll be fine.\n\nITEM TO LABEL (comment)\nText: Thank you!",
+    "emotion": "gratitude",
+    "emotional_target": "Other commenters",
+    "rationale": ""
+  },
+  {
+    "id": "fkcd67h",
+    "source": "batch_4 #90/100",
+    "kind": "comment",
+    "input": "CONTEXT ONLY - do not label\nOriginal post title: How this is being treated is very discouraging\nOriginal post text: As someone from a country that doesn't quite have the strong healthcare system that Italy, Germany, South Korea, and other nations have, this is very discouraging.\n\nSeeing France and the U. K. refuse to test people that aren't in need of hospitalization, then seeing the system that my own country boasts, leaves me very anxious at the prospect of what's to come.\n\nTo top it all off, people that went and came back from coronavirus-stricken countries are being less than genuine. For instance, the director of the clinic for skin diseases, even after having had symptoms arise, didn't go for a test, nor did she notify the people with whom she interacted that she'd recently returned from Italy. She went so far as to threaten people that were suspicious, until someone called her in. Now, there are ca. 200 people in isolation because of her.Additionally, in my hometown, there are rumors that a few teachers also came back from Italy while not reporting their departure or subsequent return to the authorities, and going against regulations to quarantine for 2 weeks.\n\nMy father had kidney issues a few years back and now has an aching lower back - aged 50 -, and my mother has had IBS for 15 or so years.\n\nIf that wasn't enough, my girlfriend currently lives ca. 250 miles away from me, with her parents, grandparent and two younger sisters; while my brother and his sister-in-law live in Germany, with her parents, sister, brother-in-law (my sister-in-law's brother-in-law, yes), and their two children.\n\nIt is very nerve-wracking seeing how this is all playing out, and even more so knowing that I've been following this whole thing from jump street.\nParent comment (the item replies to it): So you're in Europe?  Unfortunately Europe is so close together so it's hard to isolate people. \n\nI hate it all too though.\n\nITEM TO LABEL (comment)\nText: Yes, North Macedonia.",
+    "emotion": "neutral",
+    "emotional_target": "No target",
+    "rationale": ""
+  },
+  {
+    "id": "gi2vtt",
+    "source": "batch_4 #91/100",
+    "kind": "post",
+    "input": "ITEM TO LABEL (original post)\nTitle: Possible fast mass herd immunity for the novel coronavirus\nText: If 60-70% of the world's population are going to eventually get it (as believed by most epidemiologists), why don't we have a voluntary COVID-19 infection system where healthy volunteers could go to a hospital full of COVID patients and take couple of deep breaths or have some kind of COVID-19 infection shot. Then these people would have to be put into mandatory 2-week quarantine with a fine if they leave the house. They would be provided food and would receive daily phone calls of their symptoms. After the mandatory 2-week quarantine, they would be free to go back to work. If most of us will get it anyways, some part of the population could go back to work in weeks not months. The economy would be in much better shape a lot faster and the Fed wouldn't have to print as much money. This kind of voluntary system would make a lot of protesters happy as well. It seems like we can't produce enough testing kits so maybe this would be a better solution.",
+    "emotion": "confusion",
+    "emotional_target": "Public Entities",
+    "rationale": ""
+  }
+]

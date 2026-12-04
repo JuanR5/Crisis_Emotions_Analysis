@@ -1,3 +1,8 @@
-# Only needed for the agreement graphs (evaluation/inter_annotator_agreement.py).
+# Only needed for the agreement graphs and report.pdf (evaluation/inter_annotator_agreement.py).
 # Everything else uses the Python standard library (+ tkinter for the GUI).
 matplotlib>=3.7
+
+# llm_test/ only: the SDK of the provider you use (anthropic is the default provider).
+anthropic
+# openai          # OpenAI and OpenAI-compatible servers (--provider openai)
+# google-genai    # Gemini (--provider google)

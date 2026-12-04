@@ -1,0 +1,1187 @@
+{
+  "batch": 4,
+  "seed": 47,
+  "items": 100,
+  "subreddits": [
+    "COVID19_support",
+    "COVID19positive"
+  ],
+  "created": "2026-12-03T08:47:17+00:00",
+  "filters": {
+    "max_comments": 50,
+    "min_comments": 1,
+    "min_title_words": 5,
+    "dropped_comment_authors": [
+      "AutoModerator"
+    ],
+    "dropped_texts": [
+      "[deleted]",
+      "[removed]",
+      "empty"
+    ],
+    "excluded_posts_from_other_batches": 46
+  },
+  "threads": [
+    {
+      "post_id": "hwkgmx",
+      "subreddit": "COVID19positive",
+      "created_utc": 1595527001,
+      "author": "kat000406",
+      "title": "Symptoms after 30 days?",
+      "text": "It’s been 30 days since my exposure. I tested positive on July 6th and I have been completely asymptotic not a cough or fever or headache! I’ve felt great till today I woke up with a dry sore throat and I’m drinking water but it’s getting worse! I’ve already been cleared to go back to work by my doctor and my local heath department I have yet to get a negative swab test I got another swab test this morning. So confused!!",
+      "emotion": "confusion",
+      "emotional_target": "Crisis Individual Impact",
+      "comments": [
+        {
+          "comment_id": "fz0honw",
+          "parent_id": "hwkgmx",
+          "parent_type": "post",
+          "author": "Karps90",
+          "created_utc": 1595533362,
+          "text": "There has not been one case after 30 days in the world if I'm correct.",
+          "emotion": "annoyed",
+          "emotional_target": "The original poster (OP)",
+          "replies": [
+            {
+              "comment_id": "fz0icl1",
+              "parent_id": "fz0honw",
+              "parent_type": "comment",
+              "author": "kat000406",
+              "created_utc": 1595533669,
+              "text": "I already know I have it. Just started experiencing symptoms today. I’ve had 2 positive tests",
+              "emotion": "sympathy",
+              "emotional_target": "The original poster (OP)",
+              "replies": [
+                {
+                  "comment_id": "fz0j1bz",
+                  "parent_id": "fz0icl1",
+                  "parent_type": "comment",
+                  "author": "Karps90",
+                  "created_utc": 1595533981,
+                  "text": "Plus sometimes when you get a positive test it can be due to the virus parts that are left behind but are dead cells after a long time according to a study in Japan if I'm correct",
+                  "emotion": "sympathy",
+                  "emotional_target": "The original poster (OP)",
+                  "replies": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "comment_id": "fz0ipvm",
+          "parent_id": "hwkgmx",
+          "parent_type": "post",
+          "author": "Karps90",
+          "created_utc": 1595533836,
+          "text": "It could be something else or a possible re infection?",
+          "emotion": "confusion",
+          "emotional_target": "Individual coping strategies",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "post_id": "ghyrm0",
+      "subreddit": "COVID19positive",
+      "created_utc": 1589238547,
+      "author": "-JellyMoon-",
+      "title": "anyone else have a burning sensation on their tongue or under their skin?",
+      "text": "i seem to have a really mild case, but all of a sudden i feel like my tongue is burning, followed by under my skin. kinda prickly burning. anyone else experience this?",
+      "emotion": "fear",
+      "emotional_target": "Crisis Individual Impact",
+      "comments": [
+        {
+          "comment_id": "fqblgd9",
+          "parent_id": "ghyrm0",
+          "parent_type": "post",
+          "author": "notadeadmoth",
+          "created_utc": 1589239200,
+          "text": "Yes! All over my arms and chest even on my cheeks. It's like hot water or a sunburn it's horrible. How long have you had it? I've read a few people mention it happens towards the end of the symptoms. (Here's hoping)",
+          "emotion": "hopeful",
+          "emotional_target": "Crisis Individual Impact",
+          "replies": [
+            {
+              "comment_id": "fqblmkg",
+              "parent_id": "fqblgd9",
+              "parent_type": "comment",
+              "author": "-JellyMoon-",
+              "created_utc": 1589239296,
+              "text": "when did it start for you? does it come and go? would you say you have a mild or moderate case?",
+              "emotion": "neutral",
+              "emotional_target": "Individual coping strategies",
+              "replies": [
+                {
+                  "comment_id": "fqbntpz",
+                  "parent_id": "fqblmkg",
+                  "parent_type": "comment",
+                  "author": "notadeadmoth",
+                  "created_utc": 1589240497,
+                  "text": "I'm on day 43. I think I have a moderate case? I keep getting relapsing of symptoms. Currently dealing with a fever and SoB I just started getting this burning feeling 2 days ago.",
+                  "emotion": "anxiety",
+                  "emotional_target": "Individual coping strategies",
+                  "replies": [
+                    {
+                      "comment_id": "fqc0y3n",
+                      "parent_id": "fqbntpz",
+                      "parent_type": "comment",
+                      "author": "-JellyMoon-",
+                      "created_utc": 1589247862,
+                      "text": "huh, im still pretty early in my symptoms. its so wild i got this burning feeling and then noticed a red patch on my arm, within minutes literally watched a blister/rash form. its so gross, it really does feel like it takes over your body a bit",
+                      "emotion": "fear",
+                      "emotional_target": "Individual coping strategies",
+                      "replies": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "comment_id": "fqc3ax0",
+              "parent_id": "fqblgd9",
+              "parent_type": "comment",
+              "author": "-JellyMoon-",
+              "created_utc": 1589249238,
+              "text": "yes! when i first felt it my first thought was 'omg its nerve damage' lmao. its just such a bizarre feeling\n\nive had the burning sensation...maybe 3 days? the previous 2 days were so mild. i mightve like vaguely felt a burning in my eyeball and just thought like oh idk, theres some irritant in the air. or on my legs and just thought my leg stubble was rubbing or something. to today it really hit me. like full body out of nowhere \n\nbut covid ive had...idk. it started with a rash almost 2 weeks ago now. but the rest of my symptoms started like a week ago\n\nthat would be amazing if that were true",
+              "emotion": "fear",
+              "emotional_target": "Individual coping strategies",
+              "replies": [
+                {
+                  "comment_id": "fr5wkqc",
+                  "parent_id": "fqc3ax0",
+                  "parent_type": "comment",
+                  "author": "adamren15",
+                  "created_utc": 1589915866,
+                  "text": "i get this all the time feels like sunburn, my eyes are always red and also have had a rash for about two weeks as well",
+                  "emotion": "anxiety",
+                  "emotional_target": "Individual coping strategies",
+                  "replies": []
+                }
+              ]
+            },
+            {
+              "comment_id": "fqcppfj",
+              "parent_id": "fqblgd9",
+              "parent_type": "comment",
+              "author": "Swamps42",
+              "created_utc": 1589264950,
+              "text": "I've had hot water being poured over my foot off and on sensation for a week now, and it seems to be hitting my upper legs and occasionally arms. I assume you mean near the end with healing and not near the end with death? Rashes also started showing up here around the time of the burning water down my foot sensation. Currently day 68.",
+              "emotion": "annoyed",
+              "emotional_target": "Crisis Individual Impact",
+              "replies": [
+                {
+                  "comment_id": "fqdfvfa",
+                  "parent_id": "fqcppfj",
+                  "parent_type": "comment",
+                  "author": "notadeadmoth",
+                  "created_utc": 1589288753,
+                  "text": "Near the end with healing! Sorry lol",
+                  "emotion": "sympathy",
+                  "emotional_target": "Other commenters",
+                  "replies": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "comment_id": "fqblrnp",
+          "parent_id": "ghyrm0",
+          "parent_type": "post",
+          "author": "MinnyLakes",
+          "created_utc": 1589239372,
+          "text": "Forearms legs and upper chest",
+          "emotion": "neutral",
+          "emotional_target": "Crisis Individual Impact",
+          "replies": [
+            {
+              "comment_id": "fqc0zuo",
+              "parent_id": "fqblrnp",
+              "parent_type": "comment",
+              "author": "-JellyMoon-",
+              "created_utc": 1589247890,
+              "text": "same question for you. how bad would you say your case is? when did the burning it start?",
+              "emotion": "neutral",
+              "emotional_target": "The original poster (OP)",
+              "replies": [
+                {
+                  "comment_id": "fqc15nc",
+                  "parent_id": "fqc0zuo",
+                  "parent_type": "comment",
+                  "author": "MinnyLakes",
+                  "created_utc": 1589247983,
+                  "text": "I'm pretty much recovered now but it's been a slow process. I still get occasional cycles of things but it's getting less and less and less annoying. My case was probably three and a half to four out of ten in terms of how bad. So let's say mild but not incredibly mild. The oddest illness I've had but not the worst. Burning started in the latter half from what I recall call but it's been a bit. Mostly was just below the collarbone and a little bit on the upper part of my forearms. It felt like a layer of icy hot. I did have some fizzing/tingling near veins on my legs and feet too.",
+                  "emotion": "fear",
+                  "emotional_target": "Individual coping strategies",
+                  "replies": [
+                    {
+                      "comment_id": "fqc1vge",
+                      "parent_id": "fqc15nc",
+                      "parent_type": "comment",
+                      "author": "-JellyMoon-",
+                      "created_utc": 1589248404,
+                      "text": "oh im so glad youre doing better! i love hearing stories about people improving, sometimes some stories make it seem never ending. sincerely, im so happy for you ah\n\nits seriously so wiggy like my eyeballs are burning wtf. it really is like a new thing every day",
+                      "emotion": "sympathy",
+                      "emotional_target": "The original poster (OP)",
+                      "replies": [
+                        {
+                          "comment_id": "fqc1y1r",
+                          "parent_id": "fqc1vge",
+                          "parent_type": "comment",
+                          "author": "MinnyLakes",
+                          "created_utc": 1589248447,
+                          "text": "Yeah I had days where my eyeballs were sore. And I had days where I felt like I was having little flames going into my nose.",
+                          "emotion": "annoyed",
+                          "emotional_target": "Crisis Individual Impact",
+                          "replies": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "comment_id": "fqbqd8z",
+          "parent_id": "ghyrm0",
+          "parent_type": "post",
+          "author": "pinpuku",
+          "created_utc": 1589241886,
+          "text": "Yes. Burning in my tongue, throat and chest. Day 33.",
+          "emotion": "annoyed",
+          "emotional_target": "Individual coping strategies",
+          "replies": [
+            {
+              "comment_id": "fqc12dx",
+              "parent_id": "fqbqd8z",
+              "parent_type": "comment",
+              "author": "-JellyMoon-",
+              "created_utc": 1589247930,
+              "text": "how bad has your case been overall? did the sensation start on day 33 or youre at 33?",
+              "emotion": "neutral",
+              "emotional_target": "Other commenters",
+              "replies": [
+                {
+                  "comment_id": "fqc533e",
+                  "parent_id": "fqc12dx",
+                  "parent_type": "comment",
+                  "author": "pinpuku",
+                  "created_utc": 1589250293,
+                  "text": "Sensation started yesterday. I’m at Day 33.",
+                  "emotion": "neutral",
+                  "emotional_target": "Crisis Individual Impact",
+                  "replies": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "comment_id": "fqchwtv",
+          "parent_id": "ghyrm0",
+          "parent_type": "post",
+          "author": "MonopolowaMe",
+          "created_utc": 1589258649,
+          "text": "My entire body — all of my skin — was incredibly sensitive while I was sick. Walking and having the hem of my shorts rub my leg caused a burning-like pain.",
+          "emotion": "annoyed",
+          "emotional_target": "Crisis Individual Impact",
+          "replies": [
+            {
+              "comment_id": "fqexyga",
+              "parent_id": "fqchwtv",
+              "parent_type": "comment",
+              "author": "-JellyMoon-",
+              "created_utc": 1589315442,
+              "text": "yes! if i like rub my arm or head the wrong way i like cringe at how sensitive it is. how long did it last for you?",
+              "emotion": "annoyed",
+              "emotional_target": "Crisis Individual Impact",
+              "replies": [
+                {
+                  "comment_id": "fqfb8xw",
+                  "parent_id": "fqexyga",
+                  "parent_type": "comment",
+                  "author": "MonopolowaMe",
+                  "created_utc": 1589321842,
+                  "text": "It didn't last long, just a few days.",
+                  "emotion": "gratitude",
+                  "emotional_target": "Crisis Individual Impact",
+                  "replies": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "comment_id": "fqhe0yg",
+          "parent_id": "ghyrm0",
+          "parent_type": "post",
+          "author": "Inducekarma",
+          "created_utc": 1589374968,
+          "text": "Under my skin and covid hands. I wish this shit would go away.. I am 50+ days.  Aside from some brain fog, minor heart rate stuff, minor gi, and the rash and burning issues I would be okay.. It is starting to piss me off.",
+          "emotion": "annoyed",
+          "emotional_target": "Crisis Individual Impact",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "post_id": "kxqe95",
+      "subreddit": "COVID19positive",
+      "created_utc": 1610699305,
+      "author": "Princeza18",
+      "title": "What’s the next step?",
+      "text": "I live with my mother and I tested positive 3 weeks ago; I got tested again yesterday and my result was negative, my mom tested positive. Should I do the quarantine again since she tested positive and we live together? \n\nThank you 🙏",
+      "emotion": "fear",
+      "emotional_target": "Crisis Individual Impact",
+      "comments": [
+        {
+          "comment_id": "gjbvkyx",
+          "parent_id": "kxqe95",
+          "parent_type": "post",
+          "author": "debbiedowner2000",
+          "created_utc": 1610704356,
+          "text": "No. She can test positive for months but most likely not infectious",
+          "emotion": "neutral",
+          "emotional_target": "Crisis Individual Impact",
+          "replies": [
+            {
+              "comment_id": "gjbw689",
+              "parent_id": "gjbvkyx",
+              "parent_type": "comment",
+              "author": "Princeza18",
+              "created_utc": 1610704976,
+              "text": "Thank you 🙏",
+              "emotion": "gratitude",
+              "emotional_target": "Other commenters",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "comment_id": "gjcguyw",
+          "parent_id": "kxqe95",
+          "parent_type": "post",
+          "author": "vanesa429",
+          "created_utc": 1610721148,
+          "text": "what test did you get? pcr or rapid?",
+          "emotion": "neutral",
+          "emotional_target": "The original poster (OP)",
+          "replies": [
+            {
+              "comment_id": "gjcom7e",
+              "parent_id": "gjcguyw",
+              "parent_type": "comment",
+              "author": "Princeza18",
+              "created_utc": 1610725052,
+              "text": "I can’t remember the name of it but it was the nasal swab one.",
+              "emotion": "neutral",
+              "emotional_target": "Individual coping strategies",
+              "replies": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": "k7soli",
+      "subreddit": "COVID19positive",
+      "created_utc": 1607256546,
+      "author": "dayman718",
+      "title": "Day 9 and Nervous",
+      "text": "I’m a positive mild case(I thought it was a bad cold till no smell). Every day I’m scared that it’s going to take a turn for the worst. Is there any days that I can start to feel better that I am through the thick of it and calm my anxiety?",
+      "emotion": "fear",
+      "emotional_target": "Crisis Individual Impact",
+      "comments": [
+        {
+          "comment_id": "getjdon",
+          "parent_id": "k7soli",
+          "parent_type": "post",
+          "author": "Remarkable_Language8",
+          "created_utc": 1607256893,
+          "text": "For me the 5th day was the worst (SOB). I’m on day 8 and feeling better.",
+          "emotion": "hopeful",
+          "emotional_target": "Crisis Individual Impact",
+          "replies": []
+        },
+        {
+          "comment_id": "getkexl",
+          "parent_id": "k7soli",
+          "parent_type": "post",
+          "author": "MinnyLakes",
+          "created_utc": 1607257406,
+          "text": "Yea you're likely through the worst. Loss of smell happens near the end for most",
+          "emotion": "sympathy",
+          "emotional_target": "Other commenters",
+          "replies": [
+            {
+              "comment_id": "geuaytb",
+              "parent_id": "getkexl",
+              "parent_type": "comment",
+              "author": "redittome2019",
+              "created_utc": 1607269772,
+              "text": "I was tested Wednesday. Sick since last weekend. STILL no results, but yesterday and today I've lost almost total sense of smell. I hope this means that I'm out of the woods. (If I am truly positive to begin with). I don't know what else would totally nix my sense of smell like this. It's actually the symptom that's scared me the most. And I've had a lot of symptoms.",
+              "emotion": "fear",
+              "emotional_target": "Crisis Individual Impact",
+              "replies": [
+                {
+                  "comment_id": "geub2x7",
+                  "parent_id": "geuaytb",
+                  "parent_type": "comment",
+                  "author": "MinnyLakes",
+                  "created_utc": 1607269837,
+                  "text": "You can be 100% sure you had it regardless of what the test tells you. if you lose smell or taste you have definitely had it. The thing is not everyone does so for those people the test is important.",
+                  "emotion": "neutral",
+                  "emotional_target": "The original poster (OP)",
+                  "replies": [
+                    {
+                      "comment_id": "geuir4u",
+                      "parent_id": "geub2x7",
+                      "parent_type": "comment",
+                      "author": "PavelDatsyuk",
+                      "created_utc": 1607273983,
+                      "text": "&gt; The thing is not everyone does so for those people the test is important.\n\nYup! I'm on day 16 and during the first week or so I had funky smells/tastes, but it never went away completely and they're back to normal now. Meanwhile my sister completely lost hers for about a week or so.",
+                      "emotion": "annoyed",
+                      "emotional_target": "Crisis Individual Impact",
+                      "replies": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "comment_id": "geuum16",
+              "parent_id": "getkexl",
+              "parent_type": "comment",
+              "author": "Troll_Dovahdoge",
+              "created_utc": 1607279661,
+              "text": "Glad to hear this. I just finished my fever spell and right now have nothing but loss of smell/taste. Feel energetic otherwise",
+              "emotion": "hopeful",
+              "emotional_target": "Crisis Individual Impact",
+              "replies": [
+                {
+                  "comment_id": "geuuthd",
+                  "parent_id": "geuum16",
+                  "parent_type": "comment",
+                  "author": "MinnyLakes",
+                  "created_utc": 1607279751,
+                  "text": "Ya you're likely done. since you are at day 10 if all other symptoms are gone you can go back to living life",
+                  "emotion": "sympathy",
+                  "emotional_target": "Crisis Individual Impact",
+                  "replies": [
+                    {
+                      "comment_id": "geuz4xw",
+                      "parent_id": "geuuthd",
+                      "parent_type": "comment",
+                      "author": "Troll_Dovahdoge",
+                      "created_utc": 1607281491,
+                      "text": "I'm at day 5 right now and that's what's scaring me :((",
+                      "emotion": "fear",
+                      "emotional_target": "Crisis Individual Impact",
+                      "replies": [
+                        {
+                          "comment_id": "geuza3g",
+                          "parent_id": "geuz4xw",
+                          "parent_type": "comment",
+                          "author": "MinnyLakes",
+                          "created_utc": 1607281550,
+                          "text": "You're probably done. Small chance you worsen in the next few days though",
+                          "emotion": "sympathy",
+                          "emotional_target": "Other commenters",
+                          "replies": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "comment_id": "geto0ug",
+          "parent_id": "k7soli",
+          "parent_type": "post",
+          "author": "FlorenLeo",
+          "created_utc": 1607259193,
+          "text": "Docs usually say after that first week, if you haven’t gotten worse thats good. I think at 10 days (if u wanna wait longer) you can almost pretty certain things wont get worse. I know its hard cause i have anxiety too but, I would try and keep the stress to a minimum if possible cause that does cause its own symptoms.",
+          "emotion": "sympathy",
+          "emotional_target": "The original poster (OP)",
+          "replies": []
+        },
+        {
+          "comment_id": "getuv7m",
+          "parent_id": "k7soli",
+          "parent_type": "post",
+          "author": "adele1945",
+          "created_utc": 1607262668,
+          "text": "Same here. I believe I’m at least on Day 7. Started feeling a slight throat tickle a week ago and congestion started 12/01. Took a test that same morning. Felt good otherwise, thought i was getting a cold. Wednesday evening I lost my sense of taste and smell. Started to freak out, began isolation. I’ve had a lot of other symptoms, like diarrhea, sweats, chills. I haven’t had a fever or much of a cough yet. Dreading the next few days. I haven’t gotten my results, but it doesn’t matter, I’m sure it’s positive. I just can’t imagine being in my room for another week of this. I miss my kids.",
+          "emotion": "fear",
+          "emotional_target": "Crisis Individual Impact",
+          "replies": [
+            {
+              "comment_id": "getxmdf",
+              "parent_id": "getuv7m",
+              "parent_type": "comment",
+              "author": "keyplaya",
+              "created_utc": 1607263843,
+              "text": "I hear ya’.\nI’ve been isolating from my family since Monday. I miss my husband and kids. And dogs...\nLooking forward to getting out Thursday.\nI know this is the right thing to do but it’s very lonely...\nJust know you’re not alone. That made no sense.\nI hope you know what I mean.\nI’m with you in spirit.",
+              "emotion": "annoyed",
+              "emotional_target": "Crisis Individual Impact",
+              "replies": [
+                {
+                  "comment_id": "geu11jm",
+                  "parent_id": "getxmdf",
+                  "parent_type": "comment",
+                  "author": "adele1945",
+                  "created_utc": 1607265243,
+                  "text": "Thank you! I get what you’re saying. You don’t know how much your comment means to me. I know I’m not alone, but I’m lonely... now I’m crying. I have been on an emotional roller coaster this past week. At times I’m clear headed and strong and at other times, I’m a mess. The unknown is what’s scary. How long are you isolating? Please know that I’m with you and hoping for your speedy recovery.",
+                  "emotion": "fear",
+                  "emotional_target": "Crisis Individual Impact",
+                  "replies": [
+                    {
+                      "comment_id": "geu5ilq",
+                      "parent_id": "geu11jm",
+                      "parent_type": "comment",
+                      "author": "keyplaya",
+                      "created_utc": 1607267100,
+                      "text": "I’m isolating in our bedroom. Been here since 11/29 which is when I had my first symptoms. My daughter had tested positive on 11/23 and was isolating in her room. I was the one who had taken her to the ER. Figured that’s how I got it.\nI had fever and headaches the first couple days along with a sore throat. Lost taste and smell around day 3 or 4. Guess I’m on day 8 now. No fever for several days. Headaches are very few. Throat feels better.\nNow I’m just tired still and dealing with a lot of head and chest congestion. Slight cough. I get a little winded if I go downstairs and back up. Even though I’m in isolation, I’ve gone downstairs a couple times to start laundry in the middle of the night when everyone is asleep. Other than that, I very seldom leave my room. And I wear a mask if I’m not in here.\n\nI actually feel better today than I have recently so I think that’s good.\nI’m a bit of a worrier though and wonder if I’m gonna turn around and get worse.\nBut my taste and smell returned a little bit today so I’m thinking that’s a good thing.\nI can come out of isolation Thursday (12/10) provided my symptoms have improved and no fever for 24 hours. That’s according to the local health department.\n\nI get it. I’ve had moments of feeling pretty good mentally then I work myself up into a bit of a panic. But I tell myself I’ve got no reason to panic right now. I’m breathing fine. Things seem to be improving. Just get through the next few days.\n\nAnd I think that’s what we need to do. Just get through the next few days. No need to borrow trouble, you know? It’s hard not to, I know. \n\nI will value my time with my family more after this. It’s easy to take things for granted. I’m really seeing that now.",
+                      "emotion": "fear",
+                      "emotional_target": "Crisis Individual Impact",
+                      "replies": [
+                        {
+                          "comment_id": "gewsk9c",
+                          "parent_id": "geu5ilq",
+                          "parent_type": "comment",
+                          "author": "adele1945",
+                          "created_utc": 1607314325,
+                          "text": "Update: officially positive. Thank you for words of encouragement and support. I hope you and your daughter are doing well.",
+                          "emotion": "sympathy",
+                          "emotional_target": "Other commenters",
+                          "replies": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "comment_id": "geu01pk",
+          "parent_id": "k7soli",
+          "parent_type": "post",
+          "author": "HLD1981",
+          "created_utc": 1607264830,
+          "text": "I had a mild case (really only sick for days 3-4) and was the same way - always worried I was going to get worse.   Try not to let the anxiety get to you - I always waited on getting worse and never did.   Talking with my PCP, she said that if day 7-10 is the typical period they worry about and you are almost there! And I think MANY people don't relapse after feeling better, so you aren't guaranteed to at all!",
+          "emotion": "sympathy",
+          "emotional_target": "The original poster (OP)",
+          "replies": []
+        },
+        {
+          "comment_id": "geuo7zt",
+          "parent_id": "k7soli",
+          "parent_type": "post",
+          "author": "PapaDuggy",
+          "created_utc": 1607276689,
+          "text": "I think most people believe that if you have not developed shortness of breath by about day 5, you're probably going to be ok. It's different for everyone though, and I am no expert by any stretch of the imagination.",
+          "emotion": "sympathy",
+          "emotional_target": "The original poster (OP)",
+          "replies": []
+        },
+        {
+          "comment_id": "geuuc5a",
+          "parent_id": "k7soli",
+          "parent_type": "post",
+          "author": "Troll_Dovahdoge",
+          "created_utc": 1607279538,
+          "text": "I'm on day 4 (or 5) and right now I don't even have the fever I had. Only loss of taste/smell. Idk what to expect. Am I out of the woods??",
+          "emotion": "fear",
+          "emotional_target": "Crisis Individual Impact",
+          "replies": [
+            {
+              "comment_id": "gexbq2t",
+              "parent_id": "geuuc5a",
+              "parent_type": "comment",
+              "author": "agirln4guys",
+              "created_utc": 1607329909,
+              "text": "I’m the same. Fever for the first 2-3 days. Headache for one. Taste and smell only partially affected. No fever since yesterday morning. Tomorrow is day 6. Hoping I got really lucky.",
+              "emotion": "fear",
+              "emotional_target": "Crisis Individual Impact",
+              "replies": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": "i3rp8y",
+      "subreddit": "COVID19_support",
+      "created_utc": 1596574776,
+      "author": "PlayfulTitan18",
+      "title": "I've been getting upset pretty easily lately",
+      "text": "I've noticed lately that my mood hasn't been the best especially when I am alone. I keep thinking that nothing is going to get better, that there will never be a vaccine, i'll never be able to hang out with my friends or travel with the girlfriend. These thoughts have been getting into my head pretty occasionally and I don't know if it's from all the isolating or the fact that the number of cases has been getting worse in a lot of different states. Or perhaps it has to deal with my daily routine of going to work and going home that has been my \"new normal\". I am sorry if a lot of people have been posting that they feel the same way and that this post is just another repeat of something you see on here a lot. It's just been really hard on me mentally dealing with the virus. I guess this is just me hoping things will get better even though they haven't yet and that is enough to get me feeling depressed 80% of the time.",
+      "emotion": "anxiety",
+      "emotional_target": "Crisis Individual Impact",
+      "comments": [
+        {
+          "comment_id": "g0dl3oa",
+          "parent_id": "i3rp8y",
+          "parent_type": "post",
+          "author": "Jlg5314",
+          "created_utc": 1596575915,
+          "text": "I’m sorry you’re going through this- if it’s any help, a lot of people are (this doesn’t diminish your feelings in anyway). \n\nPersonally, when we were in lockdown in March/April, I surprising was doing pretty well mentally. I think it was because 1) everyone was in the same boat 2) it felt like the country was doing something to combat the virus and 3) there were no “grey” areas of should I go here? Should I see this person? It was already decided for you- no.\n\nSince the lockdown has lifted, things have spiraled out of control in terms of controlling the virus. Despite being personally responsible and staying quarantined, it feels like everyone else is living their lives in an alternate universe, while selfishly spreading the virus.\n\nDue to this, I have found myself feeling hopeless and powerless, leading to anxiety and depression. After processing this with my therapist, she told me I was putting my mental health in other people’s hands, robbing me of control of my own happiness. When I feel depressed or helpless, I remind myself of what I have control over and what I don’t. I may be suffering mentally by being isolated, but I know that I’m not going to spread a disease that could kill others, and that gives me a feeling of pride. I also remind myself that this situation is temporary, the virus may always be a presence in the world, but we are going through the worst of it now. \n\nEveryday, no matter how much I don’t want to, I do at least 3 things of self care. I go for a long walk outside (with a mask on a trail), do some meditation, and journal about my feelings. I always feel better afterwards. Lastly, I don’t watch the news or go on social media, where I’m reminded of people pretending like there is no virus, out and about having fun. I gain nothing positive from seeing either of those.\n\nThis time more than ever, will be a challenge with mental health, but it’s nothing you can’t get help for or learn to cope with. If at home care isn’t improving your mental wellbeing- reach out to a professional! I see my therapist on zoom twice a month and it is always refreshing to walk away with hope, but also power that I have more control over my mental health.\n\nI hope this helps you. Stay strong!",
+          "emotion": "sympathy",
+          "emotional_target": "The original poster (OP)",
+          "replies": []
+        },
+        {
+          "comment_id": "g0e1nvp",
+          "parent_id": "i3rp8y",
+          "parent_type": "post",
+          "author": "Cb6cl26wbgeIC62FlJr",
+          "created_utc": 1596584168,
+          "text": "I’ve been feeling this way too. I took a long drive and instantly felt better. (It’s not like I’m all better, but, I didn’t feel so crappy. The mood change hit me right away.) I never got out of my car. I found listening to podcasts helped. \n\nI have thought about talking to a professional too, but haven’t yet. My spouse couldn’t stand when I had a breakdown. They’ve been doing very well considering. \n\nNot really related, I find solitary confinement inhumane now.",
+          "emotion": "hopeful",
+          "emotional_target": "Individual coping strategies",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "post_id": "k7j9gw",
+      "subreddit": "COVID19_support",
+      "created_utc": 1607214684,
+      "author": "throwawayjn87",
+      "title": "Masks and social distancing indefinitely isn't worth it to me",
+      "text": "I'm getting more and more scared seeing articles and discourse about how even with vaccines, we'll never go back to the old normal and how we should find new things to be happy about now instead of expecting that we'll ever have the lives we used to have or that socializing can be done completely online forever and we should just be fine with that. I know that there's too great a risk now to abandon all precautions, but once enough people are vaccinated, I'm worried that, in the name of \"just being safe,\" these measures won't be dropped. People are saying that we should get used to masks and social distancing indefinitely even after mass inoculation, and I don't know if that world is for me. I would much rather die than have to live like this for the rest of my life or even for a few more years. I understand that me never leaving my house ever again, wearing a mask every time I absolutely need to leave my house, and avoiding all in-person socialization, especially in large groups, forever is the safest for my community, but a community that would ask or demand of me to give up so much of what makes my life worth living isn't a community that gives a shit about me. So, if this is indefinite, I don't know what other choice I have than the final one. \n\nAre these fears justified? I want to believe that this is temporary and claims otherwise are just media hysteria, but they're everywhere and I'm so scared.",
+      "emotion": "anxiety",
+      "emotional_target": "Crisis Individual Impact",
+      "comments": [
+        {
+          "comment_id": "ger9rax",
+          "parent_id": "k7j9gw",
+          "parent_type": "post",
+          "author": "Scorpion1386",
+          "created_utc": 1607215111,
+          "text": "We will go back to the old normal. Masks were dropped after the 1918-1920 Spanish Flu.",
+          "emotion": "hopeful",
+          "emotional_target": "Crisis Individual Impact",
+          "replies": [
+            {
+              "comment_id": "gerj9yr",
+              "parent_id": "ger9rax",
+              "parent_type": "comment",
+              "author": "Inevitable_Problem85",
+              "created_utc": 1607219847,
+              "text": "That's what I'm always trying to say",
+              "emotion": "satisfied",
+              "emotional_target": "Other commenters",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "comment_id": "gerfblg",
+          "parent_id": "k7j9gw",
+          "parent_type": "post",
+          "author": "yanicka_hachez",
+          "created_utc": 1607217877,
+          "text": "This too shall pass. Spanish flu lasted 2 years. Black death lasted 7 years . The plague of Athens lasted 5 years. The Antonine plague lasted 15 years. The plague of Cyprian lasted 20 years. The plague of Justinian lasted 2 years. The Cociliztli epidemic lasted 3 years. American plagues ravaged for what.....50 years? All that to say that this is not the first or the last pandemic we have to deal with and \"normal\" always came back. We are lucky that we live in a society that has scientific knowledge to create a vaccine rather than just waiting that enough of the population got the plague so that there was just nobody else to infect. We won't stay isolated forever because the more people are vaccinated, fewer will be the chance to catch the virus for everyone. It's like trying to avoid a tree on the middle of the Forest (the situation right now) vs trying to avoid a tree in a middle of a field. (Future) Take a break from the media because fear sell (or it make you click on the link)",
+          "emotion": "hopeful",
+          "emotional_target": "Crisis severity",
+          "replies": []
+        },
+        {
+          "comment_id": "geriah0",
+          "parent_id": "k7j9gw",
+          "parent_type": "post",
+          "author": "Blightking",
+          "created_utc": 1607219370,
+          "text": "\"a community that would ask or demand of me to give up so much of what makes my life worth living isn't a community that gives a shit about me\"\n\nYou refusing to continue in basic measures to help save lives and keep people safe means that you're not a person that cares about your community, so why should they give a shit about you?",
+          "emotion": "anger",
+          "emotional_target": "The original poster (OP)",
+          "replies": [
+            {
+              "comment_id": "gerj2wr",
+              "parent_id": "geriah0",
+              "parent_type": "comment",
+              "author": "throwawayjn87",
+              "created_utc": 1607219751,
+              "text": "I do take precautions, but continuing to wear a mask (when I'm not sick) and social distance after mass inoculation is a bridge too far. If my sole purpose is to maximize the number of heart beats of people in my community at the expense of everything else in life forever, I could do that even better if I was dead. Why are you okay with never having parties or festivals or travel again? Since when is the goal to live a life without risk? What's the point of continuing if life is like that? If that's the goal, why not just lock everyone in their house forever and never let them leave? I will continue to take precautions until mass inoculation, but after that, I either start actually living rather than just surviving again or I die. I don't want anything else.",
+              "emotion": "annoyed",
+              "emotional_target": "Other commenters",
+              "replies": [
+                {
+                  "comment_id": "gerjkcj",
+                  "parent_id": "gerj2wr",
+                  "parent_type": "comment",
+                  "author": "eager-diffie",
+                  "created_utc": 1607219987,
+                  "text": "I completely agree. I’d rather die than continue to live like this after vaccine deployment",
+                  "emotion": "annoyed",
+                  "emotional_target": "Crisis severity",
+                  "replies": [
+                    {
+                      "comment_id": "gerk0gn",
+                      "parent_id": "gerjkcj",
+                      "parent_type": "comment",
+                      "author": "yeahthatskindacool",
+                      "created_utc": 1607220198,
+                      "text": "Same here. If we have to continue all of these measures after a vaccine has been widely available to the public, that’s not even living anymore. That’s just existing. And I’ll pass on just existing.",
+                      "emotion": "annoyed",
+                      "emotional_target": "Crisis severity",
+                      "replies": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": "ks4ebk",
+      "subreddit": "COVID19positive",
+      "created_utc": 1609989559,
+      "author": "Signlessly",
+      "title": "scared - question about symptom timelines and obesity",
+      "text": "Hi, I just tested positive (21F). I've had symptoms since around Friday starting with a headache and progressing to fever, loss of sense of smell, sinus congestion, chest congestion, fatigue, chills, and body aches. I've felt better the past two days, though my chest congestion has gotten somewhat worse. I want to know for people who had severe symptoms, when they were worst. I don't know if I'm through the worst of it and I'm terrified of dying due to being very overweight. I've been losing weight but still obese.",
+      "emotion": "anxiety",
+      "emotional_target": "Crisis Individual Impact",
+      "comments": [
+        {
+          "comment_id": "gidwgq4",
+          "parent_id": "ks4ebk",
+          "parent_type": "post",
+          "author": "Doja-",
+          "created_utc": 1609990452,
+          "text": "Hey I'm sorry that you are going through this. I am not sure how much help I can be but here are a few mantras I'd like to share with you and you can take them or leave them. \nYou are strong. You are secure. You are loved. \nYou are courageous and determined. You are faithful and fearless. This is who you have been and who you always will be. \n\nI've found repeating these helps me with feelings of anxiety or worries. I hope that helps! Sending good energy your way and I know you will find the help you need!",
+          "emotion": "sympathy",
+          "emotional_target": "The original poster (OP)",
+          "replies": [
+            {
+              "comment_id": "giguar6",
+              "parent_id": "gidwgq4",
+              "parent_type": "comment",
+              "author": "SpiderSolve",
+              "created_utc": 1610053504,
+              "text": "If someone said this to me I’d piss myself woth fear. This sounds like a “you’re going to die. Just stay positive and hope for a miracle.”.\n\nOP Ignore this. You’ll be fine. If every obese person died of COVID the mortality rate would be infinitely worse. Don’t get me wrong, I don’t mean to trivialize your suffering which I am sure is severe. But if you’re typing on Reddit, and feeling better you’re in a good boat. Obviously make sure to keep monitoring your o2 etc... but you’re going to be fine. Even your anxiety is normal (caused by increased heart rate which coincidentally is probably a sign you’re nearing the end anyways too.",
+              "emotion": "sympathy",
+              "emotional_target": "The original poster (OP)",
+              "replies": [
+                {
+                  "comment_id": "gij80mn",
+                  "parent_id": "giguar6",
+                  "parent_type": "comment",
+                  "author": "cathotlicism",
+                  "created_utc": 1610107714,
+                  "text": "I don’t understand how you got all that from that comment, but OP did say “take it or leave it.”",
+                  "emotion": "annoyed",
+                  "emotional_target": "Other commenters",
+                  "replies": [
+                    {
+                      "comment_id": "gij86xc",
+                      "parent_id": "gij80mn",
+                      "parent_type": "comment",
+                      "author": "SpiderSolve",
+                      "created_utc": 1610107867,
+                      "text": "Maybe because your “courage, faith and determination” seems like pleas for a miracle not assuaging concerns",
+                      "emotion": "annoyed",
+                      "emotional_target": "Other commenters",
+                      "replies": [
+                        {
+                          "comment_id": "gij8itn",
+                          "parent_id": "gij86xc",
+                          "parent_type": "comment",
+                          "author": "cathotlicism",
+                          "created_utc": 1610108154,
+                          "text": "Everyone operates differently. For some, cold and hard facts helps alleviate concerns. For others, affirmations and kind words. For me, I prefer both, so you don’t need to direct your anger at me. I just don’t think it’s fair to extrapolate that that comment was telling OP to ignore facts and hope for a miracle. Read it again, reject the impulse to rage.\n\nEdit: clock your own use of the word “seems.” You don’t even know for sure the intention of the commenter, of me, or of people who might value this perspective.",
+                          "emotion": "annoyed",
+                          "emotional_target": "Other commenters",
+                          "replies": [
+                            {
+                              "comment_id": "gij90c0",
+                              "parent_id": "gij8itn",
+                              "parent_type": "comment",
+                              "author": "SpiderSolve",
+                              "created_utc": 1610108565,
+                              "text": "No anger! I merely commented that if I was in OP’s shoes (I know the fear of thinking you’re going to die during the worst part of covid) hearing someone tell me unrelated “positive affirmations” would make me think that all hope is lost and all I can do now is hope for the best. \n\nI agree that it’s unfair to extrapolate that the above comment was telling OP to ignore facts. Why do you think I was saying that? And where do you see an rage in my comments? I think the well intending original comment could do more harm than good, and figured I’d assuage OP’s concerns.\nRelax. Not everything’s a battle!",
+                              "emotion": "annoyed",
+                              "emotional_target": "Other commenters",
+                              "replies": [
+                                {
+                                  "comment_id": "gijaqli",
+                                  "parent_id": "gij90c0",
+                                  "parent_type": "comment",
+                                  "author": "cathotlicism",
+                                  "created_utc": 1610109937,
+                                  "text": "Funny that you say “not everything’s a battle,” I was thinking the same thing about you! \n\nYour response to me read very dry which I interpreted as passive aggression. I probably assumed your tone based on what you were doing, which was immediately shooting down a fairly harmless idea. Saying “OP, ignore this” is not the same as saying “well, that wouldn’t work for me at all. Here’s what did, in case OP needs another perspective.” Wordier but doesn’t dismiss an opinion that’s different from yours unnecessarily. \n\nI think my point is we’re *all* very familiar with being afraid of dying of this. Just this afternoon I collapsed crying (it was *very* Gone With the Wind) because I thought I was getting better and I added a sharp chest pain to my laundry list of symptoms. In about two hours, I’ll clock in 24 hours awake for some reason. This is confusing and scary for all of us. We’re all dealing with it in our own ways. \n\nIt’s interesting that you read affirmations that way, and I mean that. It simply does not read to me as “nothing else to do.” If that’s your experience I obviously can’t fault you for your response, however, as a different perspective and judging from the language in the comment, that’s not what they mean.",
+                                  "emotion": "annoyed",
+                                  "emotional_target": "Other commenters",
+                                  "replies": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": "lfw897",
+      "subreddit": "COVID19positive",
+      "created_utc": 1612851235,
+      "author": "Twintrovert",
+      "title": "Kidney pain-burning",
+      "text": "So I tested positive for Covid and the main symptom that I have been experiencing is pain in both sides of my lower-mid back, the burning seems to be getting worse but it has only been happening for a couple days. So my question is: Is this a serious symptom I should go to ER for or am I being dramatic and need to ride this out?\n\n[View Poll](https://www.reddit.com/poll/lfw897)",
+      "emotion": "anxiety",
+      "emotional_target": "Crisis Individual Impact",
+      "comments": [
+        {
+          "comment_id": "gmo732a",
+          "parent_id": "lfw897",
+          "parent_type": "post",
+          "author": "mquirep",
+          "created_utc": 1612851567,
+          "text": "Third option...Call Urgent Care!",
+          "emotion": "sympathy",
+          "emotional_target": "The original poster (OP)",
+          "replies": [
+            {
+              "comment_id": "gmodb03",
+              "parent_id": "gmo732a",
+              "parent_type": "comment",
+              "author": "Twintrovert",
+              "created_utc": 1612856794,
+              "text": "Thank you and that’s what I’m going to do. Will save me lots of money as well-thanks for your help!",
+              "emotion": "gratitude",
+              "emotional_target": "Other commenters",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "comment_id": "gmo89y2",
+          "parent_id": "lfw897",
+          "parent_type": "post",
+          "author": "L1hc2",
+          "created_utc": 1612852513,
+          "text": "Go get checked out, this thing is a beast... uti can travel to your kidneys and make you very sick. On top of your immune system fighting Covid - you don't need the extra burden on your immune system.",
+          "emotion": "sympathy",
+          "emotional_target": "The original poster (OP)",
+          "replies": [
+            {
+              "comment_id": "gmod7lz",
+              "parent_id": "gmo89y2",
+              "parent_type": "comment",
+              "author": "Twintrovert",
+              "created_utc": 1612856710,
+              "text": "Yes it’s a very strange illness it seems, or at least so far it has been. It’s just beginning for me so these symptoms are just making me nervous in general. I know I need to think positive tho and not worry-I’m gonna try. Thanks tons for your help and wise words!",
+              "emotion": "fear",
+              "emotional_target": "Crisis Individual Impact",
+              "replies": [
+                {
+                  "comment_id": "gmozune",
+                  "parent_id": "gmod7lz",
+                  "parent_type": "comment",
+                  "author": "L1hc2",
+                  "created_utc": 1612876645,
+                  "text": "Very important to be proactive with this. Go get some antibiotics and get yourself back to feeling better!!  Hang in there!! You'll get thru this!",
+                  "emotion": "sympathy",
+                  "emotional_target": "The original poster (OP)",
+                  "replies": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "comment_id": "gmo9kbo",
+          "parent_id": "lfw897",
+          "parent_type": "post",
+          "author": "CinnamonSW",
+          "created_utc": 1612853575,
+          "text": "I'd go to urgent care and not the ER.\n\nWhen I had covid my lower back pain was really really bad also. I took 2 tylonal and 2 inbprophen together ever 6 hours and its helped significantly. This combination was literally the only thing that helped me the entire time I had covid. And lots of water.",
+          "emotion": "sympathy",
+          "emotional_target": "The original poster (OP)",
+          "replies": [
+            {
+              "comment_id": "gmoczl7",
+              "parent_id": "gmo9kbo",
+              "parent_type": "comment",
+              "author": "Twintrovert",
+              "created_utc": 1612856516,
+              "text": "Ok good idea, thank you so much for the reply. Usually my go to pain reliever is advil/Ibuprofin but the doctor that tested me told me do not take that at all. She said only take acetaminophen which is what I actually dont like taking and never take bc it never really helps me. It’s just very strange the burning that I feel, and that it’s constant. I’m 32 but also have had 3 heart surgeries since I was 16 and so they said I’m high risk. But I’ve never had problems with kidneys ever. Sorry if that’s too much info but I’m just trying to figure out if this is actually causing organ damage bc if so I wanna get help as quickly as possible. Thank u for the advice!",
+              "emotion": "fear",
+              "emotional_target": "Crisis Individual Impact",
+              "replies": [
+                {
+                  "comment_id": "gmoe8xk",
+                  "parent_id": "gmoczl7",
+                  "parent_type": "comment",
+                  "author": "CinnamonSW",
+                  "created_utc": 1612857641,
+                  "text": "I'd go to urgent care with that type of history. Its best to be safe then sorry.\n\nIm 29 with normal health other then catching colds more then most people and tummy issues, so im not sure I can speak for your situation. But I do know my back pain was on the sides like you mentioned and I was concerned about my kidneys because it hurt so badly. I didn't go to the doctor because I figured it would pass and after about 4-5 days I went to having a normal level of body ache for being sick and not localized in my back anymore. Honestly, the pain in my back at times was horrible and I wish I had gone to the doctor. It burned and hurt and no position made it feel better. I just felt like such shit I didn't even want to move.\n\nI also asked my doctor about if I should avoid either pain killer considering all the news about ibuprofen before and he said no. So, if your doctor said to avoid it because of your particular health, don't take it. If its because of the news from back in April, that's old/not relevant news.",
+                  "emotion": "sympathy",
+                  "emotional_target": "The original poster (OP)",
+                  "replies": []
+                },
+                {
+                  "comment_id": "gmoeij3",
+                  "parent_id": "gmoczl7",
+                  "parent_type": "comment",
+                  "author": "CinnamonSW",
+                  "created_utc": 1612857887,
+                  "text": "Im so sorry your experiencing this. No one I know with covid had that back pain either so idk if many understand that pain. My thoughts are with you.",
+                  "emotion": "sympathy",
+                  "emotional_target": "The original poster (OP)",
+                  "replies": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "comment_id": "gmoc5sj",
+          "parent_id": "lfw897",
+          "parent_type": "post",
+          "author": "Chernobyl_Bio_Robot",
+          "created_utc": 1612855789,
+          "text": "I also had lower back pain. You should call your doctor  or go to a hospital to get it looked at. Waiting is risky.",
+          "emotion": "sympathy",
+          "emotional_target": "The original poster (OP)",
+          "replies": [
+            {
+              "comment_id": "gmod250",
+              "parent_id": "gmoc5sj",
+              "parent_type": "comment",
+              "author": "Twintrovert",
+              "created_utc": 1612856578,
+              "text": "Ok I will do so, I’m going to sleep for the night and first thing in the morn get it checked out. Thanks again for your reply! Did anyone tell u what ur lower back pain was attributed to?",
+              "emotion": "confusion",
+              "emotional_target": "Crisis Individual Impact",
+              "replies": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": "knnbdd",
+      "subreddit": "COVID19positive",
+      "created_utc": 1609408488,
+      "author": "jordanshay_",
+      "title": "Reinfection?",
+      "text": "Hello, everyone, I had a question. I got COVID-19 from a family member mid-November. Very mild case. I found out that someone in my inner bubble got COVID, and I was around them 24-48 hours before they started showing symptoms, as was the family member who got me sick. I never hugged them or anything, but was in their household. Another family member staying with me (who did not ever have COVID, unless it was asymptomatic and completely undetected) was also there. It’s been six days and we all feel fine. Based on my antibodies, how likely do you guys think it is that I am already reinfected?\nAlso based on curiosity, what if someone who lived with me had COVID but I already had it, whether they were symptomatic or not- would I definitely become reinfected?\nThanks for taking the time to read this.",
+      "emotion": "confusion",
+      "emotional_target": "Crisis Individual Impact",
+      "comments": [
+        {
+          "comment_id": "ghlq3v3",
+          "parent_id": "knnbdd",
+          "parent_type": "post",
+          "author": "nightfallbear",
+          "created_utc": 1609420630,
+          "text": "It is currently thought that if you have been previously sick, you should be safe from reinfection for up to 90 days. But everyone is different. Continue to be safe and cautious and I think you'll be fine.",
+          "emotion": "sympathy",
+          "emotional_target": "The original poster (OP)",
+          "replies": [
+            {
+              "comment_id": "ghn8gnr",
+              "parent_id": "ghlq3v3",
+              "parent_type": "comment",
+              "author": "jordanshay_",
+              "created_utc": 1609451005,
+              "text": "Thank you!",
+              "emotion": "gratitude",
+              "emotional_target": "Other commenters",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "comment_id": "ghtrbpp",
+          "parent_id": "knnbdd",
+          "parent_type": "post",
+          "author": "Wait-Guilty",
+          "created_utc": 1609595585,
+          "text": "Hi! How are you now?",
+          "emotion": "sympathy",
+          "emotional_target": "The original poster (OP)",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "post_id": "fhlzga",
+      "subreddit": "COVID19_support",
+      "created_utc": 1584041276,
+      "author": "NikolaDotMathers",
+      "title": "How this is being treated is very discouraging",
+      "text": "As someone from a country that doesn't quite have the strong healthcare system that Italy, Germany, South Korea, and other nations have, this is very discouraging.\n\nSeeing France and the U. K. refuse to test people that aren't in need of hospitalization, then seeing the system that my own country boasts, leaves me very anxious at the prospect of what's to come.\n\nTo top it all off, people that went and came back from coronavirus-stricken countries are being less than genuine. For instance, the director of the clinic for skin diseases, even after having had symptoms arise, didn't go for a test, nor did she notify the people with whom she interacted that she'd recently returned from Italy. She went so far as to threaten people that were suspicious, until someone called her in. Now, there are ca. 200 people in isolation because of her.Additionally, in my hometown, there are rumors that a few teachers also came back from Italy while not reporting their departure or subsequent return to the authorities, and going against regulations to quarantine for 2 weeks.\n\nMy father had kidney issues a few years back and now has an aching lower back - aged 50 -, and my mother has had IBS for 15 or so years.\n\nIf that wasn't enough, my girlfriend currently lives ca. 250 miles away from me, with her parents, grandparent and two younger sisters; while my brother and his sister-in-law live in Germany, with her parents, sister, brother-in-law (my sister-in-law's brother-in-law, yes), and their two children.\n\nIt is very nerve-wracking seeing how this is all playing out, and even more so knowing that I've been following this whole thing from jump street.",
+      "emotion": "fear",
+      "emotional_target": "Crisis Individual Impact",
+      "comments": [
+        {
+          "comment_id": "fkc0jlb",
+          "parent_id": "fhlzga",
+          "parent_type": "post",
+          "author": "nxknxwledge",
+          "created_utc": 1584043432,
+          "text": "Some people are idiots and it's unfortunate their dumbass decisions will hurt and possibly kill innocent people. All we can do is prepare and educate those who are unaware of how serious the situation is. It's up to those people whether they want to heed our advice or not. At that point you just gotta worry about yourself and those who genuinely want to help prevent the spread of this thing.",
+          "emotion": "anger",
+          "emotional_target": "Private entities",
+          "replies": []
+        },
+        {
+          "comment_id": "fkcd2dw",
+          "parent_id": "fhlzga",
+          "parent_type": "post",
+          "author": "PM_ME_CATTLEPRODS",
+          "created_utc": 1584050532,
+          "text": "So you're in Europe?  Unfortunately Europe is so close together so it's hard to isolate people. \n\nI hate it all too though.",
+          "emotion": "anger",
+          "emotional_target": "Public Entities",
+          "replies": [
+            {
+              "comment_id": "fkcd67h",
+              "parent_id": "fkcd2dw",
+              "parent_type": "comment",
+              "author": "NikolaDotMathers",
+              "created_utc": 1584050595,
+              "text": "Yes, North Macedonia.",
+              "emotion": "neutral",
+              "emotional_target": "No target",
+              "replies": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": "gi2vtt",
+      "subreddit": "COVID19positive",
+      "created_utc": 1589253058,
+      "author": "joohyungil",
+      "title": "Possible fast mass herd immunity for the novel coronavirus",
+      "text": "If 60-70% of the world's population are going to eventually get it (as believed by most epidemiologists), why don't we have a voluntary COVID-19 infection system where healthy volunteers could go to a hospital full of COVID patients and take couple of deep breaths or have some kind of COVID-19 infection shot. Then these people would have to be put into mandatory 2-week quarantine with a fine if they leave the house. They would be provided food and would receive daily phone calls of their symptoms. After the mandatory 2-week quarantine, they would be free to go back to work. If most of us will get it anyways, some part of the population could go back to work in weeks not months. The economy would be in much better shape a lot faster and the Fed wouldn't have to print as much money. This kind of voluntary system would make a lot of protesters happy as well. It seems like we can't produce enough testing kits so maybe this would be a better solution.",
+      "emotion": "confusion",
+      "emotional_target": "Public Entities",
+      "comments": [
+        {
+          "comment_id": "fqcb2cv",
+          "parent_id": "gi2vtt",
+          "parent_type": "post",
+          "author": "whostonedtx",
+          "created_utc": 1589253970,
+          "text": "The thing is even some “mild” cases are severe. Most people recover from covid but that doesn’t mean they don’t Require hospitalization. My dad didn’t die but he was in the hospital for 2 weeks. I also have 2 friends who were hospitalized w pneumonia back in January 1st before we had covid testing and they’re not even 30.",
+          "emotion": "anxiety",
+          "emotional_target": "Crisis Individual Impact",
+          "replies": []
+        },
+        {
+          "comment_id": "fqcb9ig",
+          "parent_id": "gi2vtt",
+          "parent_type": "post",
+          "author": "tk14344",
+          "created_utc": 1589254098,
+          "text": "This would never happen but there are healthy volunteers doing this as part of the vaccine testing. I think they're literally snorting COVID.",
+          "emotion": "neutral",
+          "emotional_target": "Individual coping strategies",
+          "replies": [
+            {
+              "comment_id": "fqcbfcr",
+              "parent_id": "fqcb9ig",
+              "parent_type": "comment",
+              "author": "TheOutsiderWithin",
+              "created_utc": 1589254204,
+              "text": "Vaccines contain dead or deactivated viruses.",
+              "emotion": "annoyed",
+              "emotional_target": "Other commenters",
+              "replies": [
+                {
+                  "comment_id": "fqcbko7",
+                  "parent_id": "fqcbfcr",
+                  "parent_type": "comment",
+                  "author": "tk14344",
+                  "created_utc": 1589254300,
+                  "text": "I know lol I read that after the volunteers get the vaccine, they're willingly exposing themselves to the full blown virus after a few weeks to test how effective the vaccine was.",
+                  "emotion": "satisfied",
+                  "emotional_target": "Front line workers",
+                  "replies": [
+                    {
+                      "comment_id": "fqcbn0i",
+                      "parent_id": "fqcbko7",
+                      "parent_type": "comment",
+                      "author": "TheOutsiderWithin",
+                      "created_utc": 1589254342,
+                      "text": "Ahh makes sense. I suppose it’s worth a shot considering most of us are going to catch it. I’m quite certain I already did in late March.",
+                      "emotion": "pride",
+                      "emotional_target": "Individual coping strategies",
+                      "replies": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "comment_id": "fqcbimn",
+          "parent_id": "gi2vtt",
+          "parent_type": "post",
+          "author": "TheOutsiderWithin",
+          "created_utc": 1589254263,
+          "text": "I had a ‘mild’ version of this ‘flu’. It’s not that mild. I’m in my early thirties and weight-lift twice a week.",
+          "emotion": "neutral",
+          "emotional_target": "The original poster (OP)",
+          "replies": [
+            {
+              "comment_id": "fqdi6hh",
+              "parent_id": "fqcbimn",
+              "parent_type": "comment",
+              "author": "grllifts",
+              "created_utc": 1589290200,
+              "text": "As a fellow lifter recovering .... agreed. We will get there.",
+              "emotion": "hopeful",
+              "emotional_target": "Crisis severity",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "comment_id": "fqdkp14",
+          "parent_id": "gi2vtt",
+          "parent_type": "post",
+          "author": "Alarming_Parsley",
+          "created_utc": 1589291687,
+          "text": "How it hits you is completely random. Especially in countries where you can't even get prophylaxis treatment. I've never been sick in my life and otherwise very healthy but post covid I'm still not even 50% of what I was after 8 weeks.",
+          "emotion": "annoyed",
+          "emotional_target": "The original poster (OP)",
+          "replies": []
+        },
+        {
+          "comment_id": "fqkohz2",
+          "parent_id": "gi2vtt",
+          "parent_type": "post",
+          "author": "FreshhPots",
+          "created_utc": 1589432049,
+          "text": "If everyone catches it at the same time, the country’s health system may colapse",
+          "emotion": "annoyed",
+          "emotional_target": "The original poster (OP)",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}
