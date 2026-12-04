@@ -1,0 +1,15 @@
+﻿E1 \ E4;anxiety;fear;sadness;annoyed;anger;embarrassment;guilt;confusion;sympathy;gratitude;pride;hopeful;satisfied;neutral
+anxiety;2;0;0;1;0;0;0;0;0;0;0;0;0;0
+fear;0;3;0;1;0;0;0;0;0;0;0;0;0;0
+sadness;0;0;1;0;0;0;0;0;0;0;0;0;0;2
+annoyed;1;0;0;4;2;0;0;0;0;0;0;1;0;3
+anger;0;0;0;1;1;0;0;0;0;0;0;0;0;0
+embarrassment;0;0;0;0;0;1;0;0;0;0;0;0;0;0
+guilt;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+confusion;1;1;0;2;0;0;0;7;0;0;0;0;0;2
+sympathy;1;0;2;2;1;0;0;2;10;0;0;7;0;8
+gratitude;0;0;0;0;0;0;0;1;1;3;0;0;0;0
+pride;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+hopeful;0;1;0;0;0;0;0;0;0;0;0;0;0;0
+satisfied;0;0;0;0;0;0;0;0;0;0;0;1;0;0
+neutral;0;0;0;3;0;0;0;2;0;0;0;1;0;17
